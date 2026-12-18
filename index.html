@@ -59,9 +59,9 @@
     }
 
     [data-theme="dark"] {
-      --bg-grad-1: #181412; /* Espresso noturno */
-      --bg-grad-2: #131E22; /* Verde água profundo */
-      --bg-grad-3: #111822; /* Azul noite */
+      --bg-grad-1: #181412;
+      --bg-grad-2: #131E22;
+      --bg-grad-3: #111822;
 
       --surface: rgba(34, 29, 27, 0.78);
       --surface-solid: #241F1D;
@@ -84,11 +84,7 @@
       --text-muted: #B9ABA3;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: 'Nunito', sans-serif;
@@ -100,7 +96,6 @@
       overflow-x: hidden;
     }
 
-    /* Blobs orgânicos suaves ao fundo */
     .bg-bloom {
       position: fixed;
       border-radius: 50%;
@@ -119,14 +114,8 @@
       100% { transform: translate(30px, 25px) scale(1.08); }
     }
 
-    /* Layout Principal */
-    .app-container {
-      max-width: 1220px;
-      margin: 0 auto;
-      padding: 18px 18px 60px;
-    }
+    .app-container { max-width: 1220px; margin: 0 auto; padding: 18px 18px 60px; }
 
-    /* Cabeçalho */
     header {
       background: var(--surface);
       backdrop-filter: blur(14px);
@@ -143,31 +132,11 @@
       margin-bottom: 18px;
     }
 
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .brand h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: 1.45rem;
-      color: var(--coffee);
-      line-height: 1.1;
-    }
-    .brand span {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      font-weight: 600;
-    }
+    .brand h1 { font-family: 'Playfair Display', serif; font-size: 1.45rem; color: var(--coffee); line-height: 1.1; }
+    .brand span { font-size: 0.78rem; color: var(--text-muted); font-weight: 600; }
 
-    .header-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
+    .header-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 
-    /* Mini-Player de Música Clássica & Pomodoro */
     .pill-widget {
       background: var(--surface-solid);
       border: 1px solid var(--surface-border);
@@ -200,101 +169,42 @@
     .icon-btn.coffee:hover { background: var(--coffee); color: #fff; }
 
     select.mini-select {
-      border: none;
-      background: transparent;
-      color: var(--text);
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.8rem;
-      cursor: pointer;
-      outline: none;
+      border: none; background: transparent; color: var(--text);
+      font-family: inherit; font-weight: 700; font-size: 0.8rem; cursor: pointer; outline: none;
     }
 
-    /* Navegação por Abas */
-    nav.tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
+    nav.tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
     .tab-btn {
-      background: var(--surface);
-      backdrop-filter: blur(10px);
-      border: 1px solid var(--surface-border);
-      color: var(--text-muted);
-      padding: 10px 16px;
-      border-radius: 999px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.88rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      display: flex;
-      align-items: center;
-      gap: 6px;
+      background: var(--surface); backdrop-filter: blur(10px);
+      border: 1px solid var(--surface-border); color: var(--text-muted);
+      padding: 10px 15px; border-radius: 999px; font-family: inherit;
+      font-weight: 800; font-size: 0.86rem; cursor: pointer; transition: all 0.2s ease;
+      display: flex; align-items: center; gap: 6px;
     }
-    .tab-btn:hover {
-      background: var(--surface-solid);
-      color: var(--coffee);
-      transform: translateY(-1px);
-    }
+    .tab-btn:hover { background: var(--surface-solid); color: var(--coffee); transform: translateY(-1px); }
     .tab-btn.active {
       background: linear-gradient(135deg, var(--teal), var(--blue));
-      color: #fff;
-      border-color: transparent;
-      box-shadow: 0 6px 18px rgba(61, 153, 141, 0.28);
+      color: #fff; border-color: transparent; box-shadow: 0 6px 18px rgba(61, 153, 141, 0.28);
     }
 
-    /* Painéis de conteúdo */
     .tab-panel { display: none; animation: fadeIn 0.25s ease; }
     .tab-panel.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    /* Cards Glassmorphism */
     .card {
-      background: var(--surface);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--surface-border);
-      box-shadow: var(--surface-shadow);
-      border-radius: var(--radius);
-      padding: 20px;
-      margin-bottom: 18px;
+      background: var(--surface); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--surface-border); box-shadow: var(--surface-shadow);
+      border-radius: var(--radius); padding: 20px; margin-bottom: 18px;
     }
+    .card h2 { font-family: 'Playfair Display', serif; color: var(--coffee); font-size: 1.35rem; margin-bottom: 8px; }
+    .card h3 { color: var(--coffee); font-size: 1.05rem; margin: 14px 0 8px; }
+    .subtitle { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 14px; line-height: 1.45; }
 
-    .card h2 {
-      font-family: 'Playfair Display', serif;
-      color: var(--coffee);
-      font-size: 1.35rem;
-      margin-bottom: 8px;
-    }
-    .card h3 {
-      color: var(--coffee);
-      font-size: 1.05rem;
-      margin: 14px 0 8px;
-    }
-    .subtitle {
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      margin-bottom: 14px;
-    }
-
-    /* Grid helpers */
     .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
     .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
 
-    /* Hero de Boas-vindas */
     .hero-card {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px;
       background: linear-gradient(135deg, rgba(217, 239, 234, 0.78), rgba(220, 234, 243, 0.78), rgba(239, 230, 223, 0.78));
     }
     [data-theme="dark"] .hero-card {
@@ -305,14 +215,8 @@
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
 
     .btn {
-      border: none;
-      border-radius: 14px;
-      padding: 10px 18px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.88rem;
-      cursor: pointer;
-      transition: all 0.2s ease;
+      border: none; border-radius: 14px; padding: 10px 18px;
+      font-family: inherit; font-weight: 800; font-size: 0.88rem; cursor: pointer; transition: all 0.2s ease;
     }
     .btn-primary { background: var(--teal); color: #fff; }
     .btn-primary:hover { background: var(--teal-dark); transform: translateY(-1px); }
@@ -320,241 +224,129 @@
     .btn-secondary:hover { background: var(--blue-dark); transform: translateY(-1px); }
     .btn-coffee { background: var(--coffee); color: #FAF7F2; }
     [data-theme="dark"] .btn-coffee { color: #181412; }
-    .btn-outline {
-      background: var(--surface-solid);
-      color: var(--coffee);
-      border: 1px solid var(--surface-border);
-    }
+    .btn-outline { background: var(--surface-solid); color: var(--coffee); border: 1px solid var(--surface-border); }
 
-    /* Mascotes */
-    .mascot-stage {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 8px;
-      min-width: 170px;
-    }
-    .mascot-svg {
-      width: 118px;
-      height: 118px;
-      filter: drop-shadow(0 8px 14px rgba(92, 64, 51, 0.14));
-      animation: bounceGentle 3.5s ease-in-out infinite;
-    }
-    @keyframes bounceGentle {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-6px); }
-    }
-    .mascot-picker {
-      display: flex;
-      gap: 6px;
-    }
+    .mascot-stage { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 170px; }
+    .mascot-svg { width: 118px; height: 118px; filter: drop-shadow(0 8px 14px rgba(92, 64, 51, 0.14)); animation: bounceGentle 3.5s ease-in-out infinite; }
+    @keyframes bounceGentle { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+    .mascot-picker { display: flex; gap: 6px; }
     .mascot-chip {
-      border: 1px solid var(--surface-border);
-      background: var(--surface-solid);
-      color: var(--text);
-      border-radius: 999px;
-      padding: 4px 10px;
-      font-size: 0.75rem;
-      font-weight: 700;
-      cursor: pointer;
+      border: 1px solid var(--surface-border); background: var(--surface-solid); color: var(--text);
+      border-radius: 999px; padding: 4px 10px; font-size: 0.75rem; font-weight: 700; cursor: pointer;
     }
-    .mascot-chip.active {
-      background: var(--coffee);
-      color: #fff;
-      border-color: var(--coffee);
-    }
+    .mascot-chip.active { background: var(--coffee); color: #fff; border-color: var(--coffee); }
     [data-theme="dark"] .mascot-chip.active { color: #181412; }
 
-    /* Sub-abas internas */
-    .subtabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
+    .subtabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
     .subtab-btn {
-      background: var(--surface-solid);
-      border: 1px solid var(--surface-border);
-      color: var(--text-muted);
-      padding: 7px 14px;
-      border-radius: 10px;
-      font-family: inherit;
-      font-weight: 700;
-      font-size: 0.83rem;
-      cursor: pointer;
+      background: var(--surface-solid); border: 1px solid var(--surface-border); color: var(--text-muted);
+      padding: 7px 14px; border-radius: 10px; font-family: inherit; font-weight: 700; font-size: 0.83rem; cursor: pointer;
     }
-    .subtab-btn.active {
-      background: var(--coffee);
-      color: #fff;
-      border-color: var(--coffee);
-    }
+    .subtab-btn.active { background: var(--coffee); color: #fff; border-color: var(--coffee); }
     [data-theme="dark"] .subtab-btn.active { color: #181412; }
     .subpanel { display: none; }
     .subpanel.active { display: block; }
 
-    /* Alertas / Antidelírio */
     .notice-box {
-      background: var(--coffee-soft);
-      border-left: 4px solid var(--coffee);
-      padding: 12px 14px;
-      border-radius: 10px;
-      font-size: 0.85rem;
-      color: var(--text);
-      margin-bottom: 14px;
-      line-height: 1.45;
+      background: var(--coffee-soft); border-left: 4px solid var(--coffee);
+      padding: 12px 14px; border-radius: 10px; font-size: 0.85rem; color: var(--text);
+      margin-bottom: 14px; line-height: 1.45;
     }
 
-    /* Badges & KPIs */
-    .kpi-card {
-      background: var(--surface-solid);
-      border: 1px solid var(--surface-border);
-      border-radius: 16px;
-      padding: 14px 16px;
-      text-align: center;
-    }
-    .kpi-value {
-      font-size: 1.65rem;
-      font-weight: 800;
-      color: var(--teal-dark);
-    }
-    .kpi-label {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      font-weight: 700;
-    }
+    .kpi-card { background: var(--surface-solid); border: 1px solid var(--surface-border); border-radius: 16px; padding: 14px 16px; text-align: center; }
+    .kpi-value { font-size: 1.65rem; font-weight: 800; color: var(--teal-dark); }
+    .kpi-label { font-size: 0.8rem; color: var(--text-muted); font-weight: 700; }
 
-    /* Questões */
-    .question-box {
-      background: var(--surface-solid);
-      border: 1px solid var(--surface-border);
-      border-radius: 16px;
-      padding: 18px;
-      margin-bottom: 14px;
-    }
-    .q-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 10px;
-    }
-    .tag {
-      display: inline-block;
-      padding: 3px 10px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      font-weight: 800;
-      background: var(--teal-soft);
-      color: var(--teal-dark);
-    }
+    .question-box { background: var(--surface-solid); border: 1px solid var(--surface-border); border-radius: 16px; padding: 18px; margin-bottom: 14px; }
+    .q-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; align-items: center; }
+    .tag { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; background: var(--teal-soft); color: var(--teal-dark); }
     .tag.blue { background: var(--blue-soft); color: var(--blue-dark); }
     .tag.coffee { background: var(--coffee-soft); color: var(--coffee); }
 
     .option-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      padding: 10px 12px;
-      margin-top: 8px;
-      border: 1px solid var(--surface-border);
-      border-radius: 12px;
-      cursor: pointer;
-      transition: background 0.15s ease;
+      display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; margin-top: 8px;
+      border: 1px solid var(--surface-border); border-radius: 12px; cursor: pointer; transition: background 0.15s ease;
     }
     .option-item:hover { background: var(--bg-grad-2); }
-    .option-item.selected { border-color: var(--blue); background: var(--blue-soft); }
     .option-item.correct { border-color: var(--success); background: rgba(45, 138, 104, 0.14); }
     .option-item.wrong { border-color: var(--danger); background: rgba(201, 91, 91, 0.14); }
     .option-item.struck { text-decoration: line-through; opacity: 0.5; }
 
-    .strike-btn {
-      margin-left: auto;
-      background: transparent;
-      border: none;
-      color: var(--text-muted);
-      font-size: 0.78rem;
-      cursor: pointer;
-      padding: 2px 6px;
-    }
-
-    .explanation-box {
-      margin-top: 12px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: var(--teal-soft);
-      font-size: 0.88rem;
-      line-height: 1.5;
-      display: none;
-    }
+    .strike-btn { margin-left: auto; background: transparent; border: none; color: var(--text-muted); font-size: 0.78rem; cursor: pointer; padding: 2px 6px; }
+    .explanation-box { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--teal-soft); font-size: 0.88rem; line-height: 1.5; display: none; }
     .explanation-box.show { display: block; }
 
-    /* Formulários */
     input[type="text"], input[type="url"], select, textarea {
-      width: 100%;
-      padding: 10px 12px;
-      border-radius: 12px;
-      border: 1px solid var(--surface-border);
-      background: var(--surface-solid);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.9rem;
-      margin-bottom: 10px;
+      width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--surface-border);
+      background: var(--surface-solid); color: var(--text); font-family: inherit; font-size: 0.9rem; margin-bottom: 10px;
     }
-    textarea { min-height: 110px; resize: vertical; }
+    textarea { min-height: 100px; resize: vertical; }
 
-    /* Súmulas & Doutrina */
-    .item-card {
-      background: var(--surface-solid);
-      border: 1px solid var(--surface-border);
-      border-radius: 14px;
-      padding: 14px;
-      margin-bottom: 10px;
+    .item-card { background: var(--surface-solid); border: 1px solid var(--surface-border); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
+    .item-card.read-done { border-left: 5px solid var(--success); background: rgba(45, 138, 104, 0.06); }
+
+    /* Flashcards 3D Flip */
+    .flashcard-stage {
+      perspective: 1000px;
+      max-width: 680px;
+      margin: 14px auto;
     }
-
-    /* YouTube embed */
-    .video-frame {
+    .flashcard-inner {
       position: relative;
       width: 100%;
-      padding-bottom: 56.25%;
-      border-radius: 16px;
-      overflow: hidden;
-      background: #000;
-      margin-top: 12px;
+      min-height: 230px;
+      transition: transform 0.55s cubic-bezier(.4,2,.55,.95);
+      transform-style: preserve-3d;
+      cursor: pointer;
     }
-    .video-frame iframe {
+    .flashcard-inner.flipped { transform: rotateY(180deg); }
+    .flashcard-face {
       position: absolute;
       inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .shortcut-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 10px;
-      margin-top: 10px;
-    }
-    .shortcut-link {
-      display: block;
-      text-decoration: none;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
       background: var(--surface-solid);
-      border: 1px solid var(--surface-border);
-      border-radius: 12px;
-      padding: 12px;
-      color: var(--coffee);
-      font-weight: 700;
-      font-size: 0.85rem;
-      transition: transform 0.15s ease, border-color 0.15s ease;
+      border: 2px solid var(--surface-border);
+      border-radius: 20px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      box-shadow: var(--surface-shadow);
     }
-    .shortcut-link:hover {
-      transform: translateY(-2px);
+    .flashcard-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(135deg, rgba(217, 239, 234, 0.92), rgba(220, 234, 243, 0.92));
       border-color: var(--teal);
     }
-
-    .chart-wrap {
-      max-width: 280px;
-      margin: 0 auto;
+    [data-theme="dark"] .flashcard-back {
+      background: linear-gradient(135deg, rgba(61, 153, 141, 0.25), rgba(69, 123, 157, 0.25));
     }
+    .flashcard-text { font-size: 1.15rem; font-weight: 800; color: var(--coffee); line-height: 1.5; margin-top: 10px; }
+    .flashcard-hint { font-size: 0.78rem; color: var(--text-muted); margin-top: 14px; font-weight: 600; }
+
+    .reading-passage {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.02rem;
+      line-height: 1.75;
+      color: var(--text);
+      white-space: pre-line;
+      margin: 10px 0 12px;
+    }
+
+    .video-frame { position: relative; width: 100%; padding-bottom: 56.25%; border-radius: 16px; overflow: hidden; background: #000; margin-top: 12px; }
+    .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    .shortcut-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 10px; }
+    .shortcut-link {
+      display: block; text-decoration: none; background: var(--surface-solid);
+      border: 1px solid var(--surface-border); border-radius: 12px; padding: 12px;
+      color: var(--coffee); font-weight: 700; font-size: 0.85rem; transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .shortcut-link:hover { transform: translateY(-2px); border-color: var(--teal); }
+    .chart-wrap { max-width: 280px; margin: 0 auto; }
 
     @media (max-width: 640px) {
       header { padding: 12px 14px; }
@@ -569,17 +361,15 @@
   <div class="bg-bloom bloom-3"></div>
 
   <div class="app-container">
-    <!-- Cabeçalho Principal -->
     <header>
       <div class="brand">
         <div>
           <h1>Estúdio da Raquel</h1>
-          <span>Procuradorias (PGM/PGE) &amp; Inglês • Foco, Leveza e Rigor</span>
+          <span>Procuradorias (PGM/PGE) &amp; Inglês • Plano de 6 Meses</span>
         </div>
       </div>
 
       <div class="header-controls">
-        <!-- Mini-Player Música Clássica (Web Audio API Offline) -->
         <div class="pill-widget" title="Música clássica sintetizada offline no navegador">
           <span>🎻</span>
           <select id="musicTrack" class="mini-select" aria-label="Escolher trilha clássica">
@@ -590,7 +380,6 @@
           <button id="musicToggle" class="icon-btn" onclick="toggleMusic()">▶ Tocar</button>
         </div>
 
-        <!-- Timer Pomodoro -->
         <div class="pill-widget" title="Timer Pomodoro de estudos">
           <span>⏱</span>
           <span id="pomoDisplay">25:00</span>
@@ -598,15 +387,14 @@
           <button class="icon-btn coffee" onclick="resetPomodoro()" title="Zerar timer">↺</button>
         </div>
 
-        <!-- Tema Claro / Escuro -->
         <button class="icon-btn coffee" onclick="toggleTheme()" id="themeBtn">🌙 Escuro</button>
       </div>
     </header>
 
-    <!-- Abas de Navegação -->
     <nav class="tabs" role="tablist">
       <button class="tab-btn active" onclick="openTab('home', this)">🏡 Início</button>
       <button class="tab-btn" onclick="openTab('procuradorias', this)">⚖️ Procuradorias</button>
+      <button class="tab-btn" onclick="openTab('cards', this)">🗂 Flashcards</button>
       <button class="tab-btn" onclick="openTab('ingles', this)">🎧 Inglês</button>
       <button class="tab-btn" onclick="openTab('portugues', this)">📝 Português</button>
       <button class="tab-btn" onclick="openTab('informatica', this)">💻 Informática</button>
@@ -620,12 +408,12 @@
         <div class="hero-text">
           <h2>Oi, Raquel! Por onde quer começar seus estudos hoje?</h2>
           <p class="subtitle" style="margin-bottom: 6px;">
-            Seu cantinho de estudos com café, verde água, azul sereno e música clássica. Escolha seu companheiro do dia e avance no seu ritmo.
+            Seu cantinho completo para <strong>6 meses de estudo contínuo</strong> sem precisar atualizar nada: questões de lei seca, súmulas literais, flashcards interativos, inglês (reading/speaking/writing), português, informática e RLM.
           </p>
           <div class="hero-actions">
-            <button class="btn btn-primary" onclick="jumpToTab('procuradorias')">Resolver Questões (PGM/PGE)</button>
-            <button class="btn btn-secondary" onclick="jumpToTab('ingles')">Praticar Inglês (4 Habilidades)</button>
-            <button class="btn btn-coffee" onclick="jumpToTab('videos')">Assistir Correção de Questões</button>
+            <button class="btn btn-primary" onclick="jumpToTab('procuradorias')">Procuradorias (PGM/PGE)</button>
+            <button class="btn btn-secondary" onclick="jumpToTab('cards')">Revisar Flashcards</button>
+            <button class="btn btn-coffee" onclick="jumpToTab('ingles')">Inglês &amp; Reading</button>
           </div>
         </div>
 
@@ -655,10 +443,20 @@
       </div>
 
       <div class="card" style="margin-top: 18px;">
+        <h3>📅 Roteiro de 6 Meses (Integrado ao Painel)</h3>
+        <div class="grid-3">
+          <div class="item-card"><span class="tag">Mês 1</span><h3>Constitucional &amp; Base</h3><p>CF/88 arts. 1º ao 31 + Pontuação + Segurança da Info + Proposições + Reading (Psalm 23).</p></div>
+          <div class="item-card"><span class="tag blue">Mês 2</span><h3>Administrativo &amp; Lei 14.133</h3><p>Princípios, atos e licitações + Conectivos + Assinatura Digital/PJe + Negações lógicas + Holmes.</p></div>
+          <div class="item-card"><span class="tag coffee">Mês 3</span><h3>Processo Civil &amp; Fazenda</h3><p>CPC arts. 183, 496, prazos e execução fiscal + Crase/Regência + Atalhos/Nuvem + Equivalências.</p></div>
+          <div class="item-card"><span class="tag">Mês 4</span><h3>Trabalho &amp; Proc. Trabalho</h3><p>CLT, terceirização e súmulas TST + Concordância + Planilhas + Diagramas lógicos.</p></div>
+          <div class="item-card"><span class="tag blue">Mês 5</span><h3>Civil &amp; Ambiental</h3><p>Bens públicos, prescrição e dano ambiental (STJ 613) + Interpretação FGV/FCC + LGPD.</p></div>
+          <div class="item-card"><span class="tag coffee">Mês 6</span><h3>Revisão Global (Ciclo 2)</h3><p>Nova rodada de Lei Seca + Flashcards em modo revisão + Bateria de correção em vídeo.</p></div>
+        </div>
+      </div>
+
+      <div class="card">
         <h3>Backup &amp; Sincronização</h3>
-        <p class="subtitle">
-          Seus dados ficam salvos automaticamente neste navegador (<code>localStorage</code>). Use os botões abaixo para exportar ou restaurar seu progresso entre PC, iPad e iPhone.
-        </p>
+        <p class="subtitle">Seus dados ficam salvos automaticamente no navegador (<code>localStorage</code>). Exporte ou restaure seu progresso em JSON quando trocar de aparelho.</p>
         <div style="display:flex; flex-wrap:wrap; gap:10px;">
           <button class="btn btn-outline" onclick="exportBackup()">⬇ Exportar Backup (JSON)</button>
           <label class="btn btn-outline" style="display:inline-flex; align-items:center; gap:6px;">
@@ -675,17 +473,17 @@
       <div class="card">
         <h2>Procuradorias Municipais e Estaduais (PGM / PGE)</h2>
         <div class="notice-box">
-          <strong>Compromisso Antidelírio:</strong> Nenhuma questão é inventada fingindo ser de banca real. Os itens pré-carregados abaixo são baseados em <strong>texto de lei seca consolidado e súmulas literais reais</strong> (STF/STJ/TST), e você pode importar livremente suas próprias provas reais (JSON) no Gestor de Banco.
+          <strong>Compromisso Antidelírio:</strong> Nenhuma questão é inventada fingindo ser de banca real. Todos os itens pré-carregados abaixo são baseados em <strong>texto literal de lei seca consolidada e súmulas reais</strong> (STF/STJ/TST), e você pode importar provas reais em JSON a qualquer momento.
         </div>
 
         <div class="subtabs">
           <button class="subtab-btn active" onclick="openSubTab('procuradorias', 'proc-questoes', this)">Questões Objetivas</button>
+          <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-leiseca', this)">Lei Seca (Check Renovável)</button>
           <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-sumulas', this)">Súmulas &amp; Decisões</button>
           <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-doutrina', this)">Doutrina &amp; Temas Quentes</button>
           <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-banco', this)">Importar Questões</button>
         </div>
 
-        <!-- Sub-aba Questões -->
         <div id="proc-questoes" class="subpanel active">
           <div class="grid-2" style="margin-bottom: 16px; align-items: center;">
             <div>
@@ -701,19 +499,41 @@
                 <option value="Ambiental">Direito Ambiental</option>
               </select>
             </div>
-            <div class="chart-wrap">
-              <canvas id="procChart" height="190"></canvas>
-            </div>
+            <div class="chart-wrap"><canvas id="procChart" height="190"></canvas></div>
           </div>
-
           <div id="procQuestionsList"></div>
         </div>
 
-        <!-- Sub-aba Súmulas -->
-        <div id="proc-sumulas" class="subpanel">
+        <div id="proc-leiseca" class="subpanel">
           <p class="subtitle">
-            Lista curada com atualização manual mensal. Registre os novos informativos STF/STJ/TST abaixo.
+            Artigos mais cobrados em provas de PGM e PGE. Ao marcar <strong>Lido</strong>, o artigo <strong>não sai do banco</strong> — apenas registra a data da leitura e soma no contador de revisões para você ir renovando sempre.
           </p>
+          <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px;">
+            <select id="leiFilter" onchange="renderLeiSeca()" style="width:auto; min-width:220px; margin-bottom:0;">
+              <option value="Todas">Todos os diplomas</option>
+              <option value="CF/88">CF/88</option>
+              <option value="CPC/2015">CPC/2015</option>
+              <option value="Lei 14.133/2021">Lei 14.133/2021</option>
+              <option value="Código Civil">Código Civil</option>
+              <option value="CLT">CLT</option>
+              <option value="Lei 6.938/1981">Lei 6.938/1981 (Ambiental)</option>
+            </select>
+            <button class="btn btn-outline" onclick="resetLeiRound()">↻ Iniciar Nova Rodada</button>
+            <span class="tag blue" id="leiProgressTag">0 / 0 lidos nesta rodada</span>
+          </div>
+          <div id="leiSecaList"></div>
+
+          <h3 style="margin-top:20px;">Adicionar Novo Artigo para Leitura</h3>
+          <div class="grid-2">
+            <input type="text" id="leiDiploma" placeholder="Diploma (ex.: CF/88, CPC/2015, Lei 14.133/2021)" />
+            <input type="text" id="leiArtigo" placeholder="Artigo / Tema (ex.: Art. 37, caput — Princípios)" />
+          </div>
+          <textarea id="leiTexto" placeholder="Texto literal ou síntese fiel do artigo..."></textarea>
+          <button class="btn btn-primary" onclick="addLeiSeca()">+ Adicionar ao Banco de Lei Seca</button>
+        </div>
+
+        <div id="proc-sumulas" class="subpanel">
+          <p class="subtitle">Súmulas literais STF, STJ e TST para revisão contínua. Adicione novos informativos abaixo quando desejar.</p>
           <div class="grid-2" style="margin-bottom: 14px;">
             <input type="text" id="sumTribunal" placeholder="Tribunal (ex.: STF, STJ, TST)" />
             <input type="text" id="sumRef" placeholder="Número / Referência (ex.: Súmula Vinculante 13)" />
@@ -723,38 +543,16 @@
           <div id="sumulasList" style="margin-top: 16px;"></div>
         </div>
 
-        <!-- Sub-aba Doutrina -->
         <div id="proc-doutrina" class="subpanel">
           <div class="grid-2">
-            <div class="item-card">
-              <span class="tag">Constitucional</span>
-              <h3>Tópicos mais recorrentes</h3>
-              <p>Controle de constitucionalidade (ADI, ADC, ADPF), repartição de competências municipais e estaduais, Fazenda Pública em juízo e ordem tributária/orçamentária.</p>
-            </div>
-            <div class="item-card">
-              <span class="tag blue">Administrativo</span>
-              <h3>Tópicos mais recorrentes</h3>
-              <p>Licitações e Contratos (Lei nº 14.133/2021), improbidade administrativa (alterações da Lei nº 14.230/2021), responsabilidade civil do Estado e intervenção na propriedade.</p>
-            </div>
-            <div class="item-card">
-              <span class="tag coffee">Processo Civil</span>
-              <h3>Tópicos mais recorrentes</h3>
-              <p>Prerrogativas da Fazenda Pública (prazos em dobro, remessa necessária), tutelas provisórias, execução fiscal e sistema de precedentes (IRDR/IAC).</p>
-            </div>
-            <div class="item-card">
-              <span class="tag">Trabalho &amp; Proc. Trabalho</span>
-              <h3>Tópicos mais recorrentes</h3>
-              <p>Responsabilidade subsidiária da Administração Pública (terceirização), prescrição trabalhista, recursos trabalhistas e execução contra a Fazenda Pública.</p>
-            </div>
-            <div class="item-card">
-              <span class="tag blue">Civil &amp; Ambiental</span>
-              <h3>Tópicos mais recorrentes</h3>
-              <p>Bens públicos, prescrição e decadência contra a Fazenda, responsabilidade civil ambiental objetiva (risco integral) e competência legislativa/fiscalizatória em matéria ambiental.</p>
-            </div>
+            <div class="item-card"><span class="tag">Constitucional</span><h3>Tópicos mais recorrentes</h3><p>Controle de constitucionalidade (ADI, ADC, ADPF), repartição de competências municipais e estaduais, Fazenda Pública em juízo e ordem tributária/orçamentária.</p></div>
+            <div class="item-card"><span class="tag blue">Administrativo</span><h3>Tópicos mais recorrentes</h3><p>Licitações e Contratos (Lei nº 14.133/2021), improbidade administrativa (Lei nº 14.230/2021), responsabilidade civil do Estado e intervenção na propriedade.</p></div>
+            <div class="item-card"><span class="tag coffee">Processo Civil</span><h3>Tópicos mais recorrentes</h3><p>Prerrogativas da Fazenda Pública (prazos em dobro, remessa necessária), tutelas provisórias, execução fiscal e sistema de precedentes (IRDR/IAC).</p></div>
+            <div class="item-card"><span class="tag">Trabalho &amp; Proc. Trabalho</span><h3>Tópicos mais recorrentes</h3><p>Responsabilidade subsidiária da Administração Pública (terceirização), prescrição trabalhista, recursos trabalhistas e execução contra a Fazenda Pública.</p></div>
+            <div class="item-card"><span class="tag blue">Civil &amp; Ambiental</span><h3>Tópicos mais recorrentes</h3><p>Bens públicos, prescrição e decadência contra a Fazenda, responsabilidade civil ambiental objetiva (risco integral) e competência em matéria ambiental.</p></div>
           </div>
         </div>
 
-        <!-- Sub-aba Importar -->
         <div id="proc-banco" class="subpanel">
           <p class="subtitle">Cole aqui um array JSON de questões reais (ex.: extraídas de provas ou PDFs) para adicionar ao seu banco sem risco de invenção.</p>
           <textarea id="importJsonArea" placeholder='[{"disciplina":"Constitucional","enunciado":"...","alternativas":["A) ...","B) ...","C) ...","D) ..."],"correta":0,"explicacao":"..."}]'></textarea>
@@ -763,23 +561,77 @@
       </div>
     </section>
 
-    <!-- ==================== ABA 3: INGLÊS ==================== -->
+    <!-- ==================== NOVA ABA 3: FLASHCARDS ==================== -->
+    <section id="cards" class="tab-panel">
+      <div class="card">
+        <h2>🗂 Flashcards Interativos (Repetição Espaçada)</h2>
+        <p class="subtitle">Clique no card para virar e ver a resposta. Marque se já dominou ou se precisa revisar — nada é apagado, apenas gira na sua fila de estudos pelos 6 meses.</p>
+
+        <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; margin-bottom:10px;">
+          <select id="cardDeckFilter" onchange="changeCardFilter()" style="width:auto; min-width:240px; margin-bottom:0;">
+            <option value="Todos">Todos os baralhos</option>
+            <option value="Procuradorias">Procuradorias (Lei Seca &amp; Súmulas)</option>
+            <option value="Inglês">Inglês (Vocabulário &amp; Expressões)</option>
+            <option value="Português">Português (Gramática)</option>
+            <option value="Informática">Informática (Segurança &amp; Atalhos)</option>
+            <option value="RLM">Raciocínio Lógico (RLM)</option>
+          </select>
+          <div style="display:flex; gap:8px; align-items:center;">
+            <span class="tag" id="cardCounterTag">Card 1 de 1</span>
+            <span class="tag coffee" id="cardMasteredTag">0 dominados</span>
+          </div>
+        </div>
+
+        <div class="flashcard-stage">
+          <div class="flashcard-inner" id="flashcardInner" onclick="flipCard()">
+            <div class="flashcard-face">
+              <span class="tag blue" id="cardFrontTag">Baralho</span>
+              <div class="flashcard-text" id="cardFrontText">Pergunta</div>
+              <div class="flashcard-hint">Clique no card para virar 🔄</div>
+            </div>
+            <div class="flashcard-face flashcard-back">
+              <span class="tag">Resposta</span>
+              <div class="flashcard-text" id="cardBackText">Resposta</div>
+              <div class="flashcard-hint">Clique novamente para voltar</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:14px;">
+          <button class="btn btn-outline" onclick="prevCard()">← Anterior</button>
+          <button class="btn btn-secondary" onclick="markCardStatus('revisar')">↻ Revisar depois</button>
+          <button class="btn btn-primary" onclick="markCardStatus('dominado')">✓ Já dominei</button>
+          <button class="btn btn-outline" onclick="nextCard()">Próximo →</button>
+        </div>
+
+        <h3 style="margin-top:26px;">Criar Novo Flashcard</h3>
+        <div class="grid-3">
+          <select id="newCardDeck" style="margin-bottom:0;">
+            <option value="Procuradorias">Procuradorias</option>
+            <option value="Inglês">Inglês</option>
+            <option value="Português">Português</option>
+            <option value="Informática">Informática</option>
+            <option value="RLM">Raciocínio Lógico</option>
+          </select>
+          <input type="text" id="newCardFront" placeholder="Frente (pergunta ou termo)" style="margin-bottom:0;" />
+          <input type="text" id="newCardBack" placeholder="Verso (resposta curta e objetiva)" style="margin-bottom:0;" />
+        </div>
+        <button class="btn btn-coffee" style="margin-top:10px;" onclick="addCustomCard()">+ Adicionar ao Baralho</button>
+      </div>
+    </section>
+
+    <!-- ==================== ABA 4: INGLÊS ==================== -->
     <section id="ingles" class="tab-panel">
       <div class="card">
         <h2>Inglês — 4 Habilidades (Speaking, Listening, Reading &amp; Writing)</h2>
-        <p class="subtitle">Usa os recursos nativos do seu navegador (PC, iPad e iPhone) para ouvir em velocidade ajustável e praticar sua pronúncia.</p>
+        <p class="subtitle">Repertório completo para 6 meses com frases práticas, áudio em velocidade ajustável (1.0x / 0.75x) e textos curtos de domínio público.</p>
 
         <div class="grid-2">
-          <!-- Listening & Speaking -->
           <div class="item-card">
             <span class="tag">Listening &amp; Speaking</span>
-            <h3>Prática de Conversação</h3>
-            <p id="engPhrase" style="font-size: 1.05rem; font-weight: 800; color: var(--coffee); margin: 10px 0;">
-              "Could you please clarify the main deadline for this legal opinion?"
-            </p>
-            <p id="engTrans" class="subtitle" style="margin-bottom: 12px;">
-              Você poderia, por favor, esclarecer o prazo principal para este parecer jurídico?
-            </p>
+            <h3>Prática de Conversação (12 frases)</h3>
+            <p id="engPhrase" style="font-size: 1.05rem; font-weight: 800; color: var(--coffee); margin: 10px 0;"></p>
+            <p id="engTrans" class="subtitle" style="margin-bottom: 12px;"></p>
             <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
               <button class="btn btn-primary" onclick="speakEnglish(1)">🔊 Ouvir (1.0x)</button>
               <button class="btn btn-secondary" onclick="speakEnglish(0.75)">🐢 Ouvir Lento (0.75x)</button>
@@ -791,107 +643,85 @@
             </div>
           </div>
 
-          <!-- Reading & Writing -->
           <div class="item-card">
-            <span class="tag blue">Reading &amp; Writing</span>
+            <span class="tag blue">Writing</span>
             <h3>Diário &amp; Escrita Livre</h3>
-            <p class="subtitle">Prompt de hoje: descreva em 3 a 5 frases como foi sua rotina de estudos ou um tema de Direito que você revisou.</p>
+            <p class="subtitle" id="writingPromptText">Prompt de hoje: descreva em 3 a 5 frases como foi sua rotina de estudos.</p>
+            <div style="margin-bottom:8px;">
+              <button class="icon-btn blue" onclick="nextWritingPrompt()">↻ Trocar prompt</button>
+            </div>
             <textarea id="engWriting" placeholder="Today I studied constitutional law and practiced English speaking..."></textarea>
             <button class="btn btn-primary" onclick="saveEngWriting()">💾 Salvar Texto</button>
             <div id="engHistory" style="margin-top: 12px;"></div>
           </div>
         </div>
+
+        <h3 style="margin-top: 22px;">📖 Reading — Textos Curtos do Seu Interesse</h3>
+        <div class="notice-box" style="margin-bottom: 12px;">
+          Os trechos da <strong>Bíblia (KJV)</strong> e de <strong>Sherlock Holmes</strong> abaixo são de domínio público. Como as obras de <strong>J. R. R. Tolkien</strong> e <strong>Elisabeth Elliot</strong> ainda têm direitos autorais, você pode colar seus próprios trechos favoritos no formulário abaixo para ler e ouvir aqui.
+        </div>
+
+        <div id="readingCardsContainer"></div>
+
+        <div class="item-card" style="margin-top: 14px;">
+          <span class="tag coffee">Seus Trechos Pessoais (Tolkien, Elisabeth Elliot, etc.)</span>
+          <h3>Adicionar trecho para Reading + Listening</h3>
+          <input type="text" id="customReadTitle" placeholder="Título / Livro (ex.: Tolkien — The Fellowship of the Ring, Cap. 1)" />
+          <textarea id="customReadText" placeholder="Cole aqui 1 a 3 parágrafos em inglês do livro que você está lendo..."></textarea>
+          <button class="btn btn-primary" onclick="addCustomReading()">+ Salvar na Minha Estante de Reading</button>
+        </div>
       </div>
     </section>
 
-    <!-- ==================== ABA 4: PORTUGUÊS ==================== -->
+    <!-- ==================== ABA 5: PORTUGUÊS ==================== -->
     <section id="portugues" class="tab-panel">
       <div class="card">
         <h2>Português — Foco em Concursos para Advogados</h2>
-        <p class="subtitle">Revisão direta de gramática e interpretação de texto para bancas como FGV, FCC e CEBRASPE.</p>
-
+        <p class="subtitle">Repertório para 6 meses: revisão direta de gramática e exercícios explicados.</p>
         <div class="grid-3" style="margin-bottom: 16px;">
-          <div class="item-card">
-            <span class="tag">Pontuação</span>
-            <h3>Vírgula &amp; Ponto e Vírgula</h3>
-            <p>Nunca separe sujeito do verbo. Use vírgula em adjuntos adverbiais deslocados de longa extensão, apostos explicativos e orações subordinadas adjetivas explicativas.</p>
-          </div>
-          <div class="item-card">
-            <span class="tag blue">Coesão</span>
-            <h3>Conectivos Essenciais</h3>
-            <p><strong>Concessivos:</strong> embora, conquanto, ainda que.<br><strong>Conclusivos:</strong> portanto, logo, destarte.<br><strong>Adversativos:</strong> todavia, entretanto, contudo.</p>
-          </div>
-          <div class="item-card">
-            <span class="tag coffee">Crase &amp; Regência</span>
-            <h3>Pontos de Atenção</h3>
-            <p>Não há crase antes de verbo, palavras masculinas, nem diante de artigos indefinidos. Atenção à regência de <em>assistir</em>, <em>visar</em>, <em>implicar</em> e <em>obedecer</em>.</p>
-          </div>
+          <div class="item-card"><span class="tag">Pontuação</span><h3>Vírgula &amp; Ponto e Vírgula</h3><p>Nunca separe sujeito do verbo. Use vírgula em adjuntos adverbiais deslocados longos, apostos explicativos e orações adjetivas explicativas.</p></div>
+          <div class="item-card"><span class="tag blue">Coesão</span><h3>Conectivos Essenciais</h3><p><strong>Concessivos:</strong> embora, conquanto, ainda que.<br><strong>Conclusivos:</strong> portanto, logo, destarte.<br><strong>Adversativos:</strong> todavia, entretanto, contudo.</p></div>
+          <div class="item-card"><span class="tag coffee">Crase &amp; Regência</span><h3>Pontos de Atenção</h3><p>Não há crase antes de verbo, palavras masculinas, nem diante de artigos indefinidos. Atenção a <em>assistir</em>, <em>visar</em>, <em>implicar</em> e <em>obedecer</em>.</p></div>
         </div>
-
-        <h3>Exercício Prático Explicado</h3>
+        <h3>Exercícios Práticos Explicados</h3>
         <div id="ptQuestionsList"></div>
       </div>
     </section>
 
-    <!-- ==================== ABA 5: INFORMÁTICA ==================== -->
+    <!-- ==================== ABA 6: INFORMÁTICA ==================== -->
     <section id="informatica" class="tab-panel">
       <div class="card">
         <h2>Informática — Concursos Jurídicos</h2>
         <p class="subtitle">Tópicos mais cobrados em editais de Procuradorias e Advocacia Pública.</p>
-
         <div class="grid-3" style="margin-bottom: 16px;">
-          <div class="item-card">
-            <span class="tag">Segurança</span>
-            <h3>Ameaças &amp; Proteção</h3>
-            <p>Diferença entre <strong>phishing</strong> (engenharia social), <strong>ransomware</strong> (sequestro de dados por criptografia), <strong>spyware</strong> e <strong>firewall</strong>.</p>
-          </div>
-          <div class="item-card">
-            <span class="tag blue">Certificação</span>
-            <h3>Assinatura Digital &amp; PJe</h3>
-            <p>Assinatura digital usa criptografia assimétrica (chave privada do titular para assinar, chave pública para validar) garantindo autenticidade e integridade.</p>
-          </div>
-          <div class="item-card">
-            <span class="tag coffee">Produtividade</span>
-            <h3>Atalhos &amp; Nuvem</h3>
-            <p><code>Ctrl+Shift+N</code> (anônima no Chrome), <code>Ctrl+L</code> (barra de endereços), <code>Ctrl+K</code> (inserir link) e conceitos de IaaS, PaaS e SaaS.</p>
-          </div>
+          <div class="item-card"><span class="tag">Segurança</span><h3>Ameaças &amp; Proteção</h3><p>Diferença entre <strong>phishing</strong> (engenharia social), <strong>ransomware</strong> (sequestro de dados), <strong>spyware</strong> e <strong>firewall</strong>.</p></div>
+          <div class="item-card"><span class="tag blue">Certificação</span><h3>Assinatura Digital &amp; PJe</h3><p>Criptografia assimétrica: chave privada do titular para assinar e chave pública para validar autenticidade e integridade.</p></div>
+          <div class="item-card"><span class="tag coffee">Produtividade</span><h3>Atalhos &amp; Nuvem</h3><p><code>Ctrl+Shift+N</code> (anônima), <code>Ctrl+L</code> (endereço), <code>Ctrl+K</code> (link) e modelos IaaS, PaaS e SaaS.</p></div>
         </div>
-
-        <h3>Exercício Prático Explicado</h3>
+        <h3>Exercícios Práticos Explicados</h3>
         <div id="infoQuestionsList"></div>
       </div>
     </section>
 
-    <!-- ==================== ABA 6: RACIOCÍNIO LÓGICO ==================== -->
+    <!-- ==================== ABA 7: RACIOCÍNIO LÓGICO ==================== -->
     <section id="rlm" class="tab-panel">
       <div class="card">
         <h2>Raciocínio Lógico (RLM)</h2>
         <p class="subtitle">Lógica proposicional, tabela-verdade, negações e equivalências (Leis de De Morgan).</p>
-
         <div class="grid-2" style="margin-bottom: 16px;">
-          <div class="item-card">
-            <span class="tag">Negação</span>
-            <h3>Regras de Ouro</h3>
-            <p><strong>Negar "E" (P ∧ Q):</strong> nega ambas e troca por "OU" (¬P ∨ ¬Q).<br><strong>Negar "Se... então" (P → Q):</strong> mantém a primeira E nega a segunda (P ∧ ¬Q).</p>
-          </div>
-          <div class="item-card">
-            <span class="tag blue">Equivalência</span>
-            <h3>Condicional (P → Q)</h3>
-            <p><strong>Contrapositiva:</strong> ¬Q → ¬P (inverte e nega ambas).<br><strong>Disjuntiva:</strong> ¬P ∨ Q (nega a primeira OU mantém a segunda).</p>
-          </div>
+          <div class="item-card"><span class="tag">Negação</span><h3>Regras de Ouro</h3><p><strong>Negar "E" (P ∧ Q):</strong> nega ambas e troca por "OU" (¬P ∨ ¬Q).<br><strong>Negar "Se... então" (P → Q):</strong> mantém a primeira E nega a segunda (P ∧ ¬Q).</p></div>
+          <div class="item-card"><span class="tag blue">Equivalência</span><h3>Condicional (P → Q)</h3><p><strong>Contrapositiva:</strong> ¬Q → ¬P (inverte e nega ambas).<br><strong>Disjuntiva:</strong> ¬P ∨ Q (nega a primeira OU mantém a segunda).</p></div>
         </div>
-
-        <h3>Exercício Prático Explicado</h3>
+        <h3>Exercícios Práticos Explicados</h3>
         <div id="rlmQuestionsList"></div>
       </div>
     </section>
 
-    <!-- ==================== ABA 7: VIDEOAULAS (YOUTUBE) ==================== -->
+    <!-- ==================== ABA 8: VIDEOAULAS ==================== -->
     <section id="videos" class="tab-panel">
       <div class="card">
         <h2>Videoaulas (YouTube) — Foco em Correção de Questões</h2>
         <p class="subtitle">Cole qualquer link ou ID do YouTube para assistir direto aqui sem distrações, ou use os atalhos de busca real.</p>
-
         <div class="grid-2">
           <input type="url" id="ytUrlInput" placeholder="Cole o link do YouTube (ex.: https://www.youtube.com/watch?v=...)" />
           <input type="text" id="ytTitleInput" placeholder="Título / Matéria (ex.: Correção PGM Constitucional)" />
@@ -900,13 +730,9 @@
           <button class="btn btn-primary" onclick="loadVideo()">▶ Assistir Agora</button>
           <button class="btn btn-outline" onclick="saveVideoToPlaylist()">+ Salvar na Playlist</button>
         </div>
-
         <div id="videoPlayerWrap" style="display:none;">
-          <div class="video-frame">
-            <iframe id="ytIframe" allowfullscreen allow="autoplay; encrypted-media"></iframe>
-          </div>
+          <div class="video-frame"><iframe id="ytIframe" allowfullscreen allow="autoplay; encrypted-media"></iframe></div>
         </div>
-
         <h3 style="margin-top: 22px;">Atalhos Rápidos no YouTube (Correção de Questões)</h3>
         <div class="shortcut-grid">
           <a class="shortcut-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=correcao+de+questoes+direito+constitucional+procuradorias+PGM+PGE">⚖️ Constitucional (PGM/PGE)</a>
@@ -918,7 +744,6 @@
           <a class="shortcut-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=correcao+de+questoes+raciocinio+logico+negacao+equivalencia">🧠 Raciocínio Lógico (RLM)</a>
           <a class="shortcut-link" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=english+listening+and+speaking+practice+intermediate">🎧 Inglês (Speaking/Listening)</a>
         </div>
-
         <h3 style="margin-top: 22px;">Sua Playlist Salva</h3>
         <div id="playlistContainer"></div>
       </div>
@@ -973,6 +798,11 @@
                   ...cleanRemote,
                   answered: cleanRemote.answered || {},
                   customQuestions: Array.isArray(cleanRemote.customQuestions) ? cleanRemote.customQuestions : [],
+                  customLeiSeca: Array.isArray(cleanRemote.customLeiSeca) ? cleanRemote.customLeiSeca : [],
+                  leiStatus: cleanRemote.leiStatus || {},
+                  customReadings: Array.isArray(cleanRemote.customReadings) ? cleanRemote.customReadings : [],
+                  customCards: Array.isArray(cleanRemote.customCards) ? cleanRemote.customCards : [],
+                  cardStatus: cleanRemote.cardStatus || {},
                   sumulas: Array.isArray(cleanRemote.sumulas) ? cleanRemote.sumulas : defaultState.sumulas,
                   engWritings: Array.isArray(cleanRemote.engWritings) ? cleanRemote.engWritings : [],
                   playlist: Array.isArray(cleanRemote.playlist) ? cleanRemote.playlist : []
@@ -982,7 +812,6 @@
                 isApplyingRemoteState = false;
               }
             } else {
-              // Primeira inicialização: envia o estado atual (localStorage ou padrão) para o Firestore
               docRef.set({ ...state, updatedAt: Date.now() }, { merge: true }).catch((err) => {
                 console.warn("Firestore seed falhou (usando localStorage):", err);
               });
@@ -998,13 +827,113 @@
       }
     }
 
+    // ==================== LEI SECA BASE (REPERTÓRIO 6 MESES) ====================
+    const defaultLeiSeca = [
+      { id: "lei-cf-1", diploma: "CF/88", artigo: "Art. 1º — Fundamentos da República", texto: "A República Federativa do Brasil tem como fundamentos: I - soberania; II - cidadania; III - dignidade da pessoa humana; IV - valores sociais do trabalho e da livre iniciativa; V - pluralismo político." },
+      { id: "lei-cf-5-caput", diploma: "CF/88", artigo: "Art. 5º, caput — Igualdade", texto: "Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade." },
+      { id: "lei-cf-30", diploma: "CF/88", artigo: "Art. 30, I e II — Competência dos Municípios", texto: "Compete aos Municípios: I - legislar sobre assuntos de interesse local; II - suplementar a legislação federal e a estadual no que couber." },
+      { id: "lei-cf-37", diploma: "CF/88", artigo: "Art. 37, caput — Princípios (LIMPE)", texto: "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência." },
+      { id: "lei-cf-37-p6", diploma: "CF/88", artigo: "Art. 37, §6º — Responsabilidade Civil do Estado", texto: "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa." },
+      { id: "lei-cf-100", diploma: "CF/88", artigo: "Art. 100, caput — Precatórios", texto: "Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos." },
+      { id: "lei-cf-225", diploma: "CF/88", artigo: "Art. 225, caput — Meio Ambiente", texto: "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações." },
+      { id: "lei-cpc-183", diploma: "CPC/2015", artigo: "Art. 183 — Prazos em dobro da Fazenda", texto: "A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação pessoal." },
+      { id: "lei-cpc-496", diploma: "CPC/2015", artigo: "Art. 496 — Remessa Necessária", texto: "Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depois de confirmada pelo tribunal, a sentença proferida contra a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público (observadas as dispensas dos §§3º e 4º)." },
+      { id: "lei-cpc-300", diploma: "CPC/2015", artigo: "Art. 300 — Tutela de Urgência", texto: "A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo." },
+      { id: "lei-14133-5", diploma: "Lei 14.133/2021", artigo: "Art. 5º — Princípios das Licitações", texto: "Legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável." },
+      { id: "lei-14133-28", diploma: "Lei 14.133/2021", artigo: "Art. 28 — Modalidades de Licitação", texto: "São modalidades de licitação: I - pregão; II - concorrência; III - concurso; IV - leilão; V - diálogo competitivo." },
+      { id: "lei-cc-99", diploma: "Código Civil", artigo: "Art. 99 — Classificação dos Bens Públicos", texto: "São bens públicos: I - os de uso comum do povo; II - os de uso especial; III - os dominicais." },
+      { id: "lei-cc-102", diploma: "Código Civil", artigo: "Art. 102 — Usucapião de Bens Públicos", texto: "Os bens públicos não estão sujeitos a usucapião." },
+      { id: "lei-clt-2", diploma: "CLT", artigo: "Art. 2º, caput — Conceito de Empregador", texto: "Considera-se empregador a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço." },
+      { id: "lei-6938-14", diploma: "Lei 6.938/1981", artigo: "Art. 14, §1º — Responsabilidade Ambiental Objetiva", texto: "Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade." }
+    ];
+
+    // ==================== FLASHCARDS BASE (6 MESES) ====================
+    const defaultFlashcards = [
+      { id: "fc-1", deck: "Procuradorias", front: "Qual é o prazo da Fazenda Pública para suas manifestações no CPC/2015?", back: "Prazo em dobro, contado da intimação pessoal (art. 183 do CPC)." },
+      { id: "fc-2", deck: "Procuradorias", front: "Bens públicos podem ser adquiridos por usucapião?", back: "Não! Art. 102 do Código Civil e CF/88." },
+      { id: "fc-3", deck: "Procuradorias", front: "Quais são as 5 modalidades de licitação da Lei 14.133/2021?", back: "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28)." },
+      { id: "fc-4", deck: "Procuradorias", front: "O que diz a Súmula 613 do STJ?", back: "Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental." },
+      { id: "fc-5", deck: "Procuradorias", front: "Qual o teor da Súmula Vinculante 37 (STF)?", back: "Não cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob o fundamento de isonomia." },
+      { id: "fc-6", deck: "Procuradorias", front: "A responsabilidade civil por dano ambiental depende de culpa?", back: "Não. É objetiva (art. 14, §1º, Lei 6.938/1981)." },
+      { id: "fc-7", deck: "Inglês", front: "What does 'statute of limitations' mean?", back: "Prazo prescricional / prescrição." },
+      { id: "fc-8", deck: "Inglês", front: "What does 'breach of contract' mean?", back: "Descumprimento / quebra de contrato." },
+      { id: "fc-9", deck: "Inglês", front: "What does 'due process of law' mean?", back: "Devido processo legal." },
+      { id: "fc-10", deck: "Inglês", front: "What does 'to file a lawsuit' mean?", back: "Ajuizar uma ação judicial." },
+      { id: "fc-11", deck: "Português", front: "Valor semântico do conectivo 'CONQUANTO'", back: "Concessão (equivale a 'embora', 'ainda que')." },
+      { id: "fc-12", deck: "Português", front: "Valor semântico do conectivo 'DESTARTE'", back: "Conclusão (equivale a 'portanto', 'logo')." },
+      { id: "fc-13", deck: "Português", front: "Pode usar vírgula entre sujeito e verbo?", back: "Não! É erro clássico de pontuação em concursos." },
+      { id: "fc-14", deck: "Informática", front: "Qual malware criptografa dados e pede resgate?", back: "Ransomware." },
+      { id: "fc-15", deck: "Informática", front: "Qual atalho abre uma aba anônima no Google Chrome?", back: "Ctrl + Shift + N." },
+      { id: "fc-16", deck: "RLM", front: "Como negar a condicional 'Se P, então Q'?", back: "Mantém a primeira E nega a segunda (P ∧ ¬Q) — regra do MANÉ." },
+      { id: "fc-17", deck: "RLM", front: "Qual é a equivalência contrapositiva de 'P → Q'?", back: "¬Q → ¬P (inverte e nega ambas)." }
+    ];
+
+    // ==================== READING BASE (DOMÍNIO PÚBLICO) ====================
+    const defaultReadings = [
+      {
+        id: "read-psalm-23", categoria: "Bíblia (KJV)", titulo: "Psalm 23 (Complete)",
+        texto: `The LORD is my shepherd; I shall not want.\nHe maketh me to lie down in green pastures: he leadeth me beside the still waters.\nHe restoreth my soul: he leadeth me in the paths of righteousness for his name's sake.\nYea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\nThou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.\nSurely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.`
+      },
+      {
+        id: "read-1cor-13", categoria: "Bíblia (KJV)", titulo: "1 Corinthians 13:4–7",
+        texto: `Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,\nDoth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;\nRejoiceth not in iniquity, but rejoiceth in the truth;\nBeareth all things, believeth all things, hopeth all things, endureth all things.`
+      },
+      {
+        id: "read-prov-3", categoria: "Bíblia (KJV)", titulo: "Proverbs 3:5–6",
+        texto: `Trust in the LORD with all thine heart; and lean not unto thine own understanding.\nIn all thy ways acknowledge him, and he shall direct thy paths.`
+      },
+      {
+        id: "read-holmes-1", categoria: "Sherlock Holmes (Domínio Público)", titulo: "A Scandal in Bohemia — Arthur Conan Doyle (Opening)",
+        texto: `To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind.`
+      },
+      {
+        id: "read-holmes-2", categoria: "Sherlock Holmes (Domínio Público)", titulo: "The Hound of the Baskervilles — Opening Reflection",
+        texto: `Mr. Sherlock Holmes, who was usually very late in the mornings, save upon those not infrequent occasions when he was up all night, was seated at the breakfast table. I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before.`
+      }
+    ];
+
+    // ==================== QUESTÕES BASE (REPERTÓRIO 6 MESES) ====================
+    const baseQuestions = [
+      { id: "proc-1", disciplina: "Constitucional", origem: "CF/88 — Art. 37, §6º", enunciado: "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros:", alternativas: ["A) Subjetivamente, exigindo dolo.", "B) Objetivamente, assegurado o direito de regresso nos casos de dolo ou culpa.", "C) De forma apenas subsidiária.", "D) Objetivamente, vedado o regresso."], correta: 1, explicacao: "Art. 37, §6º da CF/88: responsabilidade objetiva com direito de regresso contra o agente em caso de dolo ou culpa." },
+      { id: "proc-2", disciplina: "Constitucional", origem: "CF/88 — Art. 30, I e II", enunciado: "Compete aos Municípios, nos termos do art. 30 da Constituição Federal:", alternativas: ["A) Legislar sobre direito penal.", "B) Legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber.", "C) Apenas executar leis estaduais.", "D) Instituir imposto sobre grandes fortunas."], correta: 1, explicacao: "Art. 30, I e II da CF/88." },
+      { id: "proc-3", disciplina: "Administrativo", origem: "Súmula Vinculante 13 — STF", enunciado: "A vedação ao nepotismo na Súmula Vinculante 13 do STF abrange parentes até o:", alternativas: ["A) Primeiro grau.", "B) Segundo grau.", "C) Terceiro grau, inclusive, em linha reta, colateral ou por afinidade.", "D) Quarto grau."], correta: 2, explicacao: "Texto literal da Súmula Vinculante 13 do STF." },
+      { id: "proc-4", disciplina: "Administrativo", origem: "Lei 14.133/2021 — Art. 28", enunciado: "NÃO é modalidade de licitação prevista na Nova Lei de Licitações (Lei 14.133/2021):", alternativas: ["A) Pregão", "B) Diálogo competitivo", "C) Tomada de preços", "D) Leilão"], correta: 2, explicacao: "A Lei 14.133/2021 extinguiu a tomada de preços e o convite, mantendo pregão, concorrência, concurso, leilão e diálogo competitivo." },
+      { id: "proc-5", disciplina: "Processo Civil", origem: "CPC/2015 — Art. 183", enunciado: "O prazo em dobro da Fazenda Pública para suas manifestações processuais inicia-se a partir da:", alternativas: ["A) Publicação simples.", "B) Intimação pessoal.", "C) Juntada do AR.", "D) Prolação da sentença."], correta: 1, explicacao: "Art. 183 do CPC/2015." },
+      { id: "proc-6", disciplina: "Processo Civil", origem: "CPC/2015 — Art. 496", enunciado: "A remessa necessária (duplo grau de jurisdição obrigatório) aplica-se à sentença proferida:", alternativas: ["A) Contra empresas privadas.", "B) Contra a União, Estados, DF, Municípios e suas autarquias e fundações de direito público (salvo exceções legais).", "C) Que homologa acordo entre particulares.", "D) Em qualquer ação de família."], correta: 1, explicacao: "Art. 496, I, do CPC/2015." },
+      { id: "proc-7", disciplina: "Civil", origem: "Código Civil — Art. 102", enunciado: "Quanto à possibilidade de aquisição por usucapião, os bens públicos:", alternativas: ["A) Podem ser usucapidos em 10 anos.", "B) Não estão sujeitos a usucapião.", "C) Podem ser usucapidos se forem dominicais.", "D) Podem ser usucapidos após 15 anos de posse."], correta: 1, explicacao: "Art. 102 do Código Civil: 'Os bens públicos não estão sujeitos a usucapião.'" },
+      { id: "proc-8", disciplina: "Ambiental", origem: "Súmula 613 — STJ", enunciado: "De acordo com a Súmula 613 do STJ, em tema de Direito Ambiental:", alternativas: ["A) Admite-se a teoria do fato consumado.", "B) Não se admite a aplicação da teoria do fato consumado.", "C) A reparação depende de culpa grave.", "D) A indenização prescreve em 3 anos."], correta: 1, explicacao: "Texto literal da Súmula 613 do STJ." },
+      { id: "proc-9", disciplina: "Trabalho", origem: "CLT — Art. 2º", enunciado: "Nos termos da CLT, quem assume os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço é o:", alternativas: ["A) Preposto eventual.", "B) Empregador.", "C) Terceirizado.", "D) Tomador sem vínculo."], correta: 1, explicacao: "Art. 2º, caput, da CLT (princípio da alteridade)." },
+      { id: "proc-10", disciplina: "Processo do Trabalho", origem: "CLT — Execução Trabalhista", enunciado: "A execução contra a Fazenda Pública na Justiça do Trabalho observa, em regra, o regime de:", alternativas: ["A) Penhora imediata de bens públicos de uso comum.", "B) Precatórios ou Requisição de Pequeno Valor (RPV), conforme o art. 100 da CF.", "C) Prisão civil do gestor.", "D) Arresto sem citação."], correta: 1, explicacao: "Conforme art. 100 da CF/88 e art. 884 da CLT, os débitos da Fazenda seguem o regime de precatório ou RPV." }
+    ];
+
+    const ptQuestions = [
+      { id: "pt-1", disciplina: "Português", origem: "Conectivos", enunciado: "Qual conectivo expressa ideia de CONCESSÃO?", alternativas: ["A) PORTANTO", "B) CONQUANTO", "C) PORQUE", "D) LOGO"], correta: 1, explicacao: "'Conquanto' equivale a 'embora', 'ainda que' (concessiva)." },
+      { id: "pt-2", disciplina: "Português", origem: "Pontuação", enunciado: "Assinale a frase em que há erro de pontuação:", alternativas: ["A) Ontem, revisamos a lei seca.", "B) O parecer jurídico, foi protocolado no prazo.", "C) Embora chovesse, fomos à aula.", "D) Brasília, capital federal, sedia os tribunais superiores."], correta: 1, explicacao: "Não se separa o sujeito ('O parecer jurídico') do verbo ('foi protocolado') com vírgula simples." },
+      { id: "pt-3", disciplina: "Português", origem: "Crase", enunciado: "Em qual alternativa o uso da crase é PROIBIDO?", alternativas: ["A) À medida que estudo, aprendo.", "B) Voltei à escola.", "C) Começou à estudar cedo.", "D) Referiu-se à súmula do STF."], correta: 2, explicacao: "Não se usa crase antes de verbo ('estudar')." }
+    ];
+
+    const infoQuestions = [
+      { id: "info-1", disciplina: "Informática", origem: "Segurança", enunciado: "Malware que criptografa dados da vítima e exige resgate:", alternativas: ["A) Phishing", "B) Ransomware", "C) Adware", "D) Firewall"], correta: 1, explicacao: "Ransomware sequestra dados por criptografia." },
+      { id: "info-2", disciplina: "Informática", origem: "Atalhos", enunciado: "Qual atalho abre uma nova janela anônima no Google Chrome?", alternativas: ["A) Ctrl + N", "B) Ctrl + T", "C) Ctrl + Shift + N", "D) Ctrl + W"], correta: 2, explicacao: "Ctrl + Shift + N abre janela anônima no Chrome." }
+    ];
+
+    const rlmQuestions = [
+      { id: "rlm-1", disciplina: "Raciocínio Lógico", origem: "Negação", enunciado: "A negação de 'Se o servidor entrega o processo no prazo, então o juiz analisa o pedido' é:", alternativas: ["A) Se não entrega, não analisa.", "B) O servidor entrega no prazo E o juiz não analisa o pedido.", "C) Não entrega OU analisa.", "D) Não entrega E não analisa."], correta: 1, explicacao: "Regra do MANÉ (P ∧ ¬Q)." },
+      { id: "rlm-2", disciplina: "Raciocínio Lógico", origem: "Equivalência", enunciado: "Uma proposição equivalente a 'Se chove, então a rua fica molhada' é:", alternativas: ["A) Se a rua não fica molhada, então não chove.", "B) Se não chove, então a rua não fica molhada.", "C) Chove e a rua não fica molhada.", "D) A rua fica molhada ou chove."], correta: 0, explicacao: "Equivalência contrapositiva: ¬Q → ¬P." }
+    ];
+
     // ==================== ESTADO & PERSISTÊNCIA ====================
-    const STORAGE_KEY = "estudio_raquel_state_v2";
+    const STORAGE_KEY = "estudio_raquel_state_v4";
     const defaultState = {
       theme: "light",
       mascot: "lhama",
-      answered: {}, // { questionId: { selected, correct } }
+      answered: {},
       customQuestions: [],
+      customLeiSeca: [],
+      leiStatus: {},
+      customReadings: [],
+      customCards: [],
+      cardStatus: {}, // { cardId: "dominado" | "revisar" }
       sumulas: [
         { tribunal: "STF", ref: "Súmula Vinculante 13", texto: "A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal." },
         { tribunal: "STF", ref: "Súmula Vinculante 37", texto: "Não cabe ao Poder Judiciário, que não tem função legislativa, aumentar vencimentos de servidores públicos sob o fundamento de isonomia." },
@@ -1015,6 +944,11 @@
     };
 
     let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || defaultState;
+    if (!state.customLeiSeca) state.customLeiSeca = [];
+    if (!state.leiStatus) state.leiStatus = {};
+    if (!state.customReadings) state.customReadings = [];
+    if (!state.customCards) state.customCards = [];
+    if (!state.cardStatus) state.cardStatus = {};
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -1030,389 +964,250 @@
       }
     }
 
-    // ==================== MASCOTES SVG ====================
-    const mascotsSVG = {
-      lhama: `<svg class="mascot-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="60" cy="108" rx="34" ry="8" fill="rgba(92,64,51,0.12)"/>
-        <path d="M40 98 L40 60 Q40 42 52 42 L52 22 Q52 14 58 14 Q62 14 64 20 L66 20 Q68 14 72 14 Q78 14 78 22 L78 52 Q92 52 92 72 L92 98 Q92 104 84 104 L78 104 L78 88 L56 88 L56 104 L48 104 Q40 104 40 98 Z" fill="#FAF4EC" stroke="#5C4033" stroke-width="3"/>
-        <circle cx="58" cy="34" r="2.6" fill="#3A2B24"/>
-        <circle cx="71" cy="34" r="2.6" fill="#3A2B24"/>
-        <ellipse cx="64.5" cy="40" rx="5" ry="3.5" fill="#E8D5C4"/>
-        <path d="M62 40 Q64.5 42.5 67 40" stroke="#5C4033" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-        <rect x="47" y="54" width="38" height="10" rx="5" fill="#3D998D"/>
-      </svg>`,
-      capivara: `<svg class="mascot-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="60" cy="106" rx="38" ry="8" fill="rgba(92,64,51,0.14)"/>
-        <ellipse cx="60" cy="76" rx="36" ry="26" fill="#9C7254" stroke="#5C4033" stroke-width="3"/>
-        <ellipse cx="52" cy="48" rx="22" ry="16" fill="#A97F60" stroke="#5C4033" stroke-width="3"/>
-        <circle cx="42" cy="36" r="6" fill="#8A6145" stroke="#5C4033" stroke-width="2.5"/>
-        <circle cx="62" cy="36" r="6" fill="#8A6145" stroke="#5C4033" stroke-width="2.5"/>
-        <ellipse cx="38" cy="52" rx="8" ry="6" fill="#7D563C"/>
-        <circle cx="48" cy="46" r="2.5" fill="#2A1D17"/>
-        <circle cx="58" cy="24" r="8" fill="#E8933A" stroke="#5C4033" stroke-width="2"/>
-        <path d="M58 16 Q62 12 65 15" stroke="#3D998D" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-      </svg>`,
-      cacto: `<svg class="mascot-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
-        <ellipse cx="60" cy="108" rx="30" ry="7" fill="rgba(92,64,51,0.12)"/>
-        <path d="M40 86 L80 86 L74 106 L46 106 Z" fill="#B87355" stroke="#5C4033" stroke-width="3" stroke-linejoin="round"/>
-        <rect x="36" y="78" width="48" height="10" rx="4" fill="#C98365" stroke="#5C4033" stroke-width="3"/>
-        <path d="M48 78 L48 34 Q48 20 60 20 Q72 20 72 34 L72 78 Z" fill="#3D998D" stroke="#2C756C" stroke-width="3"/>
-        <path d="M48 56 Q34 56 34 44 Q34 38 40 38 Q44 38 44 44 L44 48 L48 48" fill="#3D998D" stroke="#2C756C" stroke-width="3"/>
-        <path d="M72 60 Q86 60 86 48 Q86 42 80 42 Q76 42 76 48 L76 52 L72 52" fill="#3D998D" stroke="#2C756C" stroke-width="3"/>
-        <circle cx="55" cy="40" r="2.2" fill="#2A1D17"/>
-        <circle cx="65" cy="40" r="2.2" fill="#2A1D17"/>
-        <path d="M57 45 Q60 48 63 45" stroke="#2A1D17" stroke-width="1.8" fill="none" stroke-linecap="round"/>
-        <circle cx="60" cy="19" r="5" fill="#F29CB8"/>
-      </svg>`
-    };
-
-    function selectMascot(name) {
-      state.mascot = name;
+    // ==================== FLASHCARDS LÓGICA ====================
+    let cardIndex = 0;
+    function getFilteredCards() {
+      const deck = document.getElementById("cardDeckFilter")?.value || "Todos";
+      const all = [...defaultFlashcards, ...(state.customCards || [])];
+      return deck === "Todos" ? all : all.filter(c => c.deck === deck);
+    }
+    function renderCurrentCard() {
+      const list = getFilteredCards();
+      const inner = document.getElementById("flashcardInner");
+      if (!inner) return;
+      inner.classList.remove("flipped");
+      if (!list.length) {
+        document.getElementById("cardFrontText").textContent = "Nenhum card neste baralho ainda.";
+        document.getElementById("cardBackText").textContent = "Adicione um novo card abaixo!";
+        document.getElementById("cardCounterTag").textContent = "0 / 0";
+        return;
+      }
+      if (cardIndex >= list.length) cardIndex = 0;
+      if (cardIndex < 0) cardIndex = list.length - 1;
+      const card = list[cardIndex];
+      document.getElementById("cardFrontTag").textContent = card.deck + (state.cardStatus[card.id] === "dominado" ? " • ✓ Dominado" : "");
+      document.getElementById("cardFrontText").textContent = card.front;
+      document.getElementById("cardBackText").textContent = card.back;
+      document.getElementById("cardCounterTag").textContent = `Card ${cardIndex + 1} de ${list.length}`;
+      const mastered = Object.values(state.cardStatus).filter(v => v === "dominado").length;
+      document.getElementById("cardMasteredTag").textContent = `${mastered} dominados`;
+    }
+    function flipCard() { document.getElementById("flashcardInner").classList.toggle("flipped"); }
+    function nextCard() { cardIndex++; renderCurrentCard(); }
+    function prevCard() { cardIndex--; renderCurrentCard(); }
+    function changeCardFilter() { cardIndex = 0; renderCurrentCard(); }
+    function markCardStatus(status) {
+      const list = getFilteredCards();
+      if (!list.length) return;
+      state.cardStatus[list[cardIndex].id] = status;
       saveState();
-      renderMascot();
+      cardIndex++;
+      renderCurrentCard();
     }
+    function addCustomCard() {
+      const deck = document.getElementById("newCardDeck").value;
+      const front = document.getElementById("newCardFront").value.trim();
+      const back = document.getElementById("newCardBack").value.trim();
+      if (!front || !back) return alert("Preencha a frente e o verso do flashcard.");
+      state.customCards.unshift({ id: "fc-custom-" + Date.now(), deck, front, back });
+      document.getElementById("newCardFront").value = "";
+      document.getElementById("newCardBack").value = "";
+      saveState();
+      cardIndex = 0;
+      renderCurrentCard();
+    }
+
+    // ==================== MASCOTES ====================
+    const mascotsSVG = {
+      lhama: `<svg class="mascot-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="108" rx="34" ry="8" fill="rgba(92,64,51,0.12)"/><path d="M40 98 L40 60 Q40 42 52 42 L52 22 Q52 14 58 14 Q62 14 64 20 L66 20 Q68 14 72 14 Q78 14 78 22 L78 52 Q92 52 92 72 L92 98 Q92 104 84 104 L78 104 L78 88 L56 88 L56 104 L48 104 Q40 104 40 98 Z" fill="#FAF4EC" stroke="#5C4033" stroke-width="3"/><circle cx="58" cy="34" r="2.6" fill="#3A2B24"/><circle cx="71" cy="34" r="2.6" fill="#3A2B24"/><ellipse cx="64.5" cy="40" rx="5" ry="3.5" fill="#E8D5C4"/><path d="M62 40 Q64.5 42.5 67 40" stroke="#5C4033" stroke-width="1.8" fill="none" stroke-linecap="round"/><rect x="47" y="54" width="38" height="10" rx="5" fill="#3D998D"/></svg>`,
+      capivara: `<svg class="mascot-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="106" rx="38" ry="8" fill="rgba(92,64,51,0.14)"/><ellipse cx="60" cy="76" rx="36" ry="26" fill="#9C7254" stroke="#5C4033" stroke-width="3"/><ellipse cx="52" cy="48" rx="22" ry="16" fill="#A97F60" stroke="#5C4033" stroke-width="3"/><circle cx="42" cy="36" r="6" fill="#8A6145" stroke="#5C4033" stroke-width="2.5"/><circle cx="62" cy="36" r="6" fill="#8A6145" stroke="#5C4033" stroke-width="2.5"/><ellipse cx="38" cy="52" rx="8" ry="6" fill="#7D563C"/><circle cx="48" cy="46" r="2.5" fill="#2A1D17"/><circle cx="58" cy="24" r="8" fill="#E8933A" stroke="#5C4033" stroke-width="2"/><path d="M58 16 Q62 12 65 15" stroke="#3D998D" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>`,
+      cacto: `<svg class="mascot-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="108" rx="30" ry="7" fill="rgba(92,64,51,0.12)"/><path d="M40 86 L80 86 L74 106 L46 106 Z" fill="#B87355" stroke="#5C4033" stroke-width="3" stroke-linejoin="round"/><rect x="36" y="78" width="48" height="10" rx="4" fill="#C98365" stroke="#5C4033" stroke-width="3"/><path d="M48 78 L48 34 Q48 20 60 20 Q72 20 72 34 L72 78 Z" fill="#3D998D" stroke="#2C756C" stroke-width="3"/><path d="M48 56 Q34 56 34 44 Q34 38 40 38 Q44 38 44 44 L44 48 L48 48" fill="#3D998D" stroke="#2C756C" stroke-width="3"/><path d="M72 60 Q86 60 86 48 Q86 42 80 42 Q76 42 76 48 L76 52 L72 52" fill="#3D998D" stroke="#2C756C" stroke-width="3"/><circle cx="55" cy="40" r="2.2" fill="#2A1D17"/><circle cx="65" cy="40" r="2.2" fill="#2A1D17"/><path d="M57 45 Q60 48 63 45" stroke="#2A1D17" stroke-width="1.8" fill="none" stroke-linecap="round"/><circle cx="60" cy="19" r="5" fill="#F29CB8"/></svg>`
+    };
+    function selectMascot(name) { state.mascot = name; saveState(); renderMascot(); }
     function renderMascot() {
-      const container = document.getElementById("mascotContainer");
-      if (container) container.innerHTML = mascotsSVG[state.mascot] || mascotsSVG.lhama;
-      document.querySelectorAll(".mascot-chip").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.mascot === state.mascot);
-      });
+      const c = document.getElementById("mascotContainer");
+      if (c) c.innerHTML = mascotsSVG[state.mascot] || mascotsSVG.lhama;
+      document.querySelectorAll(".mascot-chip").forEach(btn => btn.classList.toggle("active", btn.dataset.mascot === state.mascot));
     }
 
-    // ==================== QUESTÕES BASE (LEI SECA / CONSOLIDADAS) ====================
-    const baseQuestions = [
-      {
-        id: "proc-1",
-        disciplina: "Constitucional",
-        origem: "CF/88 — Art. 37, §6º (Base Legal)",
-        enunciado: "Nos termos da Constituição Federal, as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros:",
-        alternativas: [
-          "A) Subjetivamente, exigindo-se comprovação de dolo ou culpa da Administração.",
-          "B) Objetivamente, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.",
-          "C) Apenas de forma subsidiária, caso o agente público não possua bens.",
-          "D) Objetivamente, vedado o direito de regresso em qualquer hipótese."
-        ],
-        correta: 1,
-        explicacao: "Conforme o art. 37, §6º da CF/88, a responsabilidade do Estado é objetiva (independente de dolo ou culpa), garantindo-se o direito de regresso contra o agente público responsável quando houver dolo ou culpa."
-      },
-      {
-        id: "proc-2",
-        disciplina: "Administrativo",
-        origem: "Súmula Vinculante 13 — STF (Literal)",
-        enunciado: "À luz da Súmula Vinculante nº 13 do STF, a vedação ao nepotismo abrange a nomeação de parentes até o:",
-        alternativas: [
-          "A) Primeiro grau, apenas em linha reta.",
-          "B) Segundo grau, em linha reta ou colateral.",
-          "C) Terceiro grau, inclusive, em linha reta, colateral ou por afinidade.",
-          "D) Quarto grau, inclusive, exceto para funções gratificadas."
-        ],
-        correta: 2,
-        explicacao: "A Súmula Vinculante 13 do STF veda a nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive."
-      },
-      {
-        id: "proc-3",
-        disciplina: "Processo Civil",
-        origem: "CPC/2015 — Art. 183 (Base Legal)",
-        enunciado: "Segundo o Código de Processo Civil (art. 183), a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da:",
-        alternativas: [
-          "A) Publicação simples no Diário Oficial.",
-          "B) Intimação pessoal.",
-          "C) Juntada do aviso de recebimento pelo cartório.",
-          "D) Data da prolação da sentença."
-        ],
-        correta: 1,
-        explicacao: "O art. 183 do CPC estabelece o prazo em dobro para a Fazenda Pública, contado a partir da intimação pessoal."
-      },
-      {
-        id: "proc-4",
-        disciplina: "Ambiental",
-        origem: "Súmula 613 — STJ (Literal)",
-        enunciado: "De acordo com a Súmula nº 613 do Superior Tribunal de Justiça (STJ), em tema de Direito Ambiental:",
-        alternativas: [
-          "A) Admite-se amplamente a teoria do fato consumado.",
-          "B) Não se admite a aplicação da teoria do fato consumado.",
-          "C) A responsabilidade civil ambiental exige comprovação de culpa grave.",
-          "D) A reparação ambiental prescreve em 5 anos."
-        ],
-        correta: 1,
-        explicacao: "A Súmula 613 do STJ é expressa: 'Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental.'"
-      }
-    ];
-
-    const ptQuestions = [
-      {
-        id: "pt-1",
-        disciplina: "Português",
-        origem: "Gramática — Pontuação & Conectivos",
-        enunciado: "Assinale a alternativa em que o conectivo destacado expressa ideia de CONCESSÃO:",
-        alternativas: [
-          "A) Estudou muito, PORTANTO foi aprovado.",
-          "B) CONQUANTO o prazo fosse curto, apresentou excelente parecer.",
-          "C) Não foi à reunião, PORQUE estava em audiência.",
-          "D) Estudava à noite, LOGO acordava mais tarde."
-        ],
-        correta: 1,
-        explicacao: "'Conquanto' é uma conjunção subordinativa concessiva (equivale a 'embora', 'ainda que', 'apesar de que'). 'Portanto' e 'logo' são conclusivas; 'porque' é explicativa/causal."
-      }
-    ];
-
-    const infoQuestions = [
-      {
-        id: "info-1",
-        disciplina: "Informática",
-        origem: "Segurança da Informação",
-        enunciado: "O tipo de malware que sequestra dados do computador da vítima por meio de criptografia e exige pagamento de resgate para liberar o acesso é denominado:",
-        alternativas: [
-          "A) Phishing",
-          "B) Ransomware",
-          "C) Adware",
-          "D) Firewall"
-        ],
-        correta: 1,
-        explicacao: "Ransomware é o malware focado em sequestro de dados (criptografia + pedido de resgate). Phishing é técnica de engenharia social para enganar o usuário."
-      }
-    ];
-
-    const rlmQuestions = [
-      {
-        id: "rlm-1",
-        disciplina: "Raciocínio Lógico",
-        origem: "Negação de Proposição Composta",
-        enunciado: "A negação lógica da proposição 'Se o servidor entrega o processo no prazo, então o juiz analisa o pedido' é:",
-        alternativas: [
-          "A) Se o servidor não entrega o processo no prazo, então o juiz não analisa o pedido.",
-          "B) O servidor entrega o processo no prazo E o juiz não analisa o pedido.",
-          "C) O servidor não entrega o processo no prazo OU o juiz analisa o pedido.",
-          "D) O servidor não entrega o processo no prazo E o juiz não analisa o pedido."
-        ],
-        correta: 1,
-        explicacao: "Para negar uma condicional (P → Q), mantém-se a primeira parte e nega-se a segunda com o conectivo E (regra do MANÉ): P ∧ ¬Q."
-      }
-    ];
-
-    function getAllProcQuestions() {
-      return [...baseQuestions, ...(state.customQuestions || [])];
-    }
-
-    function renderQuestionList(containerId, list) {
-      const container = document.getElementById(containerId);
-      if (!container) return;
-      container.innerHTML = list.map((q) => {
-        const saved = state.answered[q.id];
-        return `
-          <div class="question-box" id="box-${q.id}">
-            <div class="q-meta">
-              <span class="tag">${q.disciplina}</span>
-              <span class="tag blue">${q.origem || "Importada"}</span>
-            </div>
-            <p style="font-weight:700; margin-bottom:10px; line-height:1.45;">${q.enunciado}</p>
-            <div>
-              ${q.alternativas.map((alt, i) => {
-                let cls = "option-item";
-                if (saved) {
-                  if (i === q.correta) cls += " correct";
-                  else if (i === saved.selected && !saved.correct) cls += " wrong";
-                }
-                return `
-                  <div class="${cls}" onclick="answerQuestion('${q.id}', ${i}, ${q.correta})">
-                    <span>${alt}</span>
-                    <button class="strike-btn" title="Riscar alternativa" onclick="event.stopPropagation(); this.parentElement.classList.toggle('struck')">✂</button>
-                  </div>
-                `;
-              }).join("")}
-            </div>
-            <div class="explanation-box ${saved ? "show" : ""}" id="exp-${q.id}">
-              <strong>${saved ? (saved.correct ? "✅ Resposta Correta!" : "❌ Resposta Incorreta.") : ""}</strong>
-              <p style="margin-top:4px;">${q.explicacao}</p>
-            </div>
-          </div>
-        `;
+    // ==================== LEI SECA ====================
+    function getAllLeiSeca() { return [...defaultLeiSeca, ...(state.customLeiSeca || [])]; }
+    function renderLeiSeca() {
+      const filter = document.getElementById("leiFilter").value;
+      const all = getAllLeiSeca();
+      const filtered = filter === "Todas" ? all : all.filter(item => item.diploma === filter);
+      let readCount = 0; all.forEach(item => { if (state.leiStatus[item.id]?.read) readCount++; });
+      document.getElementById("leiProgressTag").textContent = `${readCount} / ${all.length} lidos nesta rodada`;
+      document.getElementById("leiSecaList").innerHTML = filtered.map(item => {
+        const st = state.leiStatus[item.id] || { read: false, count: 0, lastDate: "" };
+        return `<div class="item-card ${st.read ? 'read-done' : ''}"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; margin-bottom:8px;"><div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;"><span class="tag">${item.diploma}</span><span class="tag blue">${item.artigo}</span>${st.count > 0 ? `<span class="tag coffee">Revisado ${st.count}x ${st.lastDate ? '• ' + st.lastDate : ''}</span>` : ''}</div><button class="btn ${st.read ? 'btn-outline' : 'btn-primary'}" style="padding:6px 12px; font-size:0.8rem;" onclick="toggleLeiRead('${item.id}')">${st.read ? '✓ Lido nesta rodada' : 'Marcar como lido'}</button></div><p style="line-height:1.55; font-size:0.92rem;">${item.texto}</p></div>`;
       }).join("");
     }
-
-    function answerQuestion(qId, selected, correct) {
-      state.answered[qId] = { selected, correct: selected === correct };
-      saveState();
-      renderAllQuestions();
-      updateProcChart();
+    function toggleLeiRead(id) {
+      const curr = state.leiStatus[id] || { read: false, count: 0, lastDate: "" };
+      if (!curr.read) { curr.read = true; curr.count = (curr.count || 0) + 1; curr.lastDate = new Date().toLocaleDateString("pt-BR"); }
+      else curr.read = false;
+      state.leiStatus[id] = curr; saveState(); renderLeiSeca();
+    }
+    function resetLeiRound() {
+      if (!confirm("Desmarcar os checks desta rodada para reler todos os artigos?")) return;
+      Object.keys(state.leiStatus).forEach(id => { state.leiStatus[id].read = false; });
+      saveState(); renderLeiSeca();
+    }
+    function addLeiSeca() {
+      const diploma = document.getElementById("leiDiploma").value.trim();
+      const artigo = document.getElementById("leiArtigo").value.trim();
+      const texto = document.getElementById("leiTexto").value.trim();
+      if (!diploma || !artigo || !texto) return alert("Preencha diploma, artigo e texto.");
+      state.customLeiSeca.unshift({ id: "lei-custom-" + Date.now(), diploma, artigo, texto });
+      document.getElementById("leiDiploma").value = ""; document.getElementById("leiArtigo").value = ""; document.getElementById("leiTexto").value = "";
+      saveState(); renderLeiSeca();
     }
 
+    // ==================== READING ====================
+    function getAllReadings() { return [...defaultReadings, ...(state.customReadings || [])]; }
+    function renderReadings() {
+      const c = document.getElementById("readingCardsContainer"); if (!c) return;
+      c.innerHTML = getAllReadings().map((r, idx) => `<div class="item-card"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;"><div><span class="tag">${r.categoria}</span><h3 style="margin:6px 0 0;">${r.titulo}</h3></div><div style="display:flex; gap:6px;"><button class="icon-btn" onclick="speakTextByIndex(${idx}, 1)">🔊 1.0x</button><button class="icon-btn blue" onclick="speakTextByIndex(${idx}, 0.75)">🐢 0.75x</button></div></div><p class="reading-passage">${r.texto}</p></div>`).join("");
+    }
+    function speakTextByIndex(idx, rate) {
+      const item = getAllReadings()[idx];
+      if (!item || !("speechSynthesis" in window)) return alert("Navegador sem suporte a voz.");
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(item.texto); u.lang = "en-US"; u.rate = rate; window.speechSynthesis.speak(u);
+    }
+    function addCustomReading() {
+      const titulo = document.getElementById("customReadTitle").value.trim();
+      const texto = document.getElementById("customReadText").value.trim();
+      if (!titulo || !texto) return alert("Preencha o título e o trecho.");
+      state.customReadings.unshift({ id: "read-custom-" + Date.now(), categoria: "Meu Trecho", titulo, texto });
+      document.getElementById("customReadTitle").value = ""; document.getElementById("customReadText").value = "";
+      saveState(); renderReadings();
+    }
+
+    // ==================== QUESTÕES ====================
+    function getAllProcQuestions() { return [...baseQuestions, ...(state.customQuestions || [])]; }
+    function renderQuestionList(containerId, list) {
+      const c = document.getElementById(containerId); if (!c) return;
+      c.innerHTML = list.map(q => {
+        const saved = state.answered[q.id];
+        return `<div class="question-box" id="box-${q.id}"><div class="q-meta"><span class="tag">${q.disciplina}</span><span class="tag blue">${q.origem || "Importada"}</span></div><p style="font-weight:700; margin-bottom:10px; line-height:1.45;">${q.enunciado}</p><div>${q.alternativas.map((alt, i) => { let cls = "option-item"; if (saved) { if (i === q.correta) cls += " correct"; else if (i === saved.selected && !saved.correct) cls += " wrong"; } return `<div class="${cls}" onclick="answerQuestion('${q.id}', ${i}, ${q.correta})"><span>${alt}</span><button class="strike-btn" onclick="event.stopPropagation(); this.parentElement.classList.toggle('struck')">✂</button></div>`; }).join("")}</div><div class="explanation-box ${saved ? "show" : ""}"><strong>${saved ? (saved.correct ? "✅ Resposta Correta!" : "❌ Resposta Incorreta.") : ""}</strong><p style="margin-top:4px;">${q.explicacao}</p></div></div>`;
+      }).join("");
+    }
+    function answerQuestion(qId, selected, correct) { state.answered[qId] = { selected, correct: selected === correct }; saveState(); renderAllQuestions(); updateProcChart(); }
     function renderProcQuestions() {
-      const filter = document.getElementById("procFilter").value;
+      const f = document.getElementById("procFilter").value;
       const all = getAllProcQuestions();
-      const filtered = filter === "Todas" ? all : all.filter(q => q.disciplina === filter);
-      renderQuestionList("procQuestionsList", filtered);
+      renderQuestionList("procQuestionsList", f === "Todas" ? all : all.filter(q => q.disciplina === f));
     }
-
     function renderAllQuestions() {
       renderProcQuestions();
       renderQuestionList("ptQuestionsList", ptQuestions);
       renderQuestionList("infoQuestionsList", infoQuestions);
       renderQuestionList("rlmQuestionsList", rlmQuestions);
     }
-
     function importCustomQuestions() {
       try {
         const parsed = JSON.parse(document.getElementById("importJsonArea").value);
         if (!Array.isArray(parsed)) throw new Error("O JSON precisa ser uma lista [...].");
-        parsed.forEach((q, idx) => {
-          state.customQuestions.push({
-            id: "custom-" + Date.now() + "-" + idx,
-            disciplina: q.disciplina || "Constitucional",
-            origem: q.origem || "Questão Importada",
-            enunciado: q.enunciado,
-            alternativas: q.alternativas,
-            correta: Number(q.correta),
-            explicacao: q.explicacao || "Sem comentário informado."
-          });
-        });
-        document.getElementById("importJsonArea").value = "";
-        saveState();
-        renderProcQuestions();
-        alert("Questões importadas com sucesso!");
-      } catch (err) {
-        alert("Erro ao importar JSON: " + err.message);
-      }
+        parsed.forEach((q, idx) => state.customQuestions.push({ id: "custom-" + Date.now() + "-" + idx, disciplina: q.disciplina || "Constitucional", origem: q.origem || "Questão Importada", enunciado: q.enunciado, alternativas: q.alternativas, correta: Number(q.correta), explicacao: q.explicacao || "Sem comentário." }));
+        document.getElementById("importJsonArea").value = ""; saveState(); renderProcQuestions(); alert("Questões importadas!");
+      } catch (err) { alert("Erro: " + err.message); }
     }
 
     // ==================== GRÁFICO & KPIs ====================
     let procChartInstance = null;
     function updateProcChart() {
-      const ctx = document.getElementById("procChart");
-      if (!ctx) return;
+      const ctx = document.getElementById("procChart"); if (!ctx) return;
       const allProcIds = new Set(getAllProcQuestions().map(q => q.id));
       let acertos = 0, erros = 0;
-      Object.entries(state.answered).forEach(([id, res]) => {
-        if (allProcIds.has(id)) {
-          if (res.correct) acertos++;
-          else erros++;
-        }
-      });
+      Object.entries(state.answered).forEach(([id, res]) => { if (allProcIds.has(id)) { if (res.correct) acertos++; else erros++; } });
       if (procChartInstance) procChartInstance.destroy();
-      procChartInstance = new Chart(ctx, {
-        type: "doughnut",
-        data: {
-          labels: ["Acertos", "Erros"],
-          datasets: [{
-            data: (acertos + erros === 0) ? [1, 0] : [acertos, erros],
-            backgroundColor: (acertos + erros === 0) ? ["#DCEAF3", "#E5D8CE"] : ["#3D998D", "#C95B5B"],
-            borderWidth: 0
-          }]
-        },
-        options: {
-          plugins: {
-            legend: { position: "bottom" }
-          }
-        }
-      });
+      procChartInstance = new Chart(ctx, { type: "doughnut", data: { labels: ["Acertos", "Erros"], datasets: [{ data: (acertos + erros === 0) ? [1, 0] : [acertos, erros], backgroundColor: (acertos + erros === 0) ? ["#DCEAF3", "#E5D8CE"] : ["#3D998D", "#C95B5B"], borderWidth: 0 }] }, options: { plugins: { legend: { position: "bottom" } } } });
     }
-
     function updateKPIs() {
       const vals = Object.values(state.answered);
-      const total = vals.length;
-      const hits = vals.filter(v => v.correct).length;
-      const rate = total ? Math.round((hits / total) * 100) : 0;
+      const total = vals.length, hits = vals.filter(v => v.correct).length;
+      const leiReads = Object.values(state.leiStatus || {}).reduce((acc, s) => acc + (s.count || 0), 0);
+      const mastered = Object.values(state.cardStatus || {}).filter(v => v === "dominado").length;
       document.getElementById("kpiTotalQ").textContent = total;
-      document.getElementById("kpiAccRate").textContent = rate + "%";
-      document.getElementById("kpiXP").textContent = (hits * 15 + (total - hits) * 5) + " XP";
+      document.getElementById("kpiAccRate").textContent = (total ? Math.round((hits / total) * 100) : 0) + "%";
+      document.getElementById("kpiXP").textContent = (hits * 15 + (total - hits) * 5 + leiReads * 10 + mastered * 5) + " XP";
     }
 
     // ==================== SÚMULAS ====================
     function renderSumulas() {
-      const container = document.getElementById("sumulasList");
-      if (!container) return;
-      container.innerHTML = state.sumulas.map((s, i) => `
-        <div class="item-card">
-          <div style="display:flex; justify-content:space-between; align-items:center;">
-            <span class="tag">${s.tribunal} — ${s.ref}</span>
-            <button class="strike-btn" onclick="deleteSumula(${i})" title="Remover">🗑</button>
-          </div>
-          <p style="margin-top:8px; line-height:1.45;">${s.texto}</p>
-        </div>
-      `).join("");
+      const c = document.getElementById("sumulasList"); if (!c) return;
+      c.innerHTML = state.sumulas.map((s, i) => `<div class="item-card"><div style="display:flex; justify-content:space-between; align-items:center;"><span class="tag">${s.tribunal} — ${s.ref}</span><button class="strike-btn" onclick="deleteSumula(${i})">🗑</button></div><p style="margin-top:8px; line-height:1.45;">${s.texto}</p></div>`).join("");
     }
     function addSumula() {
-      const tribunal = document.getElementById("sumTribunal").value.trim();
-      const ref = document.getElementById("sumRef").value.trim();
-      const texto = document.getElementById("sumTexto").value.trim();
-      if (!tribunal || !ref || !texto) return alert("Preencha tribunal, referência e texto.");
+      const tribunal = document.getElementById("sumTribunal").value.trim(), ref = document.getElementById("sumRef").value.trim(), texto = document.getElementById("sumTexto").value.trim();
+      if (!tribunal || !ref || !texto) return alert("Preencha todos os campos.");
       state.sumulas.unshift({ tribunal, ref, texto });
-      document.getElementById("sumTribunal").value = "";
-      document.getElementById("sumRef").value = "";
-      document.getElementById("sumTexto").value = "";
-      saveState();
-      renderSumulas();
+      document.getElementById("sumTribunal").value = ""; document.getElementById("sumRef").value = ""; document.getElementById("sumTexto").value = "";
+      saveState(); renderSumulas();
     }
-    function deleteSumula(i) {
-      state.sumulas.splice(i, 1);
-      saveState();
-      renderSumulas();
-    }
+    function deleteSumula(i) { state.sumulas.splice(i, 1); saveState(); renderSumulas(); }
 
-    // ==================== INGLÊS ====================
+    // ==================== INGLÊS (SPEAKING & WRITING) ====================
     const engPhrases = [
       { en: "Could you please clarify the main deadline for this legal opinion?", pt: "Você poderia, por favor, esclarecer o prazo principal para este parecer jurídico?" },
       { en: "Consistency is more important than perfection when studying for exams.", pt: "Constância é mais importante do que perfeição ao estudar para provas." },
-      { en: "Let's review the contract clauses carefully before signing.", pt: "Vamos revisar as cláusulas do contrato com cuidado antes de assinar." }
+      { en: "Let's review the contract clauses carefully before signing.", pt: "Vamos revisar as cláusulas do contrato com cuidado antes de assinar." },
+      { en: "The court has scheduled a hearing for next Tuesday morning.", pt: "O tribunal agendou uma audiência para a próxima terça-feira de manhã." },
+      { en: "I need to double-check this statute before drafting the motion.", pt: "Preciso conferir novamente esta lei antes de redigir a petição." },
+      { en: "We should focus on the most frequently tested legal topics first.", pt: "Devemos focar primeiro nos temas jurídicos mais cobrados." },
+      { en: "Could you speak a little more slowly, please?", pt: "Você poderia falar um pouco mais devagar, por favor?" },
+      { en: "Reading aloud helps improve both pronunciation and confidence.", pt: "Ler em voz alta ajuda a melhorar tanto a pronúncia quanto a confiança." },
+      { en: "This book has been an inspiring part of my evening routine.", pt: "Este livro tem sido uma parte inspiradora da minha rotina noturna." },
+      { en: "Let's summarize the key arguments in three clear bullet points.", pt: "Vamos resumir os argumentos principais em três tópicos claros." },
+      { en: "I prefer calm classical music while reviewing complex cases.", pt: "Prefiro música clássica calma enquanto reviso casos complexos." },
+      { en: "Thank you for your patience and detailed explanation.", pt: "Obrigada pela sua paciência e explicação detalhada." }
     ];
-    let engIdx = 0;
-    function nextEngPhrase() {
-      engIdx = (engIdx + 1) % engPhrases.length;
+    const writingPrompts = [
+      "Prompt: descreva em 3 a 5 frases como foi sua rotina de estudos hoje.",
+      "Prompt: resuma em inglês um artigo da CF/88 ou súmula que você revisou.",
+      "Prompt: escreva sobre um livro ou série que você gosta e por que recomenda.",
+      "Prompt: descreva seus objetivos de estudo para os próximos 6 meses."
+    ];
+    let engIdx = 0, promptIdx = 0;
+    function renderEngPhrase() {
       document.getElementById("engPhrase").textContent = `"${engPhrases[engIdx].en}"`;
       document.getElementById("engTrans").textContent = engPhrases[engIdx].pt;
-      document.getElementById("speechResult").textContent = "";
     }
+    function nextEngPhrase() { engIdx = (engIdx + 1) % engPhrases.length; renderEngPhrase(); document.getElementById("speechResult").textContent = ""; }
+    function nextWritingPrompt() { promptIdx = (promptIdx + 1) % writingPrompts.length; document.getElementById("writingPromptText").textContent = writingPrompts[promptIdx]; }
     function speakEnglish(rate) {
-      if (!("speechSynthesis" in window)) return alert("Seu navegador não suporta leitura em voz alta.");
+      if (!("speechSynthesis" in window)) return alert("Navegador sem suporte a voz.");
       window.speechSynthesis.cancel();
-      const utter = new SpeechSynthesisUtterance(engPhrases[engIdx].en);
-      utter.lang = "en-US";
-      utter.rate = rate;
-      window.speechSynthesis.speak(utter);
+      const u = new SpeechSynthesisUtterance(engPhrases[engIdx].en); u.lang = "en-US"; u.rate = rate; window.speechSynthesis.speak(u);
     }
     function startSpeaking() {
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) return alert("Reconhecimento de voz não suportado neste navegador.");
-      const rec = new SR();
-      rec.lang = "en-US";
-      const out = document.getElementById("speechResult");
-      out.textContent = "Ouvindo... fale a frase em inglês agora.";
-      rec.onresult = (e) => {
-        out.textContent = "Você disse: \"" + e.results[0][0].transcript + "\"";
-      };
-      rec.onerror = () => {
-        out.textContent = "Não foi possível captar o áudio. Verifique a permissão do microfone.";
-      };
+      if (!SR) return alert("Reconhecimento de voz não suportado.");
+      const rec = new SR(); rec.lang = "en-US";
+      const out = document.getElementById("speechResult"); out.textContent = "Ouvindo... fale agora.";
+      rec.onresult = (e) => { out.textContent = "Você disse: \"" + e.results[0][0].transcript + "\""; };
+      rec.onerror = () => { out.textContent = "Não foi possível captar o áudio."; };
       rec.start();
     }
     function saveEngWriting() {
-      const txt = document.getElementById("engWriting").value.trim();
-      if (!txt) return;
+      const txt = document.getElementById("engWriting").value.trim(); if (!txt) return;
       state.engWritings.unshift({ date: new Date().toLocaleDateString("pt-BR"), text: txt });
-      document.getElementById("engWriting").value = "";
-      saveState();
-      renderEngHistory();
+      document.getElementById("engWriting").value = ""; saveState(); renderEngHistory();
     }
     function renderEngHistory() {
-      const c = document.getElementById("engHistory");
-      if (!c) return;
-      c.innerHTML = state.engWritings.map(item => `
-        <div class="item-card" style="padding:10px; margin-bottom:8px;">
-          <span class="tag blue">${item.date}</span>
-          <p style="margin-top:6px; font-size:0.88rem;">${item.text}</p>
-        </div>
-      `).join("");
+      const c = document.getElementById("engHistory"); if (!c) return;
+      c.innerHTML = state.engWritings.map(item => `<div class="item-card" style="padding:10px; margin-bottom:8px;"><span class="tag blue">${item.date}</span><p style="margin-top:6px; font-size:0.88rem;">${item.text}</p></div>`).join("");
     }
 
-    // ==================== YOUTUBE VIDEOAULAS ====================
+    // ==================== YOUTUBE ====================
     function extractYouTubeId(url) {
-      const reg = /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/;
-      const match = url.match(reg);
-      return match ? match[1] : (url.trim().length === 11 ? url.trim() : null);
+      const m = url.match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+      return m ? m[1] : (url.trim().length === 11 ? url.trim() : null);
     }
     function loadVideo(customUrl) {
-      const url = customUrl || document.getElementById("ytUrlInput").value;
-      const id = extractYouTubeId(url);
+      const id = extractYouTubeId(customUrl || document.getElementById("ytUrlInput").value);
       if (!id) return alert("Cole um link válido do YouTube.");
       document.getElementById("ytIframe").src = `https://www.youtube.com/embed/${id}`;
       document.getElementById("videoPlayerWrap").style.display = "block";
@@ -1420,106 +1215,47 @@
     function saveVideoToPlaylist() {
       const url = document.getElementById("ytUrlInput").value.trim();
       const title = document.getElementById("ytTitleInput").value.trim() || "Videoaula salva";
-      if (!extractYouTubeId(url)) return alert("Cole um link válido do YouTube.");
+      if (!extractYouTubeId(url)) return alert("Link inválido.");
       state.playlist.unshift({ url, title, done: false });
-      document.getElementById("ytUrlInput").value = "";
-      document.getElementById("ytTitleInput").value = "";
-      saveState();
-      renderPlaylist();
+      document.getElementById("ytUrlInput").value = ""; document.getElementById("ytTitleInput").value = "";
+      saveState(); renderPlaylist();
     }
     function renderPlaylist() {
-      const c = document.getElementById("playlistContainer");
-      if (!c) return;
-      if (!state.playlist.length) {
-        c.innerHTML = `<p class="subtitle">Nenhuma videoaula salva ainda.</p>`;
-        return;
-      }
-      c.innerHTML = state.playlist.map((v, i) => `
-        <div class="item-card" style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
-          <span style="font-weight:700; ${v.done ? 'text-decoration:line-through; opacity:0.6;' : ''}">${v.title}</span>
-          <div style="display:flex; gap:6px;">
-            <button class="icon-btn" onclick="loadVideo('${v.url}')">▶</button>
-            <button class="icon-btn blue" onclick="toggleVideoDone(${i})">${v.done ? "↺" : "✓"}</button>
-            <button class="icon-btn coffee" onclick="removeVideo(${i})">🗑</button>
-          </div>
-        </div>
-      `).join("");
+      const c = document.getElementById("playlistContainer"); if (!c) return;
+      if (!state.playlist.length) { c.innerHTML = `<p class="subtitle">Nenhuma videoaula salva ainda.</p>`; return; }
+      c.innerHTML = state.playlist.map((v, i) => `<div class="item-card" style="display:flex; justify-content:space-between; align-items:center; gap:10px;"><span style="font-weight:700; ${v.done ? 'text-decoration:line-through; opacity:0.6;' : ''}">${v.title}</span><div style="display:flex; gap:6px;"><button class="icon-btn" onclick="loadVideo('${v.url}')">▶</button><button class="icon-btn blue" onclick="toggleVideoDone(${i})">${v.done ? "↺" : "✓"}</button><button class="icon-btn coffee" onclick="removeVideo(${i})">🗑</button></div></div>`).join("");
     }
     function toggleVideoDone(i) { state.playlist[i].done = !state.playlist[i].done; saveState(); renderPlaylist(); }
     function removeVideo(i) { state.playlist.splice(i, 1); saveState(); renderPlaylist(); }
 
-    // ==================== MÚSICA CLÁSSICA OFFLINE (WEB AUDIO API) ====================
+    // ==================== MÚSICA & POMODORO ====================
     let audioCtx = null, musicTimer = null, isPlaying = false, noteStep = 0;
-    const tracks = {
-      clair: [261.63, 329.63, 392.00, 493.88, 392.00, 329.63, 293.66, 349.23, 440.00, 523.25, 440.00, 349.23],
-      canon: [293.66, 220.00, 246.94, 185.00, 196.00, 146.83, 196.00, 220.00],
-      nocturne: [233.08, 293.66, 349.23, 466.16, 440.00, 392.00, 349.23, 311.13]
-    };
+    const tracks = { clair: [261.63,329.63,392.00,493.88,392.00,329.63,293.66,349.23,440.00,523.25,440.00,349.23], canon: [293.66,220.00,246.94,185.00,196.00,146.83,196.00,220.00], nocturne: [233.08,293.66,349.23,466.16,440.00,392.00,349.23,311.13] };
     function toggleMusic() {
-      if (isPlaying) {
-        clearInterval(musicTimer);
-        isPlaying = false;
-        document.getElementById("musicToggle").textContent = "▶ Tocar";
-      } else {
+      if (isPlaying) { clearInterval(musicTimer); isPlaying = false; document.getElementById("musicToggle").textContent = "▶ Tocar"; }
+      else {
         if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         if (audioCtx.state === "suspended") audioCtx.resume();
-        isPlaying = true;
-        noteStep = 0;
-        document.getElementById("musicToggle").textContent = "⏸ Pausar";
+        isPlaying = true; noteStep = 0; document.getElementById("musicToggle").textContent = "⏸ Pausar";
         musicTimer = setInterval(() => {
-          const trackName = document.getElementById("musicTrack").value;
-          const seq = tracks[trackName] || tracks.clair;
-          const freq = seq[noteStep % seq.length];
-          noteStep++;
-          const osc = audioCtx.createOscillator();
-          const gain = audioCtx.createGain();
-          osc.type = "sine";
-          osc.frequency.value = freq;
-          gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
-          gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 0.12);
-          gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.4);
-          osc.connect(gain);
-          gain.connect(audioCtx.destination);
-          osc.start();
-          osc.stop(audioCtx.currentTime + 1.45);
+          const seq = tracks[document.getElementById("musicTrack").value] || tracks.clair;
+          const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+          osc.type = "sine"; osc.frequency.value = seq[noteStep++ % seq.length];
+          gain.gain.setValueAtTime(0.001, audioCtx.currentTime); gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 0.12); gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.4);
+          osc.connect(gain); gain.connect(audioCtx.destination); osc.start(); osc.stop(audioCtx.currentTime + 1.45);
         }, 900);
       }
     }
-
-    // ==================== POMODORO ====================
     let pomoSeconds = 25 * 60, pomoInterval = null;
-    function updatePomoDisplay() {
-      const m = String(Math.floor(pomoSeconds / 60)).padStart(2, "0");
-      const s = String(pomoSeconds % 60).padStart(2, "0");
-      document.getElementById("pomoDisplay").textContent = `${m}:${s}`;
-    }
+    function updatePomoDisplay() { document.getElementById("pomoDisplay").textContent = `${String(Math.floor(pomoSeconds / 60)).padStart(2,"0")}:${String(pomoSeconds % 60).padStart(2,"0")}`; }
     function togglePomodoro() {
-      if (pomoInterval) {
-        clearInterval(pomoInterval);
-        pomoInterval = null;
-        document.getElementById("pomoToggle").textContent = "Iniciar";
-      } else {
+      if (pomoInterval) { clearInterval(pomoInterval); pomoInterval = null; document.getElementById("pomoToggle").textContent = "Iniciar"; }
+      else {
         document.getElementById("pomoToggle").textContent = "Pausar";
-        pomoInterval = setInterval(() => {
-          if (pomoSeconds > 0) {
-            pomoSeconds--;
-            updatePomoDisplay();
-          } else {
-            clearInterval(pomoInterval);
-            pomoInterval = null;
-            document.getElementById("pomoToggle").textContent = "Iniciar";
-            alert("Ciclo Pomodoro concluído! Faça uma pausa e beba água.");
-          }
-        }, 1000);
+        pomoInterval = setInterval(() => { if (pomoSeconds > 0) { pomoSeconds--; updatePomoDisplay(); } else { clearInterval(pomoInterval); pomoInterval = null; document.getElementById("pomoToggle").textContent = "Iniciar"; alert("Ciclo Pomodoro concluído!"); } }, 1000);
       }
     }
-    function resetPomodoro() {
-      clearInterval(pomoInterval);
-      pomoInterval = null;
-      pomoSeconds = 25 * 60;
-      document.getElementById("pomoToggle").textContent = "Iniciar";
-      updatePomoDisplay();
-    }
+    function resetPomodoro() { clearInterval(pomoInterval); pomoInterval = null; pomoSeconds = 25 * 60; document.getElementById("pomoToggle").textContent = "Iniciar"; updatePomoDisplay(); }
 
     // ==================== NAVEGAÇÃO & TEMA ====================
     function openTab(id, btn) {
@@ -1528,6 +1264,7 @@
       document.getElementById(id).classList.add("active");
       if (btn) btn.classList.add("active");
       if (id === "procuradorias") updateProcChart();
+      if (id === "cards") renderCurrentCard();
     }
     function jumpToTab(id) {
       const btn = [...document.querySelectorAll(".tab-btn")].find(b => b.getAttribute("onclick").includes(`'${id}'`));
@@ -1546,46 +1283,26 @@
       document.getElementById("themeBtn").textContent = state.theme === "light" ? "🌙 Escuro" : "☀️ Claro";
       saveState();
     }
-
-    // ==================== BACKUP ====================
     function exportBackup() {
-      const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "estudio-raquel-backup.json";
-      a.click();
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" })); a.download = "estudio-raquel-backup.json"; a.click();
     }
-    function importBackup(event) {
-      const file = event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        try {
-          state = JSON.parse(e.target.result);
-          saveState();
-          init();
-          alert("Backup restaurado com sucesso!");
-        } catch {
-          alert("Arquivo de backup inválido.");
-        }
-      };
-      reader.readAsText(file);
+    function importBackup(e) {
+      const f = e.target.files[0]; if (!f) return;
+      const r = new FileReader(); r.onload = (ev) => { try { state = JSON.parse(ev.target.result); saveState(); init(); alert("Backup restaurado!"); } catch { alert("Backup inválido."); } }; r.readAsText(f);
     }
-    function resetStats() {
-      if (!confirm("Zerar todas as respostas registradas?")) return;
-      state.answered = {};
-      saveState();
-      renderAllQuestions();
-      updateProcChart();
-    }
+    function resetStats() { if (!confirm("Zerar respostas?")) return; state.answered = {}; saveState(); renderAllQuestions(); updateProcChart(); }
 
-    // ==================== INICIALIZAÇÃO ====================
+    // ==================== INIT ====================
     function renderUI() {
       document.documentElement.setAttribute("data-theme", state.theme || "light");
       document.getElementById("themeBtn").textContent = (state.theme || "light") === "light" ? "🌙 Escuro" : "☀️ Claro";
       renderMascot();
       renderAllQuestions();
+      renderLeiSeca();
       renderSumulas();
+      renderCurrentCard();
+      renderEngPhrase();
+      renderReadings();
       renderEngHistory();
       renderPlaylist();
       updateKPIs();
