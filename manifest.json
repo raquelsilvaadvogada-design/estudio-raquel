@@ -1,0 +1,8 @@
+{
+  "name": "Estúdio da Raquel",
+  "short_name": "Estúdio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#3D998D"
+}
