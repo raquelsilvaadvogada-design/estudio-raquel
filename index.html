@@ -425,14 +425,10 @@
       </div>
 
       <div class="header-controls">
-        <div class="pill-widget" title="Música clássica sintetizada offline no navegador">
+        <div class="pill-widget" title="Mini-player de música clássica para estudo (carrega só ao abrir)">
           <span>🎻</span>
-          <select id="musicTrack" class="mini-select" aria-label="Escolher trilha clássica">
-            <option value="clair">Clair de Lune (suave)</option>
-            <option value="canon">Canon em Ré (foco)</option>
-            <option value="nocturne">Nocturne (calmo)</option>
-          </select>
-          <button id="musicToggle" class="icon-btn" onclick="toggleMusic()">▶ Tocar</button>
+          <span>Clássica</span>
+          <button id="musicToggle" class="icon-btn" onclick="toggleMusicPlayer()" aria-expanded="false" aria-controls="classicalMiniPlayer">▶ Abrir</button>
         </div>
 
         <div class="pill-widget" title="Timer Pomodoro de estudos">
@@ -445,6 +441,17 @@
         <button class="icon-btn coffee" onclick="toggleTheme()" id="themeBtn">🌙 Escuro</button>
       </div>
     </header>
+
+    <div id="classicalMiniPlayer" style="display:none; margin: -6px 0 16px auto; max-width: 360px; background: var(--surface-solid); border: 1px solid var(--surface-border); border-radius: 16px; padding: 10px 12px; box-shadow: 0 8px 24px rgba(92, 64, 51, 0.08);">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px;">
+        <span style="font-size:0.82rem; font-weight:700; color:var(--coffee);">🎻 Música Clássica para Estudo</span>
+        <div style="display:flex; gap:6px;">
+          <button type="button" class="icon-btn" onclick="toggleMusicPlayer()" title="Recolher mini-player (continua tocando)">▾ Recolher</button>
+          <button type="button" class="icon-btn coffee" onclick="closeMusicPlayer()" title="Parar e fechar player">✕</button>
+        </div>
+      </div>
+      <iframe id="classicalYtIframe" width="100%" height="152" style="border:0; border-radius:10px; display:block;" title="Playlist de música clássica para estudo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    </div>
 
     <nav class="tabs" role="tablist">
       <button class="tab-btn active" onclick="openTab('home', this)">🏡 Início</button>
@@ -1291,22 +1298,33 @@
     function removeVideo(i) { state.playlist.splice(i, 1); saveState(); renderPlaylist(); }
 
     // ==================== MÚSICA & POMODORO ====================
-    let audioCtx = null, musicTimer = null, isPlaying = false, noteStep = 0;
-    const tracks = { clair: [261.63,329.63,392.00,493.88,392.00,329.63,293.66,349.23,440.00,523.25,440.00,349.23], canon: [293.66,220.00,246.94,185.00,196.00,146.83,196.00,220.00], nocturne: [233.08,293.66,349.23,466.16,440.00,392.00,349.23,311.13] };
-    function toggleMusic() {
-      if (isPlaying) { clearInterval(musicTimer); isPlaying = false; document.getElementById("musicToggle").textContent = "▶ Tocar"; }
-      else {
-        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        if (audioCtx.state === "suspended") audioCtx.resume();
-        isPlaying = true; noteStep = 0; document.getElementById("musicToggle").textContent = "⏸ Pausar";
-        musicTimer = setInterval(() => {
-          const seq = tracks[document.getElementById("musicTrack").value] || tracks.clair;
-          const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
-          osc.type = "sine"; osc.frequency.value = seq[noteStep++ % seq.length];
-          gain.gain.setValueAtTime(0.001, audioCtx.currentTime); gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 0.12); gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.4);
-          osc.connect(gain); gain.connect(audioCtx.destination); osc.start(); osc.stop(audioCtx.currentTime + 1.45);
-        }, 900);
+    const CLASSICAL_PLAYLIST_URL = "https://www.youtube.com/embed/videoseries?list=PLw-VjHDlEOgs6tW3aJ0PmsB00pTr91r9K";
+    let musicPlayerOpen = false;
+    function toggleMusicPlayer() {
+      const wrap = document.getElementById("classicalMiniPlayer");
+      const btn = document.getElementById("musicToggle");
+      const iframe = document.getElementById("classicalYtIframe");
+      musicPlayerOpen = !musicPlayerOpen;
+      if (musicPlayerOpen) {
+        if (!iframe.getAttribute("src")) iframe.setAttribute("src", CLASSICAL_PLAYLIST_URL);
+        wrap.style.display = "block";
+        btn.textContent = "▾ Recolher";
+        btn.setAttribute("aria-expanded", "true");
+      } else {
+        wrap.style.display = "none";
+        btn.textContent = iframe.getAttribute("src") ? "🎻 Player" : "▶ Abrir";
+        btn.setAttribute("aria-expanded", "false");
       }
+    }
+    function closeMusicPlayer() {
+      const wrap = document.getElementById("classicalMiniPlayer");
+      const btn = document.getElementById("musicToggle");
+      const iframe = document.getElementById("classicalYtIframe");
+      iframe.removeAttribute("src");
+      wrap.style.display = "none";
+      musicPlayerOpen = false;
+      btn.textContent = "▶ Abrir";
+      btn.setAttribute("aria-expanded", "false");
     }
     let pomoSeconds = 25 * 60, pomoInterval = null;
     function updatePomoDisplay() { document.getElementById("pomoDisplay").textContent = `${String(Math.floor(pomoSeconds / 60)).padStart(2,"0")}:${String(pomoSeconds % 60).padStart(2,"0")}`; }
