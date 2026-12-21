@@ -16,5 +16,95 @@
     "tribunal": "STJ",
     "ref": "Súmula 613",
     "texto": "Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental."
+  },
+  {
+    "id": "sum-stf-sv10",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 10",
+    "texto": "Viola a cláusula de reserva de plenário (CF, artigo 97) a decisão de órgão fracionário de tribunal que, embora não declare expressamente a inconstitucionalidade de lei ou ato normativo do Poder Público, afasta sua incidência, no todo ou em parte."
+  },
+  {
+    "id": "sum-stf-sv17",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 17",
+    "texto": "Durante o período previsto no parágrafo 1º do artigo 100 da Constituição, não incidem juros de mora sobre os precatórios que nele sejam pagos."
+  },
+  {
+    "id": "sum-stf-266",
+    "tribunal": "STF",
+    "ref": "Súmula 266",
+    "texto": "Não cabe mandado de segurança contra lei em tese."
+  },
+  {
+    "id": "sum-stf-346",
+    "tribunal": "STF",
+    "ref": "Súmula 346",
+    "texto": "A administração pública pode declarar a nulidade dos seus próprios atos."
+  },
+  {
+    "id": "sum-stf-473",
+    "tribunal": "STF",
+    "ref": "Súmula 473",
+    "texto": "A administração pode anular seus próprios atos, quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos; ou revogá-los, por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos, e ressalvada, em todos os casos, a apreciação judicial."
+  },
+  {
+    "id": "sum-stj-325",
+    "tribunal": "STJ",
+    "ref": "Súmula 325",
+    "texto": "A remessa oficial devolve ao Tribunal o reexame de todas as parcelas da condenação suportadas pela Fazenda Pública, inclusive dos honorários de advogado."
+  },
+  {
+    "id": "sum-stj-393",
+    "tribunal": "STJ",
+    "ref": "Súmula 393",
+    "texto": "A exceção de pré-executividade é admissível na execução fiscal relativamente às matérias conhecíveis de ofício que não demandem dilação probatória."
+  },
+  {
+    "id": "sum-stj-435",
+    "tribunal": "STJ",
+    "ref": "Súmula 435",
+    "texto": "Presume-se dissolvida irregularmente a empresa que deixar de funcionar no seu domicílio fiscal, sem comunicação aos órgãos competentes, legitimando o redirecionamento da execução fiscal para o sócio-gerente."
+  },
+  {
+    "id": "sum-stj-521",
+    "tribunal": "STJ",
+    "ref": "Súmula 521",
+    "texto": "A legitimidade para a execução fiscal de multa pendente de pagamento imposta em sentença condenatória é exclusiva da Procuradoria da Fazenda Pública."
+  },
+  {
+    "id": "sum-stj-629",
+    "tribunal": "STJ",
+    "ref": "Súmula 629",
+    "texto": "Quanto ao dano ambiental, é admitida a condenação do réu à obrigação de fazer ou à de não fazer cumulada com a de indenizar."
+  },
+  {
+    "id": "sum-tst-303-i",
+    "tribunal": "TST",
+    "ref": "Súmula 303, I",
+    "texto": "Em dissídio individual, está sujeita ao reexame necessário, mesmo na vigência da Constituição Federal de 1988, decisão contrária à Fazenda Pública, salvo quando a condenação não ultrapassar o valor correspondente a: a) 1.000 salários mínimos para a União e as respectivas autarquias e fundações de direito público; b) 500 salários mínimos para os Estados, o Distrito Federal, as respectivas autarquias e fundações de direito público e os Municípios que constituam capitais dos Estados; c) 100 salários mínimos para todos os demais Municípios e respectivas autarquias e fundações de direito público."
+  },
+  {
+    "id": "sum-tst-331-v",
+    "tribunal": "TST",
+    "ref": "Súmula 331, V",
+    "texto": "Os entes integrantes da Administração Pública direta e indireta respondem subsidiariamente, nas mesmas condições do item IV, caso evidenciada a sua conduta culposa no cumprimento das obrigações da Lei n.º 8.666, de 21.06.1993, especialmente na fiscalização do cumprimento das obrigações contratuais e legais da prestadora de serviço como empregadora. A aludida responsabilidade não decorre de mero inadimplemento das obrigações trabalhistas assumidas pela empresa regularmente contratada."
+  },
+  {
+    "id": "sum-tst-363",
+    "tribunal": "TST",
+    "ref": "Súmula 363",
+    "texto": "A contratação de servidor público, após a Constituição da República de 1988, sem prévia aprovação em concurso público, encontra óbice no respectivo art. 37, II e § 2º, somente lhe conferindo direito ao pagamento da contraprestação pactuada, em relação ao número de horas trabalhadas, respeitado o valor da hora do salário mínimo, e dos valores referentes aos depósitos do FGTS."
+  },
+  {
+    "id": "sum-tst-390-i",
+    "tribunal": "TST",
+    "ref": "Súmula 390, I",
+    "texto": "O servidor público celetista da administração direta, autárquica ou fundacional é beneficiário da estabilidade prevista no art. 41 da CF/1988."
+  },
+  {
+    "id": "sum-tst-455",
+    "tribunal": "TST",
+    "ref": "Súmula 455",
+    "texto": "À sociedade de economia mista não se aplica a vedação à equiparação prevista no art. 37, XIII, da CF/1988, pois, ao admitir empregados sob o regime da CLT, equipara-se a empregador privado, conforme disposto no art. 173, § 1º, II, da CF/1988."
   }
 ]

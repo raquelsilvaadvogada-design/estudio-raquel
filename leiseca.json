@@ -94,5 +94,125 @@
     "diploma": "Lei 6.938/1981",
     "artigo": "Art. 14, §1º — Responsabilidade Ambiental Objetiva",
     "texto": "Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade."
+  },
+  {
+    "id": "lei-cf-29",
+    "diploma": "CF/88",
+    "artigo": "Art. 29, caput — Lei Orgânica Municipal",
+    "texto": "O Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos."
+  },
+  {
+    "id": "lei-cf-37-ii",
+    "diploma": "CF/88",
+    "artigo": "Art. 37, II — Concurso Público",
+    "texto": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração."
+  },
+  {
+    "id": "lei-cf-37-xxi",
+    "diploma": "CF/88",
+    "artigo": "Art. 37, XXI — Licitação Pública",
+    "texto": "Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações."
+  },
+  {
+    "id": "lei-cf-97",
+    "diploma": "CF/88",
+    "artigo": "Art. 97 — Reserva de Plenário",
+    "texto": "Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público."
+  },
+  {
+    "id": "lei-cf-150-vi-a",
+    "diploma": "CF/88",
+    "artigo": "Art. 150, VI, a — Imunidade Tributária Recíproca",
+    "texto": "Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios instituir impostos sobre patrimônio, renda ou serviços, uns dos outros."
+  },
+  {
+    "id": "lei-cpc-75-i-iii",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 75, I a III — Representação da Fazenda em Juízo",
+    "texto": "Serão representados em juízo, ativa e passivamente: I - a União, pela Advocacia-Geral da União, diretamente ou mediante órgão vinculado; II - o Estado e o Distrito Federal, por seus procuradores; III - o Município, por seu prefeito, procurador ou Associação de Representação de Municípios, quando expressamente autorizada."
+  },
+  {
+    "id": "lei-cpc-85-p3",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 85, §3º — Honorários contra a Fazenda Pública",
+    "texto": "Nas causas em que a Fazenda Pública for parte, a fixação dos honorários observará os critérios estabelecidos nos incisos I a IV do § 2º e os seguintes percentuais: I - mínimo de 10% e máximo de 20% até 200 salários-mínimos; II - mínimo de 8% e máximo de 10% acima de 200 até 2.000 salários-mínimos; III - mínimo de 5% e máximo de 8% acima de 2.000 até 20.000 salários-mínimos; IV - mínimo de 3% e máximo de 5% acima de 20.000 até 100.000 salários-mínimos; V - mínimo de 1% e máximo de 3% acima de 100.000 salários-mínimos."
+  },
+  {
+    "id": "lei-cpc-534-p2",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 534, §2º — Cumprimento de Sentença contra a Fazenda",
+    "texto": "No cumprimento de sentença que impuser à Fazenda Pública o dever de pagar quantia certa, a multa de 10% e os honorários de 10% previstos no art. 523, § 1º, não se aplicam à Fazenda Pública."
+  },
+  {
+    "id": "lei-cpc-535",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 535, caput — Impugnação da Fazenda Pública",
+    "texto": "A Fazenda Pública será intimada na pessoa de seu representante judicial, por carga, remessa ou meio eletrônico, para, querendo, no prazo de 30 (trinta) dias e nos próprios autos, impugnar a execução."
+  },
+  {
+    "id": "lei-cpc-910",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 910, caput — Execução de Título Extrajudicial contra a Fazenda",
+    "texto": "Na execução fundada em título extrajudicial, a Fazenda Pública será citada para opor embargos em 30 (trinta) dias."
+  },
+  {
+    "id": "lei-14133-11",
+    "diploma": "Lei 14.133/2021",
+    "artigo": "Art. 11 — Objetivos do Processo Licitatório",
+    "texto": "O processo licitatório tem por objetivos: I - assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto; II - assegurar tratamento isonômico entre os licitantes, bem como a justa competição; III - evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos; IV - incentivar a inovação e o desenvolvimento nacional sustentável."
+  },
+  {
+    "id": "lei-14133-74",
+    "diploma": "Lei 14.133/2021",
+    "artigo": "Art. 74, caput — Inexigibilidade de Licitação",
+    "texto": "É inexigível a licitação quando inviável a competição, em especial nos casos de: I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos; II - contratação de profissional do setor artístico; III - serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização; IV - credenciamento; V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha."
+  },
+  {
+    "id": "lei-14133-75-i-ii",
+    "diploma": "Lei 14.133/2021",
+    "artigo": "Art. 75, I e II — Dispensa em Razão do Valor",
+    "texto": "É dispensável a licitação: I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de compras e serviços em geral, não abrangidos pelo inciso I deste artigo (valores atualizados anualmente por decreto federal)."
+  },
+  {
+    "id": "lei-14133-124",
+    "diploma": "Lei 14.133/2021",
+    "artigo": "Art. 124 — Alteração dos Contratos Administrativos",
+    "texto": "Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes casos: I - unilateralmente pela Administração (modificação do projeto/especificações ou acréscimo/diminuição quantitativa nos limites permitidos); II - por acordo entre as partes (substituição da garantia, regime de execução, forma de pagamento ou restabelecimento do equilíbrio econômico-financeiro)."
+  },
+  {
+    "id": "lei-14133-137",
+    "diploma": "Lei 14.133/2021",
+    "artigo": "Art. 137, caput — Extinção dos Contratos",
+    "texto": "Constituirão motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa: I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais; II - desatendimento das determinações regulares; III - alteração social ou modificação que prejudique a execução; IV - decretação de falência ou insolvência civil; V - caso fortuito ou força maior; VI e VII - atrasos na licença ambiental ou liberação de área; VIII - razões de interesse público; IX - descumprimento de reserva de cargos."
+  },
+  {
+    "id": "lei-clt-3",
+    "diploma": "CLT",
+    "artigo": "Art. 3º, caput — Conceito de Empregado",
+    "texto": "Considera-se empregado toda pessoa física que prestar serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário."
+  },
+  {
+    "id": "lei-clt-11",
+    "diploma": "CLT",
+    "artigo": "Art. 11, I — Prescrição Trabalhista",
+    "texto": "A pretensão quanto a créditos resultantes das relações de trabalho prescreve em cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho."
+  },
+  {
+    "id": "lei-clt-484-a",
+    "diploma": "CLT",
+    "artigo": "Art. 484-A — Extinção do Contrato por Acordo",
+    "texto": "O contrato de trabalho poderá ser extinto por acordo entre empregado e empregador, caso em que serão devidas as seguintes verbas trabalhistas: I - por metade: o aviso prévio, se indenizado, e a indenização sobre o saldo do FGTS (20%); II - na integralidade, as demais verbas trabalhistas (saque limitado a 80% do FGTS, sem seguro-desemprego)."
+  },
+  {
+    "id": "lei-clt-790-a",
+    "diploma": "CLT",
+    "artigo": "Art. 790-A — Isenção de Custas da Fazenda Pública",
+    "texto": "São isentos do pagamento de custas, além dos beneficiários de justiça gratuita: I - a União, os Estados, o Distrito Federal, os Municípios e respectivas autarquias e fundações públicas federais, estaduais ou municipais que não explorem atividade econômica; II - o Ministério Público do Trabalho."
+  },
+  {
+    "id": "lei-clt-884",
+    "diploma": "CLT",
+    "artigo": "Art. 884, caput — Embargos à Execução Trabalhista",
+    "texto": "Garantida a execução ou penhorados os bens, terá o executado 5 (cinco) dias para apresentar embargos, cabendo igual prazo ao exequente para impugnação (observado o prazo de 30 dias para a Fazenda Pública conforme art. 1º-B da Lei 9.494/1997)."
   }
 ]
