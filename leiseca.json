@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lei-cf-1",
+    "diploma": "CF/88",
+    "artigo": "Art. 1º — Fundamentos da República",
+    "texto": "A República Federativa do Brasil tem como fundamentos: I - soberania; II - cidadania; III - dignidade da pessoa humana; IV - valores sociais do trabalho e da livre iniciativa; V - pluralismo político."
+  },
+  {
+    "id": "lei-cf-5-caput",
+    "diploma": "CF/88",
+    "artigo": "Art. 5º, caput — Igualdade",
+    "texto": "Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade."
+  },
+  {
+    "id": "lei-cf-30",
+    "diploma": "CF/88",
+    "artigo": "Art. 30, I e II — Competência dos Municípios",
+    "texto": "Compete aos Municípios: I - legislar sobre assuntos de interesse local; II - suplementar a legislação federal e a estadual no que couber."
+  },
+  {
+    "id": "lei-cf-37",
+    "diploma": "CF/88",
+    "artigo": "Art. 37, caput — Princípios (LIMPE)",
+    "texto": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência."
+  },
+  {
+    "id": "lei-cf-37-p6",
+    "diploma": "CF/88",
+    "artigo": "Art. 37, §6º — Responsabilidade Civil do Estado",
+    "texto": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+  },
+  {
+    "id": "lei-cf-100",
+    "diploma": "CF/88",
+    "artigo": "Art. 100, caput — Precatórios",
+    "texto": "Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos."
+  },
+  {
+    "id": "lei-cf-225",
+    "diploma": "CF/88",
+    "artigo": "Art. 225, caput — Meio Ambiente",
+    "texto": "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações."
+  },
+  {
+    "id": "lei-cpc-183",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 183 — Prazos em dobro da Fazenda",
+    "texto": "A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação pessoal."
+  },
+  {
+    "id": "lei-cpc-496",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 496 — Remessa Necessária",
+    "texto": "Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depois de confirmada pelo tribunal, a sentença proferida contra a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público (observadas as dispensas dos §§3º e 4º)."
+  },
+  {
+    "id": "lei-cpc-300",
+    "diploma": "CPC/2015",
+    "artigo": "Art. 300 — Tutela de Urgência",
+    "texto": "A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo."
+  },
+  {
+    "id": "lei-14133-5",
+    "diploma": "Lei 14.133/2021",
+    "artigo": "Art. 5º — Princípios das Licitações",
+    "texto": "Legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável."
+  },
+  {
+    "id": "lei-14133-28",
+    "diploma": "Lei 14.133/2021",
+    "artigo": "Art. 28 — Modalidades de Licitação",
+    "texto": "São modalidades de licitação: I - pregão; II - concorrência; III - concurso; IV - leilão; V - diálogo competitivo."
+  },
+  {
+    "id": "lei-cc-99",
+    "diploma": "Código Civil",
+    "artigo": "Art. 99 — Classificação dos Bens Públicos",
+    "texto": "São bens públicos: I - os de uso comum do povo; II - os de uso especial; III - os dominicais."
+  },
+  {
+    "id": "lei-cc-102",
+    "diploma": "Código Civil",
+    "artigo": "Art. 102 — Usucapião de Bens Públicos",
+    "texto": "Os bens públicos não estão sujeitos a usucapião."
+  },
+  {
+    "id": "lei-clt-2",
+    "diploma": "CLT",
+    "artigo": "Art. 2º, caput — Conceito de Empregador",
+    "texto": "Considera-se empregador a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço."
+  },
+  {
+    "id": "lei-6938-14",
+    "diploma": "Lei 6.938/1981",
+    "artigo": "Art. 14, §1º — Responsabilidade Ambiental Objetiva",
+    "texto": "Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade."
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "procuradorias": [
+    {
+      "id": "proc-1",
+      "disciplina": "Constitucional",
+      "origem": "CF/88 — Art. 37, §6º",
+      "enunciado": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros:",
+      "alternativas": [
+        "A) Subjetivamente, exigindo dolo.",
+        "B) Objetivamente, assegurado o direito de regresso nos casos de dolo ou culpa.",
+        "C) De forma apenas subsidiária.",
+        "D) Objetivamente, vedado o regresso."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 37, §6º da CF/88: responsabilidade objetiva com direito de regresso contra o agente em caso de dolo ou culpa."
+    },
+    {
+      "id": "proc-2",
+      "disciplina": "Constitucional",
+      "origem": "CF/88 — Art. 30, I e II",
+      "enunciado": "Compete aos Municípios, nos termos do art. 30 da Constituição Federal:",
+      "alternativas": [
+        "A) Legislar sobre direito penal.",
+        "B) Legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber.",
+        "C) Apenas executar leis estaduais.",
+        "D) Instituir imposto sobre grandes fortunas."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 30, I e II da CF/88."
+    },
+    {
+      "id": "proc-3",
+      "disciplina": "Administrativo",
+      "origem": "Súmula Vinculante 13 — STF",
+      "enunciado": "A vedação ao nepotismo na Súmula Vinculante 13 do STF abrange parentes até o:",
+      "alternativas": [
+        "A) Primeiro grau.",
+        "B) Segundo grau.",
+        "C) Terceiro grau, inclusive, em linha reta, colateral ou por afinidade.",
+        "D) Quarto grau."
+      ],
+      "correta": 2,
+      "explicacao": "Texto literal da Súmula Vinculante 13 do STF."
+    },
+    {
+      "id": "proc-4",
+      "disciplina": "Administrativo",
+      "origem": "Lei 14.133/2021 — Art. 28",
+      "enunciado": "NÃO é modalidade de licitação prevista na Nova Lei de Licitações (Lei 14.133/2021):",
+      "alternativas": [
+        "A) Pregão",
+        "B) Diálogo competitivo",
+        "C) Tomada de preços",
+        "D) Leilão"
+      ],
+      "correta": 2,
+      "explicacao": "A Lei 14.133/2021 extinguiu a tomada de preços e o convite, mantendo pregão, concorrência, concurso, leilão e diálogo competitivo."
+    },
+    {
+      "id": "proc-5",
+      "disciplina": "Processo Civil",
+      "origem": "CPC/2015 — Art. 183",
+      "enunciado": "O prazo em dobro da Fazenda Pública para suas manifestações processuais inicia-se a partir da:",
+      "alternativas": [
+        "A) Publicação simples.",
+        "B) Intimação pessoal.",
+        "C) Juntada do AR.",
+        "D) Prolação da sentença."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 183 do CPC/2015."
+    },
+    {
+      "id": "proc-6",
+      "disciplina": "Processo Civil",
+      "origem": "CPC/2015 — Art. 496",
+      "enunciado": "A remessa necessária (duplo grau de jurisdição obrigatório) aplica-se à sentença proferida:",
+      "alternativas": [
+        "A) Contra empresas privadas.",
+        "B) Contra a União, Estados, DF, Municípios e suas autarquias e fundações de direito público (salvo exceções legais).",
+        "C) Que homologa acordo entre particulares.",
+        "D) Em qualquer ação de família."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 496, I, do CPC/2015."
+    },
+    {
+      "id": "proc-7",
+      "disciplina": "Civil",
+      "origem": "Código Civil — Art. 102",
+      "enunciado": "Quanto à possibilidade de aquisição por usucapião, os bens públicos:",
+      "alternativas": [
+        "A) Podem ser usucapidos em 10 anos.",
+        "B) Não estão sujeitos a usucapião.",
+        "C) Podem ser usucapidos se forem dominicais.",
+        "D) Podem ser usucapidos após 15 anos de posse."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 102 do Código Civil: 'Os bens públicos não estão sujeitos a usucapião.'"
+    },
+    {
+      "id": "proc-8",
+      "disciplina": "Ambiental",
+      "origem": "Súmula 613 — STJ",
+      "enunciado": "De acordo com a Súmula 613 do STJ, em tema de Direito Ambiental:",
+      "alternativas": [
+        "A) Admite-se a teoria do fato consumado.",
+        "B) Não se admite a aplicação da teoria do fato consumado.",
+        "C) A reparação depende de culpa grave.",
+        "D) A indenização prescreve em 3 anos."
+      ],
+      "correta": 1,
+      "explicacao": "Texto literal da Súmula 613 do STJ."
+    },
+    {
+      "id": "proc-9",
+      "disciplina": "Trabalho",
+      "origem": "CLT — Art. 2º",
+      "enunciado": "Nos termos da CLT, quem assume os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço é o:",
+      "alternativas": [
+        "A) Preposto eventual.",
+        "B) Empregador.",
+        "C) Terceirizado.",
+        "D) Tomador sem vínculo."
+      ],
+      "correta": 1,
+      "explicacao": "Art. 2º, caput, da CLT (princípio da alteridade)."
+    },
+    {
+      "id": "proc-10",
+      "disciplina": "Processo do Trabalho",
+      "origem": "CLT — Execução Trabalhista",
+      "enunciado": "A execução contra a Fazenda Pública na Justiça do Trabalho observa, em regra, o regime de:",
+      "alternativas": [
+        "A) Penhora imediata de bens públicos de uso comum.",
+        "B) Precatórios ou Requisição de Pequeno Valor (RPV), conforme o art. 100 da CF.",
+        "C) Prisão civil do gestor.",
+        "D) Arresto sem citação."
+      ],
+      "correta": 1,
+      "explicacao": "Conforme art. 100 da CF/88 e art. 884 da CLT, os débitos da Fazenda seguem o regime de precatório ou RPV."
+    }
+  ],
+  "portugues": [
+    {
+      "id": "pt-1",
+      "disciplina": "Português",
+      "origem": "Conectivos",
+      "enunciado": "Qual conectivo expressa ideia de CONCESSÃO?",
+      "alternativas": [
+        "A) PORTANTO",
+        "B) CONQUANTO",
+        "C) PORQUE",
+        "D) LOGO"
+      ],
+      "correta": 1,
+      "explicacao": "'Conquanto' equivale a 'embora', 'ainda que' (concessiva)."
+    },
+    {
+      "id": "pt-2",
+      "disciplina": "Português",
+      "origem": "Pontuação",
+      "enunciado": "Assinale a frase em que há erro de pontuação:",
+      "alternativas": [
+        "A) Ontem, revisamos a lei seca.",
+        "B) O parecer jurídico, foi protocolado no prazo.",
+        "C) Embora chovesse, fomos à aula.",
+        "D) Brasília, capital federal, sedia os tribunais superiores."
+      ],
+      "correta": 1,
+      "explicacao": "Não se separa o sujeito ('O parecer jurídico') do verbo ('foi protocolado') com vírgula simples."
+    },
+    {
+      "id": "pt-3",
+      "disciplina": "Português",
+      "origem": "Crase",
+      "enunciado": "Em qual alternativa o uso da crase é PROIBIDO?",
+      "alternativas": [
+        "A) À medida que estudo, aprendo.",
+        "B) Voltei à escola.",
+        "C) Começou à estudar cedo.",
+        "D) Referiu-se à súmula do STF."
+      ],
+      "correta": 2,
+      "explicacao": "Não se usa crase antes de verbo ('estudar')."
+    }
+  ],
+  "informatica": [
+    {
+      "id": "info-1",
+      "disciplina": "Informática",
+      "origem": "Segurança",
+      "enunciado": "Malware que criptografa dados da vítima e exige resgate:",
+      "alternativas": [
+        "A) Phishing",
+        "B) Ransomware",
+        "C) Adware",
+        "D) Firewall"
+      ],
+      "correta": 1,
+      "explicacao": "Ransomware sequestra dados por criptografia."
+    },
+    {
+      "id": "info-2",
+      "disciplina": "Informática",
+      "origem": "Atalhos",
+      "enunciado": "Qual atalho abre uma nova janela anônima no Google Chrome?",
+      "alternativas": [
+        "A) Ctrl + N",
+        "B) Ctrl + T",
+        "C) Ctrl + Shift + N",
+        "D) Ctrl + W"
+      ],
+      "correta": 2,
+      "explicacao": "Ctrl + Shift + N abre janela anônima no Chrome."
+    }
+  ],
+  "rlm": [
+    {
+      "id": "rlm-1",
+      "disciplina": "Raciocínio Lógico",
+      "origem": "Negação",
+      "enunciado": "A negação de 'Se o servidor entrega o processo no prazo, então o juiz analisa o pedido' é:",
+      "alternativas": [
+        "A) Se não entrega, não analisa.",
+        "B) O servidor entrega no prazo E o juiz não analisa o pedido.",
+        "C) Não entrega OU analisa.",
+        "D) Não entrega E não analisa."
+      ],
+      "correta": 1,
+      "explicacao": "Regra do MANÉ (P ∧ ¬Q)."
+    },
+    {
+      "id": "rlm-2",
+      "disciplina": "Raciocínio Lógico",
+      "origem": "Equivalência",
+      "enunciado": "Uma proposição equivalente a 'Se chove, então a rua fica molhada' é:",
+      "alternativas": [
+        "A) Se a rua não fica molhada, então não chove.",
+        "B) Se não chove, então a rua não fica molhada.",
+        "C) Chove e a rua não fica molhada.",
+        "D) A rua fica molhada ou chove."
+      ],
+      "correta": 0,
+      "explicacao": "Equivalência contrapositiva: ¬Q → ¬P."
+    }
+  ]
+}

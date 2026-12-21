@@ -1,0 +1,104 @@
+[
+  {
+    "id": "fc-1",
+    "deck": "Procuradorias",
+    "front": "Qual é o prazo da Fazenda Pública para suas manifestações no CPC/2015?",
+    "back": "Prazo em dobro, contado da intimação pessoal (art. 183 do CPC)."
+  },
+  {
+    "id": "fc-2",
+    "deck": "Procuradorias",
+    "front": "Bens públicos podem ser adquiridos por usucapião?",
+    "back": "Não! Art. 102 do Código Civil e CF/88."
+  },
+  {
+    "id": "fc-3",
+    "deck": "Procuradorias",
+    "front": "Quais são as 5 modalidades de licitação da Lei 14.133/2021?",
+    "back": "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28)."
+  },
+  {
+    "id": "fc-4",
+    "deck": "Procuradorias",
+    "front": "O que diz a Súmula 613 do STJ?",
+    "back": "Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental."
+  },
+  {
+    "id": "fc-5",
+    "deck": "Procuradorias",
+    "front": "Qual o teor da Súmula Vinculante 37 (STF)?",
+    "back": "Não cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob o fundamento de isonomia."
+  },
+  {
+    "id": "fc-6",
+    "deck": "Procuradorias",
+    "front": "A responsabilidade civil por dano ambiental depende de culpa?",
+    "back": "Não. É objetiva (art. 14, §1º, Lei 6.938/1981)."
+  },
+  {
+    "id": "fc-7",
+    "deck": "Inglês",
+    "front": "What does 'statute of limitations' mean?",
+    "back": "Prazo prescricional / prescrição."
+  },
+  {
+    "id": "fc-8",
+    "deck": "Inglês",
+    "front": "What does 'breach of contract' mean?",
+    "back": "Descumprimento / quebra de contrato."
+  },
+  {
+    "id": "fc-9",
+    "deck": "Inglês",
+    "front": "What does 'due process of law' mean?",
+    "back": "Devido processo legal."
+  },
+  {
+    "id": "fc-10",
+    "deck": "Inglês",
+    "front": "What does 'to file a lawsuit' mean?",
+    "back": "Ajuizar uma ação judicial."
+  },
+  {
+    "id": "fc-11",
+    "deck": "Português",
+    "front": "Valor semântico do conectivo 'CONQUANTO'",
+    "back": "Concessão (equivale a 'embora', 'ainda que')."
+  },
+  {
+    "id": "fc-12",
+    "deck": "Português",
+    "front": "Valor semântico do conectivo 'DESTARTE'",
+    "back": "Conclusão (equivale a 'portanto', 'logo')."
+  },
+  {
+    "id": "fc-13",
+    "deck": "Português",
+    "front": "Pode usar vírgula entre sujeito e verbo?",
+    "back": "Não! É erro clássico de pontuação em concursos."
+  },
+  {
+    "id": "fc-14",
+    "deck": "Informática",
+    "front": "Qual malware criptografa dados e pede resgate?",
+    "back": "Ransomware."
+  },
+  {
+    "id": "fc-15",
+    "deck": "Informática",
+    "front": "Qual atalho abre uma aba anônima no Google Chrome?",
+    "back": "Ctrl + Shift + N."
+  },
+  {
+    "id": "fc-16",
+    "deck": "RLM",
+    "front": "Como negar a condicional 'Se P, então Q'?",
+    "back": "Mantém a primeira E nega a segunda (P ∧ ¬Q) — regra do MANÉ."
+  },
+  {
+    "id": "fc-17",
+    "deck": "RLM",
+    "front": "Qual é a equivalência contrapositiva de 'P → Q'?",
+    "back": "¬Q → ¬P (inverte e nega ambas)."
+  }
+]

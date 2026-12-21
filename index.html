@@ -803,7 +803,7 @@
                   customReadings: Array.isArray(cleanRemote.customReadings) ? cleanRemote.customReadings : [],
                   customCards: Array.isArray(cleanRemote.customCards) ? cleanRemote.customCards : [],
                   cardStatus: cleanRemote.cardStatus || {},
-                  sumulas: Array.isArray(cleanRemote.sumulas) ? cleanRemote.sumulas : defaultState.sumulas,
+                  sumulas: mergeUniqueById(Array.isArray(cleanRemote.sumulas) ? cleanRemote.sumulas : [], defaultSumulas, sumulaFallbackKey),
                   engWritings: Array.isArray(cleanRemote.engWritings) ? cleanRemote.engWritings : [],
                   playlist: Array.isArray(cleanRemote.playlist) ? cleanRemote.playlist : []
                 };
@@ -827,100 +827,82 @@
       }
     }
 
-    // ==================== LEI SECA BASE (REPERTÓRIO 6 MESES) ====================
-    const defaultLeiSeca = [
-      { id: "lei-cf-1", diploma: "CF/88", artigo: "Art. 1º — Fundamentos da República", texto: "A República Federativa do Brasil tem como fundamentos: I - soberania; II - cidadania; III - dignidade da pessoa humana; IV - valores sociais do trabalho e da livre iniciativa; V - pluralismo político." },
-      { id: "lei-cf-5-caput", diploma: "CF/88", artigo: "Art. 5º, caput — Igualdade", texto: "Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade." },
-      { id: "lei-cf-30", diploma: "CF/88", artigo: "Art. 30, I e II — Competência dos Municípios", texto: "Compete aos Municípios: I - legislar sobre assuntos de interesse local; II - suplementar a legislação federal e a estadual no que couber." },
-      { id: "lei-cf-37", diploma: "CF/88", artigo: "Art. 37, caput — Princípios (LIMPE)", texto: "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência." },
-      { id: "lei-cf-37-p6", diploma: "CF/88", artigo: "Art. 37, §6º — Responsabilidade Civil do Estado", texto: "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa." },
-      { id: "lei-cf-100", diploma: "CF/88", artigo: "Art. 100, caput — Precatórios", texto: "Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos." },
-      { id: "lei-cf-225", diploma: "CF/88", artigo: "Art. 225, caput — Meio Ambiente", texto: "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações." },
-      { id: "lei-cpc-183", diploma: "CPC/2015", artigo: "Art. 183 — Prazos em dobro da Fazenda", texto: "A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação pessoal." },
-      { id: "lei-cpc-496", diploma: "CPC/2015", artigo: "Art. 496 — Remessa Necessária", texto: "Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depois de confirmada pelo tribunal, a sentença proferida contra a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público (observadas as dispensas dos §§3º e 4º)." },
-      { id: "lei-cpc-300", diploma: "CPC/2015", artigo: "Art. 300 — Tutela de Urgência", texto: "A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo." },
-      { id: "lei-14133-5", diploma: "Lei 14.133/2021", artigo: "Art. 5º — Princípios das Licitações", texto: "Legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável." },
-      { id: "lei-14133-28", diploma: "Lei 14.133/2021", artigo: "Art. 28 — Modalidades de Licitação", texto: "São modalidades de licitação: I - pregão; II - concorrência; III - concurso; IV - leilão; V - diálogo competitivo." },
-      { id: "lei-cc-99", diploma: "Código Civil", artigo: "Art. 99 — Classificação dos Bens Públicos", texto: "São bens públicos: I - os de uso comum do povo; II - os de uso especial; III - os dominicais." },
-      { id: "lei-cc-102", diploma: "Código Civil", artigo: "Art. 102 — Usucapião de Bens Públicos", texto: "Os bens públicos não estão sujeitos a usucapião." },
-      { id: "lei-clt-2", diploma: "CLT", artigo: "Art. 2º, caput — Conceito de Empregador", texto: "Considera-se empregador a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço." },
-      { id: "lei-6938-14", diploma: "Lei 6.938/1981", artigo: "Art. 14, §1º — Responsabilidade Ambiental Objetiva", texto: "Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade." }
-    ];
+    // ==================== BASES MODULARES (CARREGADAS VIA JSON) ====================
+    let defaultLeiSeca = [];
+    let defaultFlashcards = [];
+    let defaultReadings = [];
+    let defaultSumulas = [];
+    let baseQuestions = [];
+    let ptQuestions = [];
+    let infoQuestions = [];
+    let rlmQuestions = [];
 
-    // ==================== FLASHCARDS BASE (6 MESES) ====================
-    const defaultFlashcards = [
-      { id: "fc-1", deck: "Procuradorias", front: "Qual é o prazo da Fazenda Pública para suas manifestações no CPC/2015?", back: "Prazo em dobro, contado da intimação pessoal (art. 183 do CPC)." },
-      { id: "fc-2", deck: "Procuradorias", front: "Bens públicos podem ser adquiridos por usucapião?", back: "Não! Art. 102 do Código Civil e CF/88." },
-      { id: "fc-3", deck: "Procuradorias", front: "Quais são as 5 modalidades de licitação da Lei 14.133/2021?", back: "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28)." },
-      { id: "fc-4", deck: "Procuradorias", front: "O que diz a Súmula 613 do STJ?", back: "Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental." },
-      { id: "fc-5", deck: "Procuradorias", front: "Qual o teor da Súmula Vinculante 37 (STF)?", back: "Não cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob o fundamento de isonomia." },
-      { id: "fc-6", deck: "Procuradorias", front: "A responsabilidade civil por dano ambiental depende de culpa?", back: "Não. É objetiva (art. 14, §1º, Lei 6.938/1981)." },
-      { id: "fc-7", deck: "Inglês", front: "What does 'statute of limitations' mean?", back: "Prazo prescricional / prescrição." },
-      { id: "fc-8", deck: "Inglês", front: "What does 'breach of contract' mean?", back: "Descumprimento / quebra de contrato." },
-      { id: "fc-9", deck: "Inglês", front: "What does 'due process of law' mean?", back: "Devido processo legal." },
-      { id: "fc-10", deck: "Inglês", front: "What does 'to file a lawsuit' mean?", back: "Ajuizar uma ação judicial." },
-      { id: "fc-11", deck: "Português", front: "Valor semântico do conectivo 'CONQUANTO'", back: "Concessão (equivale a 'embora', 'ainda que')." },
-      { id: "fc-12", deck: "Português", front: "Valor semântico do conectivo 'DESTARTE'", back: "Conclusão (equivale a 'portanto', 'logo')." },
-      { id: "fc-13", deck: "Português", front: "Pode usar vírgula entre sujeito e verbo?", back: "Não! É erro clássico de pontuação em concursos." },
-      { id: "fc-14", deck: "Informática", front: "Qual malware criptografa dados e pede resgate?", back: "Ransomware." },
-      { id: "fc-15", deck: "Informática", front: "Qual atalho abre uma aba anônima no Google Chrome?", back: "Ctrl + Shift + N." },
-      { id: "fc-16", deck: "RLM", front: "Como negar a condicional 'Se P, então Q'?", back: "Mantém a primeira E nega a segunda (P ∧ ¬Q) — regra do MANÉ." },
-      { id: "fc-17", deck: "RLM", front: "Qual é a equivalência contrapositiva de 'P → Q'?", back: "¬Q → ¬P (inverte e nega ambas)." }
-    ];
+    function sumulaFallbackKey(s) {
+      return s ? `${s.tribunal || ""}::${s.ref || ""}` : "";
+    }
 
-    // ==================== READING BASE (DOMÍNIO PÚBLICO) ====================
-    const defaultReadings = [
-      {
-        id: "read-psalm-23", categoria: "Bíblia (KJV)", titulo: "Psalm 23 (Complete)",
-        texto: `The LORD is my shepherd; I shall not want.\nHe maketh me to lie down in green pastures: he leadeth me beside the still waters.\nHe restoreth my soul: he leadeth me in the paths of righteousness for his name's sake.\nYea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\nThou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.\nSurely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.`
-      },
-      {
-        id: "read-1cor-13", categoria: "Bíblia (KJV)", titulo: "1 Corinthians 13:4–7",
-        texto: `Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,\nDoth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;\nRejoiceth not in iniquity, but rejoiceth in the truth;\nBeareth all things, believeth all things, hopeth all things, endureth all things.`
-      },
-      {
-        id: "read-prov-3", categoria: "Bíblia (KJV)", titulo: "Proverbs 3:5–6",
-        texto: `Trust in the LORD with all thine heart; and lean not unto thine own understanding.\nIn all thy ways acknowledge him, and he shall direct thy paths.`
-      },
-      {
-        id: "read-holmes-1", categoria: "Sherlock Holmes (Domínio Público)", titulo: "A Scandal in Bohemia — Arthur Conan Doyle (Opening)",
-        texto: `To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind.`
-      },
-      {
-        id: "read-holmes-2", categoria: "Sherlock Holmes (Domínio Público)", titulo: "The Hound of the Baskervilles — Opening Reflection",
-        texto: `Mr. Sherlock Holmes, who was usually very late in the mornings, save upon those not infrequent occasions when he was up all night, was seated at the breakfast table. I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before.`
+    function mergeUniqueById(primaryList, secondaryList, fallbackKeyFn) {
+      const result = [];
+      const seenIds = new Set();
+      const seenKeys = new Set();
+      const addItem = (item) => {
+        if (!item) return;
+        const hasId = item.id !== undefined && item.id !== null && item.id !== "";
+        const key = fallbackKeyFn ? fallbackKeyFn(item) : null;
+        if (hasId && seenIds.has(item.id)) return;
+        if (key && seenKeys.has(key)) return;
+        if (hasId) seenIds.add(item.id);
+        if (key) seenKeys.add(key);
+        result.push(item);
+      };
+      (primaryList || []).forEach(addItem);
+      (secondaryList || []).forEach(addItem);
+      return result;
+    }
+
+    async function loadDatabases() {
+      const fetchJson = async (url, fallback) => {
+        try {
+          const res = await fetch(url);
+          if (!res.ok) throw new Error(`HTTP ${res.status} ao carregar ${url}`);
+          return await res.json();
+        } catch (err) {
+          console.warn(`Falha ao carregar ${url}:`, err);
+          return fallback;
+        }
+      };
+
+      const [questoesData, leiData, sumulasData, flashcardsData, readingData] = await Promise.all([
+        fetchJson("./questoes.json", {}),
+        fetchJson("./leiseca.json", []),
+        fetchJson("./sumulas.json", []),
+        fetchJson("./flashcards.json", []),
+        fetchJson("./reading.json", [])
+      ]);
+
+      if (Array.isArray(questoesData)) {
+        baseQuestions = mergeUniqueById(questoesData.filter(q => !["Português", "Informática", "Raciocínio Lógico"].includes(q.disciplina)));
+        ptQuestions = mergeUniqueById(questoesData.filter(q => q.disciplina === "Português"));
+        infoQuestions = mergeUniqueById(questoesData.filter(q => q.disciplina === "Informática"));
+        rlmQuestions = mergeUniqueById(questoesData.filter(q => q.disciplina === "Raciocínio Lógico"));
+      } else if (questoesData && typeof questoesData === "object") {
+        baseQuestions = mergeUniqueById(questoesData.procuradorias || []);
+        ptQuestions = mergeUniqueById(questoesData.portugues || []);
+        infoQuestions = mergeUniqueById(questoesData.informatica || []);
+        rlmQuestions = mergeUniqueById(questoesData.rlm || []);
       }
-    ];
 
-    // ==================== QUESTÕES BASE (REPERTÓRIO 6 MESES) ====================
-    const baseQuestions = [
-      { id: "proc-1", disciplina: "Constitucional", origem: "CF/88 — Art. 37, §6º", enunciado: "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros:", alternativas: ["A) Subjetivamente, exigindo dolo.", "B) Objetivamente, assegurado o direito de regresso nos casos de dolo ou culpa.", "C) De forma apenas subsidiária.", "D) Objetivamente, vedado o regresso."], correta: 1, explicacao: "Art. 37, §6º da CF/88: responsabilidade objetiva com direito de regresso contra o agente em caso de dolo ou culpa." },
-      { id: "proc-2", disciplina: "Constitucional", origem: "CF/88 — Art. 30, I e II", enunciado: "Compete aos Municípios, nos termos do art. 30 da Constituição Federal:", alternativas: ["A) Legislar sobre direito penal.", "B) Legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber.", "C) Apenas executar leis estaduais.", "D) Instituir imposto sobre grandes fortunas."], correta: 1, explicacao: "Art. 30, I e II da CF/88." },
-      { id: "proc-3", disciplina: "Administrativo", origem: "Súmula Vinculante 13 — STF", enunciado: "A vedação ao nepotismo na Súmula Vinculante 13 do STF abrange parentes até o:", alternativas: ["A) Primeiro grau.", "B) Segundo grau.", "C) Terceiro grau, inclusive, em linha reta, colateral ou por afinidade.", "D) Quarto grau."], correta: 2, explicacao: "Texto literal da Súmula Vinculante 13 do STF." },
-      { id: "proc-4", disciplina: "Administrativo", origem: "Lei 14.133/2021 — Art. 28", enunciado: "NÃO é modalidade de licitação prevista na Nova Lei de Licitações (Lei 14.133/2021):", alternativas: ["A) Pregão", "B) Diálogo competitivo", "C) Tomada de preços", "D) Leilão"], correta: 2, explicacao: "A Lei 14.133/2021 extinguiu a tomada de preços e o convite, mantendo pregão, concorrência, concurso, leilão e diálogo competitivo." },
-      { id: "proc-5", disciplina: "Processo Civil", origem: "CPC/2015 — Art. 183", enunciado: "O prazo em dobro da Fazenda Pública para suas manifestações processuais inicia-se a partir da:", alternativas: ["A) Publicação simples.", "B) Intimação pessoal.", "C) Juntada do AR.", "D) Prolação da sentença."], correta: 1, explicacao: "Art. 183 do CPC/2015." },
-      { id: "proc-6", disciplina: "Processo Civil", origem: "CPC/2015 — Art. 496", enunciado: "A remessa necessária (duplo grau de jurisdição obrigatório) aplica-se à sentença proferida:", alternativas: ["A) Contra empresas privadas.", "B) Contra a União, Estados, DF, Municípios e suas autarquias e fundações de direito público (salvo exceções legais).", "C) Que homologa acordo entre particulares.", "D) Em qualquer ação de família."], correta: 1, explicacao: "Art. 496, I, do CPC/2015." },
-      { id: "proc-7", disciplina: "Civil", origem: "Código Civil — Art. 102", enunciado: "Quanto à possibilidade de aquisição por usucapião, os bens públicos:", alternativas: ["A) Podem ser usucapidos em 10 anos.", "B) Não estão sujeitos a usucapião.", "C) Podem ser usucapidos se forem dominicais.", "D) Podem ser usucapidos após 15 anos de posse."], correta: 1, explicacao: "Art. 102 do Código Civil: 'Os bens públicos não estão sujeitos a usucapião.'" },
-      { id: "proc-8", disciplina: "Ambiental", origem: "Súmula 613 — STJ", enunciado: "De acordo com a Súmula 613 do STJ, em tema de Direito Ambiental:", alternativas: ["A) Admite-se a teoria do fato consumado.", "B) Não se admite a aplicação da teoria do fato consumado.", "C) A reparação depende de culpa grave.", "D) A indenização prescreve em 3 anos."], correta: 1, explicacao: "Texto literal da Súmula 613 do STJ." },
-      { id: "proc-9", disciplina: "Trabalho", origem: "CLT — Art. 2º", enunciado: "Nos termos da CLT, quem assume os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço é o:", alternativas: ["A) Preposto eventual.", "B) Empregador.", "C) Terceirizado.", "D) Tomador sem vínculo."], correta: 1, explicacao: "Art. 2º, caput, da CLT (princípio da alteridade)." },
-      { id: "proc-10", disciplina: "Processo do Trabalho", origem: "CLT — Execução Trabalhista", enunciado: "A execução contra a Fazenda Pública na Justiça do Trabalho observa, em regra, o regime de:", alternativas: ["A) Penhora imediata de bens públicos de uso comum.", "B) Precatórios ou Requisição de Pequeno Valor (RPV), conforme o art. 100 da CF.", "C) Prisão civil do gestor.", "D) Arresto sem citação."], correta: 1, explicacao: "Conforme art. 100 da CF/88 e art. 884 da CLT, os débitos da Fazenda seguem o regime de precatório ou RPV." }
-    ];
+      defaultLeiSeca = mergeUniqueById(Array.isArray(leiData) ? leiData : []);
+      defaultSumulas = mergeUniqueById(Array.isArray(sumulasData) ? sumulasData : [], [], sumulaFallbackKey);
+      defaultFlashcards = mergeUniqueById(Array.isArray(flashcardsData) ? flashcardsData : []);
+      defaultReadings = mergeUniqueById(Array.isArray(readingData) ? readingData : []);
 
-    const ptQuestions = [
-      { id: "pt-1", disciplina: "Português", origem: "Conectivos", enunciado: "Qual conectivo expressa ideia de CONCESSÃO?", alternativas: ["A) PORTANTO", "B) CONQUANTO", "C) PORQUE", "D) LOGO"], correta: 1, explicacao: "'Conquanto' equivale a 'embora', 'ainda que' (concessiva)." },
-      { id: "pt-2", disciplina: "Português", origem: "Pontuação", enunciado: "Assinale a frase em que há erro de pontuação:", alternativas: ["A) Ontem, revisamos a lei seca.", "B) O parecer jurídico, foi protocolado no prazo.", "C) Embora chovesse, fomos à aula.", "D) Brasília, capital federal, sedia os tribunais superiores."], correta: 1, explicacao: "Não se separa o sujeito ('O parecer jurídico') do verbo ('foi protocolado') com vírgula simples." },
-      { id: "pt-3", disciplina: "Português", origem: "Crase", enunciado: "Em qual alternativa o uso da crase é PROIBIDO?", alternativas: ["A) À medida que estudo, aprendo.", "B) Voltei à escola.", "C) Começou à estudar cedo.", "D) Referiu-se à súmula do STF."], correta: 2, explicacao: "Não se usa crase antes de verbo ('estudar')." }
-    ];
-
-    const infoQuestions = [
-      { id: "info-1", disciplina: "Informática", origem: "Segurança", enunciado: "Malware que criptografa dados da vítima e exige resgate:", alternativas: ["A) Phishing", "B) Ransomware", "C) Adware", "D) Firewall"], correta: 1, explicacao: "Ransomware sequestra dados por criptografia." },
-      { id: "info-2", disciplina: "Informática", origem: "Atalhos", enunciado: "Qual atalho abre uma nova janela anônima no Google Chrome?", alternativas: ["A) Ctrl + N", "B) Ctrl + T", "C) Ctrl + Shift + N", "D) Ctrl + W"], correta: 2, explicacao: "Ctrl + Shift + N abre janela anônima no Chrome." }
-    ];
-
-    const rlmQuestions = [
-      { id: "rlm-1", disciplina: "Raciocínio Lógico", origem: "Negação", enunciado: "A negação de 'Se o servidor entrega o processo no prazo, então o juiz analisa o pedido' é:", alternativas: ["A) Se não entrega, não analisa.", "B) O servidor entrega no prazo E o juiz não analisa o pedido.", "C) Não entrega OU analisa.", "D) Não entrega E não analisa."], correta: 1, explicacao: "Regra do MANÉ (P ∧ ¬Q)." },
-      { id: "rlm-2", disciplina: "Raciocínio Lógico", origem: "Equivalência", enunciado: "Uma proposição equivalente a 'Se chove, então a rua fica molhada' é:", alternativas: ["A) Se a rua não fica molhada, então não chove.", "B) Se não chove, então a rua não fica molhada.", "C) Chove e a rua não fica molhada.", "D) A rua fica molhada ou chove."], correta: 0, explicacao: "Equivalência contrapositiva: ¬Q → ¬P." }
-    ];
+      state.sumulas = mergeUniqueById(state.sumulas, defaultSumulas, sumulaFallbackKey);
+      state.customQuestions = mergeUniqueById(state.customQuestions);
+      state.customLeiSeca = mergeUniqueById(state.customLeiSeca);
+      state.customCards = mergeUniqueById(state.customCards);
+      state.customReadings = mergeUniqueById(state.customReadings);
+    }
 
     // ==================== ESTADO & PERSISTÊNCIA ====================
     const STORAGE_KEY = "estudio_raquel_state_v4";
@@ -934,11 +916,7 @@
       customReadings: [],
       customCards: [],
       cardStatus: {}, // { cardId: "dominado" | "revisar" }
-      sumulas: [
-        { tribunal: "STF", ref: "Súmula Vinculante 13", texto: "A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive, da autoridade nomeante ou de servidor da mesma pessoa jurídica investido em cargo de direção, chefia ou assessoramento, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta em qualquer dos poderes da União, dos Estados, do Distrito Federal e dos Municípios, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal." },
-        { tribunal: "STF", ref: "Súmula Vinculante 37", texto: "Não cabe ao Poder Judiciário, que não tem função legislativa, aumentar vencimentos de servidores públicos sob o fundamento de isonomia." },
-        { tribunal: "STJ", ref: "Súmula 613", texto: "Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental." }
-      ],
+      sumulas: [],
       engWritings: [],
       playlist: []
     };
@@ -968,7 +946,7 @@
     let cardIndex = 0;
     function getFilteredCards() {
       const deck = document.getElementById("cardDeckFilter")?.value || "Todos";
-      const all = [...defaultFlashcards, ...(state.customCards || [])];
+      const all = mergeUniqueById(defaultFlashcards, state.customCards);
       return deck === "Todos" ? all : all.filter(c => c.deck === deck);
     }
     function renderCurrentCard() {
@@ -1031,7 +1009,7 @@
     }
 
     // ==================== LEI SECA ====================
-    function getAllLeiSeca() { return [...defaultLeiSeca, ...(state.customLeiSeca || [])]; }
+    function getAllLeiSeca() { return mergeUniqueById(defaultLeiSeca, state.customLeiSeca); }
     function renderLeiSeca() {
       const filter = document.getElementById("leiFilter").value;
       const all = getAllLeiSeca();
@@ -1065,7 +1043,7 @@
     }
 
     // ==================== READING ====================
-    function getAllReadings() { return [...defaultReadings, ...(state.customReadings || [])]; }
+    function getAllReadings() { return mergeUniqueById(defaultReadings, state.customReadings); }
     function renderReadings() {
       const c = document.getElementById("readingCardsContainer"); if (!c) return;
       c.innerHTML = getAllReadings().map((r, idx) => `<div class="item-card"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;"><div><span class="tag">${r.categoria}</span><h3 style="margin:6px 0 0;">${r.titulo}</h3></div><div style="display:flex; gap:6px;"><button class="icon-btn" onclick="speakTextByIndex(${idx}, 1)">🔊 1.0x</button><button class="icon-btn blue" onclick="speakTextByIndex(${idx}, 0.75)">🐢 0.75x</button></div></div><p class="reading-passage">${r.texto}</p></div>`).join("");
@@ -1086,7 +1064,7 @@
     }
 
     // ==================== QUESTÕES ====================
-    function getAllProcQuestions() { return [...baseQuestions, ...(state.customQuestions || [])]; }
+    function getAllProcQuestions() { return mergeUniqueById(baseQuestions, state.customQuestions); }
     function renderQuestionList(containerId, list) {
       const c = document.getElementById(containerId); if (!c) return;
       c.innerHTML = list.map(q => {
@@ -1143,7 +1121,7 @@
     function addSumula() {
       const tribunal = document.getElementById("sumTribunal").value.trim(), ref = document.getElementById("sumRef").value.trim(), texto = document.getElementById("sumTexto").value.trim();
       if (!tribunal || !ref || !texto) return alert("Preencha todos os campos.");
-      state.sumulas.unshift({ tribunal, ref, texto });
+      state.sumulas.unshift({ id: "sum-custom-" + Date.now(), tribunal, ref, texto });
       document.getElementById("sumTribunal").value = ""; document.getElementById("sumRef").value = ""; document.getElementById("sumTexto").value = "";
       saveState(); renderSumulas();
     }
@@ -1309,7 +1287,8 @@
       updateProcChart();
     }
 
-    function init() {
+    async function init() {
+      await loadDatabases();
       renderUI();
       initFirestore();
     }
