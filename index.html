@@ -285,6 +285,61 @@
     .item-card { background: var(--surface-solid); border: 1px solid var(--surface-border); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
     .item-card.read-done { border-left: 5px solid var(--success); background: rgba(45, 138, 104, 0.06); }
 
+    /* Roteiro 6 Meses Interativo */
+    .roadmap-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
+    .roadmap-progress-track {
+      width: 100%; height: 10px; border-radius: 999px; background: var(--surface-border);
+      overflow: hidden; margin-bottom: 16px;
+    }
+    .roadmap-progress-fill {
+      height: 100%; width: 0%; border-radius: 999px;
+      background: linear-gradient(90deg, var(--teal), var(--blue));
+      transition: width 0.35s ease;
+    }
+    .roadmap-card {
+      cursor: pointer; text-align: left; transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0;
+    }
+    .roadmap-card:hover { transform: translateY(-3px); border-color: var(--teal); box-shadow: 0 10px 24px rgba(61, 153, 141, 0.16); }
+    .roadmap-card.roadmap-done {
+      border: 2px solid var(--success);
+      background: linear-gradient(135deg, rgba(45, 138, 104, 0.10), rgba(61, 153, 141, 0.08));
+    }
+    .roadmap-card-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 8px; }
+    .roadmap-card-hint { font-size: 0.76rem; font-weight: 700; color: var(--teal-dark); margin-top: 10px; }
+
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 1000; background: rgba(24, 20, 18, 0.55);
+      backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-dialog {
+      width: 100%; max-width: 720px; max-height: 88vh; overflow-y: auto;
+      background: var(--surface-solid); border: 1px solid var(--surface-border);
+      border-radius: 22px; padding: 24px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+      animation: fadeIn 0.2s ease;
+    }
+    .modal-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 14px; }
+    .modal-close {
+      background: var(--coffee-soft); color: var(--coffee); border: none; border-radius: 10px;
+      width: 34px; height: 34px; font-size: 1.1rem; font-weight: 800; cursor: pointer; flex-shrink: 0;
+    }
+    .checklist-item {
+      display: flex; align-items: flex-start; gap: 10px; padding: 10px 12px; margin-bottom: 8px;
+      border-radius: 12px; border: 1px solid var(--surface-border); background: var(--bg-grad-1);
+      cursor: pointer; transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .checklist-item:hover { border-color: var(--teal); }
+    .checklist-item.checked { opacity: 0.78; border-color: var(--success); background: rgba(45, 138, 104, 0.08); }
+    .checklist-item input[type="checkbox"] { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--teal); cursor: pointer; flex-shrink: 0; }
+    .checklist-text { font-size: 0.88rem; line-height: 1.45; }
+    .checklist-item.checked .checklist-text { text-decoration: line-through; }
+    .roadmap-shortcuts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .modal-footer {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 10px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--surface-border);
+    }
+
     /* Flashcards 3D Flip */
     .flashcard-stage {
       perspective: 1000px;
@@ -443,15 +498,14 @@
       </div>
 
       <div class="card" style="margin-top: 18px;">
-        <h3>📅 Roteiro de 6 Meses (Integrado ao Painel)</h3>
-        <div class="grid-3">
-          <div class="item-card"><span class="tag">Mês 1</span><h3>Constitucional &amp; Base</h3><p>CF/88 arts. 1º ao 31 + Pontuação + Segurança da Info + Proposições + Reading (Psalm 23).</p></div>
-          <div class="item-card"><span class="tag blue">Mês 2</span><h3>Administrativo &amp; Lei 14.133</h3><p>Princípios, atos e licitações + Conectivos + Assinatura Digital/PJe + Negações lógicas + Holmes.</p></div>
-          <div class="item-card"><span class="tag coffee">Mês 3</span><h3>Processo Civil &amp; Fazenda</h3><p>CPC arts. 183, 496, prazos e execução fiscal + Crase/Regência + Atalhos/Nuvem + Equivalências.</p></div>
-          <div class="item-card"><span class="tag">Mês 4</span><h3>Trabalho &amp; Proc. Trabalho</h3><p>CLT, terceirização e súmulas TST + Concordância + Planilhas + Diagramas lógicos.</p></div>
-          <div class="item-card"><span class="tag blue">Mês 5</span><h3>Civil &amp; Ambiental</h3><p>Bens públicos, prescrição e dano ambiental (STJ 613) + Interpretação FGV/FCC + LGPD.</p></div>
-          <div class="item-card"><span class="tag coffee">Mês 6</span><h3>Revisão Global (Ciclo 2)</h3><p>Nova rodada de Lei Seca + Flashcards em modo revisão + Bateria de correção em vídeo.</p></div>
+        <div class="roadmap-header">
+          <h3 style="margin-bottom:0;">📅 Roteiro de 6 Meses (Integrado ao Painel)</h3>
+          <span class="tag" id="roadmapProgressBadge">0/6 meses concluídos</span>
         </div>
+        <div class="roadmap-progress-track" aria-label="Progresso geral do roteiro de 6 meses">
+          <div class="roadmap-progress-fill" id="roadmapProgressFill"></div>
+        </div>
+        <div class="grid-3" id="roadmapGrid"></div>
       </div>
 
       <div class="card">
@@ -750,6 +804,30 @@
     </section>
   </div>
 
+  <div id="roadmapModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="roadmapModalTitle" onclick="if (event.target === this) closeRoadmapModal()">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="tag" id="roadmapModalTag">Mês 1</span>
+          <h2 id="roadmapModalTitle" style="margin: 8px 0 4px;">Título do Mês</h2>
+          <p class="subtitle" id="roadmapModalSubtitle" style="margin-bottom:0;"></p>
+        </div>
+        <button class="modal-close" onclick="closeRoadmapModal()" aria-label="Fechar modal">✕</button>
+      </div>
+
+      <h3 style="margin-top: 8px;">✅ Checklist Detalhado do Mês</h3>
+      <div id="roadmapChecklistContainer"></div>
+
+      <h3 style="margin-top: 16px;">⚡ Atalhos Diretos</h3>
+      <div class="roadmap-shortcuts" id="roadmapShortcutsContainer"></div>
+
+      <div class="modal-footer">
+        <button class="btn btn-primary" id="roadmapCompleteBtn" onclick="toggleCurrentMonthComplete()">✓ Marcar mês como concluído</button>
+        <button class="btn btn-outline" onclick="closeRoadmapModal()">Fechar</button>
+      </div>
+    </div>
+  </div>
+
   <script>
     // ==================== FIREBASE FIRESTORE (com fallback localStorage) ====================
     const firebaseConfig = {
@@ -805,7 +883,9 @@
                   cardStatus: cleanRemote.cardStatus || {},
                   sumulas: mergeUniqueById(Array.isArray(cleanRemote.sumulas) ? cleanRemote.sumulas : [], defaultSumulas, sumulaFallbackKey),
                   engWritings: Array.isArray(cleanRemote.engWritings) ? cleanRemote.engWritings : [],
-                  playlist: Array.isArray(cleanRemote.playlist) ? cleanRemote.playlist : []
+                  playlist: Array.isArray(cleanRemote.playlist) ? cleanRemote.playlist : [],
+                  roadmapChecklist: cleanRemote.roadmapChecklist || {},
+                  roadmapCompletedMonths: cleanRemote.roadmapCompletedMonths || {}
                 };
                 localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
                 renderUI();
@@ -918,7 +998,9 @@
       cardStatus: {}, // { cardId: "dominado" | "revisar" }
       sumulas: [],
       engWritings: [],
-      playlist: []
+      playlist: [],
+      roadmapChecklist: {},
+      roadmapCompletedMonths: {}
     };
 
     let state = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || defaultState;
@@ -927,6 +1009,8 @@
     if (!state.customReadings) state.customReadings = [];
     if (!state.customCards) state.customCards = [];
     if (!state.cardStatus) state.cardStatus = {};
+    if (!state.roadmapChecklist) state.roadmapChecklist = {};
+    if (!state.roadmapCompletedMonths) state.roadmapCompletedMonths = {};
 
     function saveState() {
       localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -1046,7 +1130,7 @@
     function getAllReadings() { return mergeUniqueById(defaultReadings, state.customReadings); }
     function renderReadings() {
       const c = document.getElementById("readingCardsContainer"); if (!c) return;
-      c.innerHTML = getAllReadings().map((r, idx) => `<div class="item-card"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;"><div><span class="tag">${r.categoria}</span><h3 style="margin:6px 0 0;">${r.titulo}</h3></div><div style="display:flex; gap:6px;"><button class="icon-btn" onclick="speakTextByIndex(${idx}, 1)">🔊 1.0x</button><button class="icon-btn blue" onclick="speakTextByIndex(${idx}, 0.75)">🐢 0.75x</button></div></div><p class="reading-passage">${r.texto}</p></div>`).join("");
+      c.innerHTML = getAllReadings().map((r, idx) => `<div class="item-card" id="reading-${r.id}"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;"><div><span class="tag">${r.categoria}</span><h3 style="margin:6px 0 0;">${r.titulo}</h3></div><div style="display:flex; gap:6px;"><button class="icon-btn" onclick="speakTextByIndex(${idx}, 1)">🔊 1.0x</button><button class="icon-btn blue" onclick="speakTextByIndex(${idx}, 0.75)">🐢 0.75x</button></div></div><p class="reading-passage">${r.texto}</p></div>`).join("");
     }
     function speakTextByIndex(idx, rate) {
       const item = getAllReadings()[idx];
@@ -1270,11 +1354,268 @@
     }
     function resetStats() { if (!confirm("Zerar respostas?")) return; state.answered = {}; saveState(); renderAllQuestions(); updateProcChart(); }
 
+    // ==================== ROTEIRO DE 6 MESES INTERATIVO ====================
+    const roadmapMonths = [
+      {
+        id: "mes-1",
+        badge: "Mês 1",
+        badgeClass: "",
+        title: "Constitucional & Base",
+        summary: "CF/88 arts. 1º ao 31 + Pontuação + Segurança da Info + Proposições + Reading (Psalm 23).",
+        checklist: [
+          { id: "m1-s1", text: "Semana 1 — Procuradorias & Lei Seca: CF/88 (Arts. 1º, 5º caput, 30 e 37) + questões de Constitucional." },
+          { id: "m1-s2", text: "Semana 2 — Súmulas & Português: revisar Súmulas STF + Pontuação e uso da vírgula." },
+          { id: "m1-s3", text: "Semana 3 — Informática & RLM: Segurança da Informação (Ransomware/Phishing) + Proposições e Conectivos." },
+          { id: "m1-s4", text: "Semana 4 — Inglês & Reading: ouvir/ler Psalm 23 (1.0x e 0.75x) + gravar 3 frases de Speaking." }
+        ],
+        shortcuts: [
+          { label: "⚖️ Procuradorias: Constitucional", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Constitucional" },
+          { label: "📜 Lei Seca: CF/88", tab: "procuradorias", subtab: "proc-leiseca", leiFilter: "CF/88" },
+          { label: "📖 Inglês: Psalm 23", tab: "ingles", readingId: "read-psalm-23" },
+          { label: "📝 Português", tab: "portugues" },
+          { label: "💻 Informática", tab: "informatica" },
+          { label: "🧠 RLM", tab: "rlm" }
+        ]
+      },
+      {
+        id: "mes-2",
+        badge: "Mês 2",
+        badgeClass: "blue",
+        title: "Administrativo & Lei 14.133",
+        summary: "Princípios, atos e licitações + Conectivos + Assinatura Digital/PJe + Negações lógicas + Holmes.",
+        checklist: [
+          { id: "m2-s1", text: "Semana 1 — Procuradorias & Lei Seca: Lei 14.133/2021 (Arts. 5º e 28 — Princípios e Modalidades) + questões de Administrativo." },
+          { id: "m2-s2", text: "Semana 2 — Súmulas & Português: Súmula Vinculante 13 (Nepotismo) e SV 37 + Conectivos (Conquanto, Destarte)." },
+          { id: "m2-s3", text: "Semana 3 — Informática & RLM: Assinatura Digital/PJe + Negação da Condicional (regra do MANÉ)." },
+          { id: "m2-s4", text: "Semana 4 — Inglês & Reading: leitura guiada de Sherlock Holmes (A Scandal in Bohemia) + Flashcards de Inglês." }
+        ],
+        shortcuts: [
+          { label: "⚖️ Procuradorias: Administrativo", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Administrativo" },
+          { label: "📜 Lei Seca: Lei 14.133/2021", tab: "procuradorias", subtab: "proc-leiseca", leiFilter: "Lei 14.133/2021" },
+          { label: "🏛 Súmulas STF/STJ", tab: "procuradorias", subtab: "proc-sumulas" },
+          { label: "📖 Inglês: Sherlock Holmes", tab: "ingles", readingId: "read-holmes-1" },
+          { label: "📝 Português", tab: "portugues" },
+          { label: "🧠 RLM", tab: "rlm" }
+        ]
+      },
+      {
+        id: "mes-3",
+        badge: "Mês 3",
+        badgeClass: "coffee",
+        title: "Processo Civil & Fazenda",
+        summary: "CPC arts. 183, 496, prazos e execução fiscal + Crase/Regência + Atalhos/Nuvem + Equivalências.",
+        checklist: [
+          { id: "m3-s1", text: "Semana 1 — Procuradorias & Lei Seca: CPC/2015 (Arts. 183, 300 e 496 — Fazenda em Juízo) + questões de Processo Civil." },
+          { id: "m3-s2", text: "Semana 2 — Súmulas & Português: Precedentes e Fazenda Pública + Crase e Regência." },
+          { id: "m3-s3", text: "Semana 3 — Informática & RLM: Atalhos de produtividade/Nuvem + Equivalência contrapositiva." },
+          { id: "m3-s4", text: "Semana 4 — Inglês & Reading: 1 Corinthians 13 + Writing com termos jurídicos (due process, statute of limitations)." }
+        ],
+        shortcuts: [
+          { label: "⚖️ Procuradorias: Processo Civil", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Processo Civil" },
+          { label: "📜 Lei Seca: CPC/2015", tab: "procuradorias", subtab: "proc-leiseca", leiFilter: "CPC/2015" },
+          { label: "📖 Inglês: 1 Corinthians 13", tab: "ingles", readingId: "read-1cor-13" },
+          { label: "📝 Português", tab: "portugues" },
+          { label: "💻 Informática", tab: "informatica" },
+          { label: "🧠 RLM", tab: "rlm" }
+        ]
+      },
+      {
+        id: "mes-4",
+        badge: "Mês 4",
+        badgeClass: "",
+        title: "Trabalho & Proc. Trabalho",
+        summary: "CLT, terceirização e súmulas TST + Concordância + Planilhas + Diagramas lógicos.",
+        checklist: [
+          { id: "m4-s1", text: "Semana 1 — Procuradorias & Lei Seca: CLT (Art. 2º) + Precatórios Trabalhistas (CF Art. 100) + questões de Trabalho/Proc. Trabalho." },
+          { id: "m4-s2", text: "Semana 2 — Súmulas & Português: Terceirização na Administração Pública (TST/STF) + Concordância verbal/nominal." },
+          { id: "m4-s3", text: "Semana 3 — Informática & RLM: Planilhas e fórmulas + Diagramas lógicos." },
+          { id: "m4-s4", text: "Semana 4 — Inglês & Reading: Proverbs 3:5–6 + Diário em inglês sobre a rotina de estudos." }
+        ],
+        shortcuts: [
+          { label: "⚖️ Procuradorias: Trabalho", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Trabalho" },
+          { label: "⚖️ Proc. do Trabalho", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Processo do Trabalho" },
+          { label: "📜 Lei Seca: CLT", tab: "procuradorias", subtab: "proc-leiseca", leiFilter: "CLT" },
+          { label: "📖 Inglês: Proverbs 3", tab: "ingles", readingId: "read-prov-3" },
+          { label: "🗂 Flashcards: Procuradorias", tab: "cards", cardDeckFilter: "Procuradorias" }
+        ]
+      },
+      {
+        id: "mes-5",
+        badge: "Mês 5",
+        badgeClass: "blue",
+        title: "Civil & Ambiental",
+        summary: "Bens públicos, prescrição e dano ambiental (STJ 613) + Interpretação FGV/FCC + LGPD.",
+        checklist: [
+          { id: "m5-s1", text: "Semana 1 — Procuradorias & Lei Seca: Código Civil (Arts. 99 e 102) e Lei 6.938/1981 (Art. 14, §1º) + questões de Civil/Ambiental." },
+          { id: "m5-s2", text: "Semana 2 — Súmulas & Português: Súmula 613 do STJ (fato consumado ambiental) + Interpretação de texto FGV/FCC." },
+          { id: "m5-s3", text: "Semana 3 — Informática & RLM: LGPD e Segurança + Revisão de RLM." },
+          { id: "m5-s4", text: "Semana 4 — Inglês & Reading: The Hound of the Baskervilles + Flashcards de Inglês jurídico." }
+        ],
+        shortcuts: [
+          { label: "⚖️ Procuradorias: Civil", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Civil" },
+          { label: "⚖️ Procuradorias: Ambiental", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Ambiental" },
+          { label: "📜 Lei Seca: Código Civil", tab: "procuradorias", subtab: "proc-leiseca", leiFilter: "Código Civil" },
+          { label: "🌿 Lei Seca: Ambiental", tab: "procuradorias", subtab: "proc-leiseca", leiFilter: "Lei 6.938/1981" },
+          { label: "📖 Inglês: Baskervilles", tab: "ingles", readingId: "read-holmes-2" }
+        ]
+      },
+      {
+        id: "mes-6",
+        badge: "Mês 6",
+        badgeClass: "coffee",
+        title: "Revisão Global (Ciclo 2)",
+        summary: "Nova rodada de Lei Seca + Flashcards em modo revisão + Bateria de correção em vídeo.",
+        checklist: [
+          { id: "m6-s1", text: "Semana 1 — Lei Seca: Iniciar Nova Rodada completa de leitura e revisão de todos os diplomas." },
+          { id: "m6-s2", text: "Semana 2 — Súmulas & Questões: Bateria geral de todas as disciplinas de Procuradorias." },
+          { id: "m6-s3", text: "Semana 3 — Flashcards & Básicas: Revisar todos os baralhos (Procuradorias, Inglês, Português, Informática, RLM)." },
+          { id: "m6-s4", text: "Semana 4 — Videoaulas & Inglês: Bateria de correção em vídeo + prática final de Speaking e Writing." }
+        ],
+        shortcuts: [
+          { label: "⚖️ Todas as Questões", tab: "procuradorias", subtab: "proc-questoes", procFilter: "Todas" },
+          { label: "📜 Lei Seca (Todos)", tab: "procuradorias", subtab: "proc-leiseca", leiFilter: "Todas" },
+          { label: "🗂 Flashcards (Todos)", tab: "cards", cardDeckFilter: "Todos" },
+          { label: "🎬 Videoaulas", tab: "videos" },
+          { label: "🎧 Inglês Completo", tab: "ingles" }
+        ]
+      }
+    ];
+
+    let activeRoadmapMonthId = null;
+
+    function renderRoadmap() {
+      const grid = document.getElementById("roadmapGrid");
+      const badge = document.getElementById("roadmapProgressBadge");
+      const fill = document.getElementById("roadmapProgressFill");
+      if (!grid) return;
+
+      const completedMap = state.roadmapCompletedMonths || {};
+      const checkMap = state.roadmapChecklist || {};
+      const completedCount = roadmapMonths.filter(m => Boolean(completedMap[m.id])).length;
+      const pct = Math.round((completedCount / roadmapMonths.length) * 100);
+
+      if (badge) badge.textContent = `${completedCount}/${roadmapMonths.length} meses concluídos`;
+      if (fill) fill.style.width = `${pct}%`;
+
+      grid.innerHTML = roadmapMonths.map(m => {
+        const isDone = Boolean(completedMap[m.id]);
+        const checkedCount = m.checklist.filter(item => Boolean(checkMap[item.id])).length;
+        return `
+          <div class="item-card roadmap-card ${isDone ? "roadmap-done" : ""}" role="button" tabindex="0" onclick="openRoadmapModal('${m.id}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openRoadmapModal('${m.id}');}">
+            <div>
+              <div class="roadmap-card-top">
+                <span class="tag ${m.badgeClass}">${m.badge}</span>
+                <span class="tag ${isDone ? "" : "blue"}">${isDone ? "✓ Concluído" : `${checkedCount}/${m.checklist.length} metas`}</span>
+              </div>
+              <h3>${m.title}</h3>
+              <p>${m.summary}</p>
+            </div>
+            <div class="roadmap-card-hint">Abrir checklist e atalhos →</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openRoadmapModal(monthId) {
+      const month = roadmapMonths.find(m => m.id === monthId);
+      if (!month) return;
+      activeRoadmapMonthId = monthId;
+
+      const modal = document.getElementById("roadmapModal");
+      const tag = document.getElementById("roadmapModalTag");
+      tag.className = `tag ${month.badgeClass}`;
+      tag.textContent = month.badge;
+      document.getElementById("roadmapModalTitle").textContent = month.title;
+      document.getElementById("roadmapModalSubtitle").textContent = month.summary;
+
+      const checkMap = state.roadmapChecklist || {};
+      document.getElementById("roadmapChecklistContainer").innerHTML = month.checklist.map(item => {
+        const checked = Boolean(checkMap[item.id]);
+        return `
+          <label class="checklist-item ${checked ? "checked" : ""}">
+            <input type="checkbox" ${checked ? "checked" : ""} onchange="toggleRoadmapItem('${item.id}')" />
+            <span class="checklist-text">${item.text}</span>
+          </label>
+        `;
+      }).join("");
+
+      document.getElementById("roadmapShortcutsContainer").innerHTML = month.shortcuts.map((sc, idx) =>
+        `<button type="button" class="btn btn-outline" style="padding:8px 12px; font-size:0.82rem;" onclick="runRoadmapShortcut('${month.id}', ${idx})">${sc.label}</button>`
+      ).join("");
+
+      const isDone = Boolean((state.roadmapCompletedMonths || {})[monthId]);
+      const completeBtn = document.getElementById("roadmapCompleteBtn");
+      completeBtn.textContent = isDone ? "↺ Desmarcar mês concluído" : "✓ Marcar mês como concluído";
+      completeBtn.className = `btn ${isDone ? "btn-outline" : "btn-primary"}`;
+
+      modal.classList.add("open");
+    }
+
+    function closeRoadmapModal() {
+      const modal = document.getElementById("roadmapModal");
+      if (modal) modal.classList.remove("open");
+      activeRoadmapMonthId = null;
+    }
+
+    function toggleRoadmapItem(itemId) {
+      if (!state.roadmapChecklist) state.roadmapChecklist = {};
+      state.roadmapChecklist[itemId] = !state.roadmapChecklist[itemId];
+      saveState();
+      renderRoadmap();
+      if (activeRoadmapMonthId) openRoadmapModal(activeRoadmapMonthId);
+    }
+
+    function toggleCurrentMonthComplete() {
+      if (!activeRoadmapMonthId) return;
+      if (!state.roadmapCompletedMonths) state.roadmapCompletedMonths = {};
+      state.roadmapCompletedMonths[activeRoadmapMonthId] = !state.roadmapCompletedMonths[activeRoadmapMonthId];
+      saveState();
+      renderRoadmap();
+      openRoadmapModal(activeRoadmapMonthId);
+    }
+
+    function runRoadmapShortcut(monthId, shortcutIdx) {
+      const month = roadmapMonths.find(m => m.id === monthId);
+      const sc = month?.shortcuts?.[shortcutIdx];
+      if (!sc) return;
+
+      closeRoadmapModal();
+      jumpToTab(sc.tab);
+
+      if (sc.subtab && sc.tab === "procuradorias") {
+        const subBtn = [...document.querySelectorAll("#procuradorias .subtab-btn")].find(b => b.getAttribute("onclick")?.includes(`'${sc.subtab}'`));
+        openSubTab("procuradorias", sc.subtab, subBtn);
+      }
+      if (sc.procFilter !== undefined) {
+        const el = document.getElementById("procFilter");
+        if (el) { el.value = sc.procFilter; renderProcQuestions(); }
+      }
+      if (sc.leiFilter !== undefined) {
+        const el = document.getElementById("leiFilter");
+        if (el) { el.value = sc.leiFilter; renderLeiSeca(); }
+      }
+      if (sc.cardDeckFilter !== undefined) {
+        const el = document.getElementById("cardDeckFilter");
+        if (el) { el.value = sc.cardDeckFilter; changeCardFilter(); }
+      }
+      if (sc.readingId) {
+        setTimeout(() => {
+          const target = document.getElementById(`reading-${sc.readingId}`);
+          if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 80);
+      }
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && activeRoadmapMonthId) closeRoadmapModal();
+    });
+
     // ==================== INIT ====================
     function renderUI() {
       document.documentElement.setAttribute("data-theme", state.theme || "light");
       document.getElementById("themeBtn").textContent = (state.theme || "light") === "light" ? "🌙 Escuro" : "☀️ Claro";
       renderMascot();
+      renderRoadmap();
       renderAllQuestions();
       renderLeiSeca();
       renderSumulas();
