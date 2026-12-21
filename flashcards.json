@@ -100,5 +100,185 @@
     "deck": "RLM",
     "front": "Qual é a equivalência contrapositiva de 'P → Q'?",
     "back": "¬Q → ¬P (inverte e nega ambas)."
+  },
+  {
+    "id": "fc-18",
+    "deck": "Inglês",
+    "front": "\"I shall not want\" (Psalm 23:1, KJV)",
+    "back": "Nada me faltará / não terei falta. (No inglês clássico da KJV, 'want' significa falta ou carência, não apenas 'querer'.)"
+  },
+  {
+    "id": "fc-19",
+    "deck": "Inglês",
+    "front": "\"He restoreth my soul\" (Psalm 23:3, KJV)",
+    "back": "Ele restaura a minha alma. (A terminação '-eth' é a forma arcaica da 3ª pessoa do singular no presente em inglês, equivalente a 'restores'.)"
+  },
+  {
+    "id": "fc-20",
+    "deck": "Inglês",
+    "front": "\"From whence cometh my help\" (Psalm 121:1, KJV)",
+    "back": "De onde vem o meu socorro. ('Whence' significa 'de onde'; 'cometh' é a forma arcaica de 'comes'.)"
+  },
+  {
+    "id": "fc-21",
+    "deck": "Inglês",
+    "front": "\"Neither slumber nor sleep\" (Psalm 121:4, KJV)",
+    "back": "Nem tosquenejará nem dormirá. ('Slumber' indica sono leve ou cochilo; 'neither... nor...' equivale a 'nem... nem...'.)"
+  },
+  {
+    "id": "fc-22",
+    "deck": "Inglês",
+    "front": "\"Lean not unto thine own understanding\" (Proverbs 3:5, KJV)",
+    "back": "Não te apoies no teu próprio entendimento. ('Lean unto' = apoiar-se em; 'thine' = teu/tua antes de vogal ou 'h' mudo.)"
+  },
+  {
+    "id": "fc-23",
+    "deck": "Inglês",
+    "front": "\"Charity suffereth long\" (1 Corinthians 13:4, KJV)",
+    "back": "O amor é paciente / longânimo. (Na KJV, 'charity' traduz o amor cristão, e 'suffer long' significa suportar com paciência.)"
+  },
+  {
+    "id": "fc-24",
+    "deck": "Inglês",
+    "front": "\"His leaf also shall not wither\" (Psalm 1:3, KJV)",
+    "back": "A sua folha também não murchará. ('To wither' significa murchar ou secar; verbo comum em textos literários e bíblicos.)"
+  },
+  {
+    "id": "fc-25",
+    "deck": "Inglês",
+    "front": "\"Keep thy heart with all diligence\" (Proverbs 4:23, KJV)",
+    "back": "Guarda o teu coração com toda a diligência. ('Thy' = teu/tua; 'diligence' = cuidado atento, zelo constante.)"
+  },
+  {
+    "id": "fc-26",
+    "deck": "Inglês",
+    "front": "\"To call upon someone\" (The Red-Headed League)",
+    "back": "Fazer uma visita a alguém. (Expressão clássica e formal em inglês britânico para visitar alguém em casa ou no escritório.)"
+  },
+  {
+    "id": "fc-27",
+    "deck": "Inglês",
+    "front": "\"An apology for my intrusion\" (The Red-Headed League)",
+    "back": "Um pedido de desculpas pela minha intromissão. ('Intrusion' descreve entrar ou interromper sem convite; comum em registros formais.)"
+  },
+  {
+    "id": "fc-28",
+    "deck": "Inglês",
+    "front": "\"Akin to\" (A Scandal in Bohemia)",
+    "back": "Semelhante a / aparentado com. (Ex.: 'emotion akin to love' — sentimento semelhante ao amor; comum em textos literários e acadêmicos.)"
+  },
+  {
+    "id": "fc-29",
+    "deck": "Inglês",
+    "front": "\"Abhorrent to\" (A Scandal in Bohemia)",
+    "back": "Repugnante / avesso a. (Ex.: 'abhorrent to his balanced mind' — algo que causa aversão ou contraria um princípio.)"
+  },
+  {
+    "id": "fc-30",
+    "deck": "Inglês",
+    "front": "\"Commonplaces of existence\" (A Case of Identity)",
+    "back": "Coisas corriqueiras / banalidades da existência. ('Commonplace' indica algo cotidiano, comum ou previsível.)"
+  },
+  {
+    "id": "fc-31",
+    "deck": "Inglês",
+    "front": "\"Stale and unprofitable\" (A Case of Identity)",
+    "back": "Sem graça, gasto e sem proveito. ('Stale' significa velho, sem frescor ou batido; bom adjetivo para ideias repetitivas.)"
+  },
+  {
+    "id": "fc-32",
+    "deck": "Inglês",
+    "front": "\"A late riser\" (The Adventure of the Speckled Band)",
+    "back": "Alguém que acorda tarde. (Oposto de 'early riser'; expressão natural do dia a dia para hábitos de sono.)"
+  },
+  {
+    "id": "fc-33",
+    "deck": "Inglês",
+    "front": "\"Have you a couple of days to spare?\" (The Boscombe Valley Mystery)",
+    "back": "Você tem alguns dias livres / disponíveis? ('To have time to spare' significa ter tempo sobrando ou disponível.)"
+  },
+  {
+    "id": "fc-34",
+    "deck": "Inglês",
+    "front": "\"Not all those who wander are lost\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+    "back": "Nem todos os que vagueiam estão perdidos. ('To wander' = caminhar sem rumo fixo, explorar; não confundir com 'wonder' = perguntar-se.)"
+  },
+  {
+    "id": "fc-35",
+    "deck": "Inglês",
+    "front": "\"All we have to decide is what to do with the time that is given us\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+    "back": "Tudo o que temos de decidir é o que fazer com o tempo que nos é dado. (Estrutura útil com 'what to do with...' após 'decide'.)"
+  },
+  {
+    "id": "fc-36",
+    "deck": "Inglês",
+    "front": "\"In a hole in the ground there lived a hobbit\" (J. R. R. Tolkien, The Hobbit)",
+    "back": "Numa toca no chão vivia um hobbit. (Exemplo clássico de inversão literária: expressão de lugar + 'there lived' + sujeito.)"
+  },
+  {
+    "id": "fc-37",
+    "deck": "Inglês",
+    "front": "\"The old that is strong does not wither\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+    "back": "O que é antigo e forte não murcha. (Uso de 'the' + adjetivo para expressar uma ideia abstrata ou coletiva.)"
+  },
+  {
+    "id": "fc-38",
+    "deck": "Inglês",
+    "front": "Fellowship (tema de The Fellowship of the Ring)",
+    "back": "Comunhão, irmandade, companhia leal. (Substantivo usado tanto em literatura quanto em contextos cristãos e acadêmicos.)"
+  },
+  {
+    "id": "fc-39",
+    "deck": "Inglês",
+    "front": "Stewardship (tema de O Senhor dos Anéis)",
+    "back": "Mordomia, gestão responsável, cuidado fiel. (Descreve administrar com responsabilidade algo confiado a alguém, sem ser dono absoluto.)"
+  },
+  {
+    "id": "fc-40",
+    "deck": "Inglês",
+    "front": "Undertaking (tema de O Hobbit)",
+    "back": "Empreendimento, missão, tarefa desafiadora. (Substantivo formal para um projeto ou jornada que exige coragem e preparo.)"
+  },
+  {
+    "id": "fc-41",
+    "deck": "Inglês",
+    "front": "\"The secret is Christ in me, not me in a different set of circumstances\" (Elisabeth Elliot, Keep a Quiet Heart)",
+    "back": "O segredo é Cristo em mim, e não eu em um conjunto diferente de circunstâncias. ('Set of circumstances' = conjunto de circunstâncias da vida.)"
+  },
+  {
+    "id": "fc-42",
+    "deck": "Inglês",
+    "front": "\"Leave it all in the Hands that were wounded for you\" (Elisabeth Elliot, Keep a Quiet Heart)",
+    "back": "Deixe tudo nas Mãos que foram feridas por você. ('To leave it in someone's hands' = confiar algo inteiramente aos cuidados de alguém.)"
+  },
+  {
+    "id": "fc-43",
+    "deck": "Inglês",
+    "front": "\"Does it make sense to pray for guidance about the future if we are not obeying in the thing that lies before us today?\" (Elisabeth Elliot, Quest for Love)",
+    "back": "Faz sentido orar por direção quanto ao futuro se não estamos obedecendo no que está diante de nós hoje? ('Make sense' = fazer sentido; 'lies before us' = está diante de nós.)"
+  },
+  {
+    "id": "fc-44",
+    "deck": "Inglês",
+    "front": "Quietness of heart (vocabulário devocional — Keep a Quiet Heart)",
+    "back": "Quietude / serenidade de coração. (Expressão reflexiva para descrever paz interior e confiança serena diante de incertezas.)"
+  },
+  {
+    "id": "fc-45",
+    "deck": "Inglês",
+    "front": "Obedience in the ordinary (vocabulário devocional — Elisabeth Elliot)",
+    "back": "Obediência no cotidiano / nas coisas comuns. ('The ordinary' designa a rotina simples do dia a dia.)"
+  },
+  {
+    "id": "fc-46",
+    "deck": "Inglês",
+    "front": "Steadfastness (vocabulário devocional/reflexivo)",
+    "back": "Firmeza, constância, perseverança inabalável. (Muito usado em textos devocionais e na tradição bíblica inglesa para fidelidade contínua.)"
+  },
+  {
+    "id": "fc-47",
+    "deck": "Inglês",
+    "front": "Surrender (vocabulário devocional — Elisabeth Elliot)",
+    "back": "Entrega, rendição confiante. (Em contexto espiritual, significa entregar o controle da própria vontade, não apenas render-se em conflito.)"
   }
 ]

@@ -28,5 +28,41 @@
     "categoria": "Sherlock Holmes (Domínio Público)",
     "titulo": "The Hound of the Baskervilles — Opening Reflection",
     "texto": "Mr. Sherlock Holmes, who was usually very late in the mornings, save upon those not infrequent occasions when he was up all night, was seated at the breakfast table. I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before."
+  },
+  {
+    "id": "read-psalm-121",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Psalm 121 (Complete)",
+    "texto": "I will lift up mine eyes unto the hills, from whence cometh my help.\nMy help cometh from the LORD, which made heaven and earth.\nHe will not suffer thy foot to be moved: he that keepeth thee will not slumber.\nBehold, he that keepeth Israel shall neither slumber nor sleep.\nThe LORD is thy keeper: the LORD is thy shade upon thy right hand.\nThe sun shall not smite thee by day, nor the moon by night.\nThe LORD shall preserve thee from all evil: he shall preserve thy soul.\nThe LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."
+  },
+  {
+    "id": "read-psalm-1",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Psalm 1:1–3",
+    "texto": "Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.\nBut his delight is in the law of the LORD; and in his law doth he meditate day and night.\nAnd he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper."
+  },
+  {
+    "id": "read-holmes-3",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Red-Headed League — Opening",
+    "texto": "I had called upon my friend, Mr. Sherlock Holmes, one day in the autumn of last year, and found him in deep conversation with a very stout, florid-faced, elderly gentleman, with fiery red hair. With an apology for my intrusion, I was about to withdraw, when Holmes pulled me abruptly into the room and closed the door behind me."
+  },
+  {
+    "id": "read-holmes-4",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "A Case of Identity — Opening Reflection",
+    "texto": "\"My dear fellow,\" said Sherlock Holmes as we sat on either side of the fire in his lodgings at Baker Street, \"life is infinitely stranger than anything which the mind of man could invent. We would not dare to conceive the things which are really mere commonplaces of existence. If we could fly out of that window hand in hand, hover over this great city, gently remove the roofs, and peep in at the queer things which are going on, the strange coincidences, the plannings, the cross-purposes, the wonderful chains of events, working through generations, and leading to the most outré results, it would make all fiction with its conventionalities and foreseen conclusions most stale and unprofitable.\""
+  },
+  {
+    "id": "read-holmes-5",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Adventure of the Speckled Band — Opening",
+    "texto": "It was early in April in the year '83 that I woke one morning to find Sherlock Holmes standing, fully dressed, by the side of my bed. He was a late riser, as a rule, and as the clock on the mantelpiece showed me that it was only a quarter-past seven, I blinked up at him in some surprise, and perhaps just a little resentment, for I was myself regular in my habits."
+  },
+  {
+    "id": "read-holmes-6",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Boscombe Valley Mystery — Opening",
+    "texto": "We were seated at breakfast one morning, my wife and I, when the maid brought in a telegram. It was from Sherlock Holmes and ran in this way: \"Have you a couple of days to spare? Have just been wired for from the west of England in connection with Boscombe Valley tragedy. Shall be glad if you will come with me. Air and scenery perfect. Leave Paddington by the 11:15.\""
   }
 ]
