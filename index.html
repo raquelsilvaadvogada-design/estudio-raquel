@@ -450,7 +450,7 @@
           <button type="button" class="icon-btn coffee" onclick="closeMusicPlayer()" title="Parar e fechar player">✕</button>
         </div>
       </div>
-      <iframe id="classicalYtIframe" width="100%" height="152" style="border:0; border-radius:10px; display:block;" title="Playlist de música clássica para estudo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <iframe id="classicalSpotifyIframe" width="100%" height="152" style="border:0; border-radius:12px; display:block;" title="Spotify — Classical Essentials" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
     </div>
 
     <nav class="tabs" role="tablist">
@@ -1298,12 +1298,12 @@
     function removeVideo(i) { state.playlist.splice(i, 1); saveState(); renderPlaylist(); }
 
     // ==================== MÚSICA & POMODORO ====================
-    const CLASSICAL_PLAYLIST_URL = "https://www.youtube.com/embed/videoseries?list=PLw-VjHDlEOgs6tW3aJ0PmsB00pTr91r9K";
+    const CLASSICAL_PLAYLIST_URL = "https://open.spotify.com/embed/playlist/37i9dQZF1DWWEJlAGA9gs0";
     let musicPlayerOpen = false;
     function toggleMusicPlayer() {
       const wrap = document.getElementById("classicalMiniPlayer");
       const btn = document.getElementById("musicToggle");
-      const iframe = document.getElementById("classicalYtIframe");
+      const iframe = document.getElementById("classicalSpotifyIframe");
       musicPlayerOpen = !musicPlayerOpen;
       if (musicPlayerOpen) {
         if (!iframe.getAttribute("src")) iframe.setAttribute("src", CLASSICAL_PLAYLIST_URL);
@@ -1319,7 +1319,7 @@
     function closeMusicPlayer() {
       const wrap = document.getElementById("classicalMiniPlayer");
       const btn = document.getElementById("musicToggle");
-      const iframe = document.getElementById("classicalYtIframe");
+      const iframe = document.getElementById("classicalSpotifyIframe");
       iframe.removeAttribute("src");
       wrap.style.display = "none";
       musicPlayerOpen = false;
