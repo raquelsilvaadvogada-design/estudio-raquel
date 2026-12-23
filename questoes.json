@@ -4428,6 +4428,156 @@
                                            ],
                           "correta":  1,
                           "explicacao":  "Gabarito oficial definitivo: letra B."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q01",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q01)",
+                          "enunciado":  "O nosso gramático mais conhecido, Evanildo Bechara, declarou o seguinte:\n\n“A linguagem tem variações regionais, sociais e de estilo. Mas a língua de cultura se sobreleva e possibilita a unidade nacional do idioma”.\n\nSegundo esse fragmento textual, a língua escrita (língua de cultura) deve ser defendida por sua função de:",
+                          "alternativas":  [
+                                               "A) superar o tempo e o espaço, pois uma obra escrita há séculos, em Portugal, por exemplo, pode ser lida e compreendida ainda hoje;",
+                                               "B) armazenar informações, disponibilizando os conhecimentos para futuras gerações;",
+                                               "C) mostrar características sociais, políticas e culturais que podem estabelecer a identidade nacional de um país;",
+                                               "D) poder produzir obras de qualidade artística, que trazem orgulho aos habitantes de um país;",
+                                               "E) produzir conhecimentos novos por meio de seu próprio exercício, coisa que a língua falada não pode fazer."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q03",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q03)",
+                          "enunciado":  "Um deputado escreveu para um colega:\n\n“Não adianta comunicar-lhe que esse projeto me trouxe muito sofrimento, porque certamente você também teve os seus... mas, pelo menos, você passa a ter ideia das dificuldades de nossa atividade”.\n\nEsse segmento alude a um problema da língua escrita em relação à comunicação, que consiste no fato de:",
+                          "alternativas":  [
+                                               "A) existirem muitas palavras com o mesmo significado;",
+                                               "B) a língua não expressar conteúdos afetivos;",
+                                               "C) o significado das palavras variar com o tempo;",
+                                               "D) os vocábulos não possuírem sinônimos perfeitos;",
+                                               "E) as palavras serem universais e os conteúdos, particulares."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q04",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q04)",
+                          "enunciado":  "Um texto redacional no ambiente legal deve estar presidido pela ordem, clareza e brevidade, e, ao mesmo tempo, guiado pela intenção comunicativa do redator. Por isso, temos sempre que pensar no interesse e na reação do leitor.\n\nAbaixo estão várias estratégias empregadas para a atração do leitor; a estratégia abaixo que NÃO ajuda nessa finalidade é:",
+                          "alternativas":  [
+                                               "A) os dados devem ser apresentados em cifras concretas, em porcentagens corretas;",
+                                               "B) as referências devem estar claramente definidas, evitando-se informações subliminares;",
+                                               "C) informações devem ser utilizadas com credibilidade apoiada;",
+                                               "D) deve-se ordenar adequadamente a frase, deixando-se as partes mais importantes para o final;",
+                                               "E) a intercessão de termos adjuntos na ordem direta das frases deve ser reduzida."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q10",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q10)",
+                          "enunciado":  "A frase na qual o enunciador está formalmente AUSENTE é:",
+                          "alternativas":  [
+                                               "A) Ah! Você cantava no verão, pois agora dance!",
+                                               "B) A notícia chegou a nossa casa ao meio-dia.",
+                                               "C) Puxa! Quando retornarão esses momentos agradáveis?",
+                                               "D) O sol nunca está tão belo quanto no dia de partirmos.",
+                                               "E) Gostaria de mostrar meu valor aos meus semelhantes."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q15",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q15)",
+                          "enunciado":  "Em todas as frases abaixo há a presença de marcadores textuais, que estabelecem ordem e relações significativas entre as frases.\n\nA opção abaixo em que o marcador textual destacado tem sua função corretamente apontada é:",
+                          "alternativas":  [
+                                               "A) \"Com respeito aos motoristas bêbados\", as penas devem ser maiores / início de um novo tema;",
+                                               "B) \"Em primeiro lugar\", podemos falar das pessoas que estão desempregadas / distinguir elementos do texto;",
+                                               "C) \"Em outras palavras\" devemos prestar mais atenção em nossos filhos / corrigir um erro;",
+                                               "D) \"Além disso\", deve-se também procurar estabelecer bom convívio com os clientes / oposição;",
+                                               "E) \"Entretanto\", as coisas não podem resumir-se só a problemas econômicos / explicação."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q16",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q16)",
+                          "enunciado":  "Observe o texto abaixo.\n\n“As duas meninas decidiram se encontrar lá, onde a Rua da Liberdade se alarga para formar uma pequena praça. Elas decidiram encontrar-se à uma hora, porque a escola de computação começa às duas horas e porque isso lhes deixaria todo o tempo necessário. E além disso, se elas chegassem atrasadas? E mesmo que fossem expulsas da escola, que importância teria isso?”.\n\nA opção que faz uma correta afirmação sobre o significado ou estruturação do texto acima é:",
+                          "alternativas":  [
+                                               "A) o texto mistura o modo descritivo, o modo narrativo e o modo argumentativo;",
+                                               "B) o narrador do texto é um personagem da narrativa;",
+                                               "C) o texto mostra diferentes pontos de vista;",
+                                               "D) a progressão textual da narrativa é feita por meio de marcadores textuais temporais;",
+                                               "E) a narração mistura formas pessoais da primeira pessoa com formas da terceira pessoa."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q17",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q17)",
+                          "enunciado":  "Todos os textos abaixo mostram um tipo de raciocínio empregado em textos argumentativos.\n\nA opção em que o tipo de raciocínio está corretamente identificado é:",
+                          "alternativas":  [
+                                               "A) Do mesmo modo que aprofundamos o estudo de disciplinas científicas no ensino médio, também devíamos desenvolver a educação artística / raciocínio por analogia;",
+                                               "B) A partir dos fatos observados no dia anterior, o pesquisador pôde estabelecer um princípio único de atuação para todo o grupo / raciocínio por dedução;",
+                                               "C) Todos os trabalhos apresentados pelos alunos daquela turma eram muito semelhantes e, por isso, o professor decidiu aplicar uma estratégia diferente / raciocínio por indução;",
+                                               "D) Reconheço que o juiz teve razão em denunciar o réu, mas daí a desrespeitar o advogado é outra coisa / raciocínio por absurdo;",
+                                               "E) A opinião do especialista carecia de fundamento científico, apoiando-se somente em informações vagas e de pouco crédito / raciocínio por concessão."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q19",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q19)",
+                          "enunciado":  "Num texto argumentativo, é frequente a presença de argumentadores lógicos.\n\nA opção em que o exemplo dado tem o valor de seu conector lógico corretamente indicado é:",
+                          "alternativas":  [
+                                               "A) Os acidentes de trânsito provocam a morte de muitas pessoas \"além de\" trazerem grande prejuízo ao transporte de mercadorias, que fica paralisado por horas / conector lógico que permite a comparação entre dois fatos;",
+                                               "B) Os adolescentes abandonam o lar materno quando crescem; \"do mesmo modo\", os pássaros deixam o ninho assim que aprendem a voar / conector lógico que permite acrescentar um argumento novo;",
+                                               "C) Os produtos estrangeiros são bem-conceituados no mercado brasileiro; \"no entanto\", alguns produtos nacionais são bem superiores aos estrangeiros / conector lógico que expressa a razão de um fato;",
+                                               "D) \"Ainda que\" as estradas estejam em mau estado de conservação, as pessoas ainda mantêm o prazer de viajar nas férias / conector lógico que permite mostrar a consequência, o ponto de chegada de uma ideia;",
+                                               "E) É muito arriscado que, nas viagens, os turistas contem somente com os cartões de crédito como meios de pagamento, \"dado que\" a tecnologia pode trazer surpresas desagradáveis / conector lógico que expressa a razão de um fato."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q21",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q21)",
+                          "enunciado":  "O emprego do gerúndio na língua escrita é bastante problemático.\n\nA frase abaixo em que o emprego do gerúndio é criticável é:",
+                          "alternativas":  [
+                                               "A) O político saudava a todos os presentes, sorrindo;",
+                                               "B) Eu me canso muito dirigindo o caminhão;",
+                                               "C) Meu filho, tome banho correndo;",
+                                               "D) O ladrão fugiu, sendo detido pouco depois;",
+                                               "E) Encontraram o velhinho tossindo em sua cama."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tjsc-2024-an-jur-q24",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-SC 2024 (Analista Jurídico) — FGV (Q24)",
+                          "enunciado":  "Entre as frases abaixo, aquela que poderia ser publicada em um jornal, por não apresentar problemas formais, é:",
+                          "alternativas":  [
+                                               "A) A fiscalização mais cuidadosa dos veículos permite melhorar, por um lado, as estatísticas que indicam alto índice de acidentes;",
+                                               "B) A televisão, além de distrair-nos, deveria educar-nos;",
+                                               "C) A associação dos policiais militares, que engloba a maior parte do policiamento, consideram que outras autoridades estão fazendo competição desleal;",
+                                               "D) A publicidade é um meio ágil de se fazerem conhecer os planos do governo e de que se demonstrem o cumprimento das promessas de campanha;",
+                                               "E) O processador de textos está programado para ser utilizado em inglês e em francês, mas não para escrever textos em língua portuguesa."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
                       }
                   ],
     "informatica":  [
@@ -4758,6 +4908,156 @@
                                              ],
                             "correta":  3,
                             "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-ag-leg-q21",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Assistente Legislativo - Agente Legislativo) — FGV (Q21)",
+                            "enunciado":  "Os monitores de vídeo podem ter diferentes resoluções de exibição.\n\nAssinale a resolução que corresponde, em pixels, à de vídeo 4K (UHD).",
+                            "alternativas":  [
+                                                 "A) 1280 x 1080",
+                                                 "B) 1280 x 720",
+                                                 "C) 1920 x 1080",
+                                                 "D) 3840 x 2160",
+                                                 "E) 7680 x 4320"
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-ag-leg-q22",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Assistente Legislativo - Agente Legislativo) — FGV (Q22)",
+                            "enunciado":  "Francisco estava utilizando o Explorador de Arquivos no Windows quando, inadvertidamente, excluiu um arquivo.\n\nAssinale a combinação de teclas que Francisco pode usar imediatamente para recuperar o arquivo.",
+                            "alternativas":  [
+                                                 "A) Ctrl+V",
+                                                 "B) Alt+F4",
+                                                 "C) Ctrl+C",
+                                                 "D) Ctrl+X",
+                                                 "E) Ctrl+Z"
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-ag-leg-q23",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Assistente Legislativo - Agente Legislativo) — FGV (Q23)",
+                            "enunciado":  "João está editando um documento, no Word, composto por três segmentos: uma introdução de apresentação, um índice completo sobre os tópicos abordados e o corpo do documento. Em cada um desses segmentos, a numeração de páginas deve ser reiniciada a partir de 1.\n\nO recurso do MS Word que viabiliza e torna bem mais simples esse tipo de edição é",
+                            "alternativas":  [
+                                                 "A) a inserção de símbolos especiais.",
+                                                 "B) o uso de cabeçalhos dinâmicos.",
+                                                 "C) o uso de quebras de página.",
+                                                 "D) o uso de quebras de seções.",
+                                                 "E) o uso de rodapés dinâmicos."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-ag-leg-q24",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Assistente Legislativo - Agente Legislativo) — FGV (Q24)",
+                            "enunciado":  "Analise as afirmativas a seguir, a respeito do uso de colunas no corpo de documentos criados no MS Word.\n\nI. O número de colunas não pode passar de 5.\nII. As colunas podem ser de larguras diferentes.\nIII. Não é permitida a inserção de quebra de página no interior de uma coluna.\n\nSomente está correto o que se afirma em",
+                            "alternativas":  [
+                                                 "A) I.",
+                                                 "B) II.",
+                                                 "C) III.",
+                                                 "D) I e II.",
+                                                 "E) II e III."
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-ag-leg-q25",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Assistente Legislativo - Agente Legislativo) — FGV (Q25)",
+                            "enunciado":  "Maria recebeu um arquivo, intitulado “casa.jpg”, a ser incluído no texto do documento Word que ela está preparando.\n\nAssinale a opção da guia Inserir que Maria deve utilizar para fazer essa inserção.",
+                            "alternativas":  [
+                                                 "A) Formas.",
+                                                 "B) Gráfico.",
+                                                 "C) Imagens.",
+                                                 "D) Instantâneo.",
+                                                 "E) SmartArt."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-adm-q21",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Técnico de Gestão Administrativa - Administrador) — FGV (Q21)",
+                            "enunciado":  "O Word 2019 e o Excel 2019 salvam seus arquivos em determinados formatos por padrão. Assinale as extensões que correspondem aos formatos de arquivo padrão para o Word 2019 e o Excel 2019, respectivamente.",
+                            "alternativas":  [
+                                                 "A) .doc .xls",
+                                                 "B) .docx .xlsx",
+                                                 "C) .odt .ods",
+                                                 "D) .xls .txt",
+                                                 "E) .xlsl .docx"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-adm-q22",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Técnico de Gestão Administrativa - Administrador) — FGV (Q22)",
+                            "enunciado":  "Um usuário do Windows em português tem instaladas e configuradas 3 impressoras, HP 3160, HP LaserJet Pro 400 e HP Deskjet Plus 6476, tendo definido a segunda delas como impressora padrão.\n\nNesse cenário, e dado que há outras impressoras disponíveis, assinale a afirmativa correta.",
+                            "alternativas":  [
+                                                 "A) Somente será possível imprimir na impressora HP LaserJet Pro 400.",
+                                                 "B) Para utilizar qualquer impressora que não a HP LaserJet Pro 400, o usuário deverá realizar o mesmo procedimento e alterar a impressora padrão.",
+                                                 "C) Caso a impressora HP LaserJet Pro 400 seja removida, o usuário não conseguirá imprimir em outra impressora.",
+                                                 "D) No envio de material para impressão, sem designação específica da impressora, a impressora HP LaserJet Pro 400 será selecionada automaticamente.",
+                                                 "E) Para remover a impressora HP LaserJet Pro 400, o usuário deve, previamente, designar uma nova impressora padrão."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-adm-q23",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Técnico de Gestão Administrativa - Administrador) — FGV (Q23)",
+                            "enunciado":  "Considere o seguinte trecho de uma planilha MS Excel exibida no modo Mostrar Fórmulas (guia Fórmulas):\n\n  | A | B | C | D\n1 | 3 | 3 | 11 | 0\n2 | 2 | 2 | 13 | 5\n3 | 5 | =MÉDIA(D1:D4) | 15 | =SOMA(A1:B2)\n4 | 1 | 0 | 10 | 1\n\nDado que a coluna “C” foi selecionada e excluída completamente, assinale os valores exibidos nas células B3 e C3, respectivamente, depois dessa operação.",
+                            "alternativas":  [
+                                                 "A) 10 e 4.",
+                                                 "B) 4 e 10.",
+                                                 "C) 4 e 15.",
+                                                 "D) 4 e 5.",
+                                                 "E) 5 e 4."
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-adm-q24",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Técnico de Gestão Administrativa - Administrador) — FGV (Q24)",
+                            "enunciado":  "No Windows, há um conjunto de caracteres que não podem ser usados em nomes de pastas e arquivos.\n\nFaz parte dessa lista de caracteres inválidos o caractere",
+                            "alternativas":  [
+                                                 "A) -",
+                                                 "B) $",
+                                                 "C) (",
+                                                 "D) *",
+                                                 "E) _"
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-alema-2023-adm-q25",
+                            "disciplina":  "Informática",
+                            "origem":  "ALEMA 2023 (Técnico de Gestão Administrativa - Administrador) — FGV (Q25)",
+                            "enunciado":  "Avalie as afirmativas a seguir, a respeito do Pincel de Formatação (PF) do MS Word:\n\nI. Os tipos de fontes não são afetados pela aplicação do PF.\nII. Os tamanhos das fontes não são afetados pela aplicação do PF.\nIII. O PF pode ser acionado pelo mouse, com um clique simples ou um clique duplo.\n\nEstá correto o que se afirma em",
+                            "alternativas":  [
+                                                 "A) II e III, apenas.",
+                                                 "B) I e II, apenas.",
+                                                 "C) I, apenas.",
+                                                 "D) II, apenas.",
+                                                 "E) III, apenas."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
                         }
                     ],
     "rlm":  [
@@ -5085,6 +5385,156 @@
                                          "C) Ou o juiz atendeu ao pedido do promotor ou determinou a suspensão do porte de arma do suspeito.",
                                          "D) O juiz atendeu ao pedido do promotor se, e somente se, determinou a suspensão do porte de arma do suspeito.",
                                          "E) Se o juiz não determinou a suspensão do porte de arma do suspeito, então não atendeu ao pedido do promotor."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q11",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q11)",
+                    "enunciado":  "Considere as frações:\n\na = 5/6, b = 7/9, c = 13/18.\n\nColocando essas frações em ordem crescente a sequência correta é",
+                    "alternativas":  [
+                                         "A) a \u003c b \u003c c.",
+                                         "B) b \u003c a \u003c c.",
+                                         "C) b \u003c c \u003c a.",
+                                         "D) c \u003c a \u003c b.",
+                                         "E) c \u003c b \u003c a."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q12",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q12)",
+                    "enunciado":  "Em certa cidade, os taxis cobram R$ 4,80 de valor inicial (bandeirada) mais R$ 2,40 por quilômetro rodado. Nessa cidade, Hugo fez um percurso de táxi, sem paradas, e pagou R$ 36,00 pela corrida.\n\nO número de quilômetros que Hugo percorreu foi",
+                    "alternativas":  [
+                                         "A) 10,5.",
+                                         "B) 12.",
+                                         "C) 13.",
+                                         "D) 14,5.",
+                                         "E) 15."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q13",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q13)",
+                    "enunciado":  "Três amigos, A, B e C, trabalham juntos. Certo dia, os três almoçaram no refeitório da empresa. Sabe-se que:\n• A chegou no refeitório às 12h05min e permaneceu por 44 min.\n• B chegou no refeitório às 12h13min e permaneceu por 47 min.\n• C chegou no refeitório às 12h09min e permaneceu por 38 min.\n\nO tempo em que os três amigos estiveram juntos no refeitório foi de",
+                    "alternativas":  [
+                                         "A) 34 min.",
+                                         "B) 36 min.",
+                                         "C) 38 min.",
+                                         "D) 40 min.",
+                                         "E) 42 min."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q14",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q14)",
+                    "enunciado":  "Carlos e Alberto estão em uma fila. Carlos está na frente de Alberto, mas há 3 pessoas entre eles. Há 7 pessoas depois de Alberto e a pessoa que está imediatamente à frente de Alberto ocupa o centro da fila.\n\nO número de pessoas que estão à frente de Carlos é",
+                    "alternativas":  [
+                                         "A) 4.",
+                                         "B) 5.",
+                                         "C) 6.",
+                                         "D) 7.",
+                                         "E) 8."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q15",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q15)",
+                    "enunciado":  "As notas das provas de um curso são números inteiros de 0 a 10. Vicente fez as três provas desse curso, não tirou nenhuma nota inferior a 5 e a soma das notas dessas provas foi 23.\n\nColocando as notas em ordem decrescente, o número de maneiras que a sequência das notas pode ter ocorrido é",
+                    "alternativas":  [
+                                         "A) 4.",
+                                         "B) 5.",
+                                         "C) 6.",
+                                         "D) 7.",
+                                         "E) 8."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q16",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q16)",
+                    "enunciado":  "O valor da expressão\n\n(1 − 2 + 3 − 4 + 5 − 6 + ⋯ + 2019 − 2020 + 2021 − 2022) / (2023 − 2022 + 2021 − 2020 + ⋯ + 7 − 6 + 5 − 4 + 3 − 2)\n\né",
+                    "alternativas":  [
+                                         "A) 1.",
+                                         "B) −1.",
+                                         "C) −1011/1012.",
+                                         "D) 1011/1012.",
+                                         "E) −1012/1011."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q17",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q17)",
+                    "enunciado":  "Laura coleciona figurinhas. Ontem ela arrumou suas figurinhas em montinhos de 6 figurinhas cada e não faltou nem sobrou figurinha alguma. Hoje ela fez uma nova arrumação com as mesmas figurinhas, dessa vez em montinhos de 10 figurinhas cada um e também não faltou nem sobrou figurinha alguma.\n\nO número mínimo de figurinhas que Laura pode ter é M.\n\nA soma dos algarismos de M é",
+                    "alternativas":  [
+                                         "A) 2.",
+                                         "B) 3.",
+                                         "C) 4.",
+                                         "D) 5.",
+                                         "E) 6."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q18",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q18)",
+                    "enunciado":  "Em uma reunião de condomínio, há jovens com até 21 anos, adultos com mais de 21 e menos de 60 anos, e idosos com 60 anos ou mais. Para cada 2 jovens há 5 adultos e para cada 7 adultos há 3 idosos.\n\nA razão entre o número de jovens e o número total de pessoas presentes a essa reunião é",
+                    "alternativas":  [
+                                         "A) 2/15.",
+                                         "B) 7/15.",
+                                         "C) 3/14.",
+                                         "D) 2/17.",
+                                         "E) 7/32."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q19",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q19)",
+                    "enunciado":  "Dois barbeiros barbeiam 6 homens em 1 hora.\n\nTrês barbeiros barbeiam 3 homens em",
+                    "alternativas":  [
+                                         "A) 45 minutos.",
+                                         "B) 40 minutos.",
+                                         "C) 30 minutos.",
+                                         "D) 20 minutos.",
+                                         "E) 15 minutos."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "fgv-trt13-2022-tec-q20",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-13 2022 (Técnico Judiciário - Área Administrativa) — FGV (Q20)",
+                    "enunciado":  "Zuleide pagou uma conta atrasada com 5% de multa. O valor total, com a multa incluída, foi de R$ 294,00.\n\nO valor da multa foi de",
+                    "alternativas":  [
+                                         "A) R$ 14,00.",
+                                         "B) R$ 14,70.",
+                                         "C) R$ 15,20.",
+                                         "D) R$ 15,80.",
+                                         "E) R$ 16,40."
                                      ],
                     "correta":  0,
                     "explicacao":  "Gabarito oficial definitivo: letra A."
