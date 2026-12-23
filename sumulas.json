@@ -106,5 +106,95 @@
     "tribunal": "TST",
     "ref": "Súmula 455",
     "texto": "À sociedade de economia mista não se aplica a vedação à equiparação prevista no art. 37, XIII, da CF/1988, pois, ao admitir empregados sob o regime da CLT, equipara-se a empregador privado, conforme disposto no art. 173, § 1º, II, da CF/1988."
+  },
+  {
+    "id": "sum-stf-sv5",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 5",
+    "texto": "A falta de defesa técnica por advogado no processo administrativo disciplinar não ofende a Constituição."
+  },
+  {
+    "id": "sum-stf-sv21",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 21",
+    "texto": "É inconstitucional a exigência de depósito ou arrolamento prévios de dinheiro ou bens para admissibilidade de recurso administrativo."
+  },
+  {
+    "id": "sum-stf-sv38",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 38",
+    "texto": "É competente o Município para fixar o horário de funcionamento de estabelecimento comercial."
+  },
+  {
+    "id": "sum-stf-sv43",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 43",
+    "texto": "É inconstitucional toda modalidade de provimento que propicie ao servidor investir-se, sem prévia aprovação em concurso público destinado ao seu provimento, em cargo que não integra a carreira na qual anteriormente investido."
+  },
+  {
+    "id": "sum-stf-510",
+    "tribunal": "STF",
+    "ref": "Súmula 510",
+    "texto": "Praticado o ato por autoridade, no exercício de competência delegada, contra ela cabe o mandado de segurança ou a medida judicial."
+  },
+  {
+    "id": "sum-stf-625",
+    "tribunal": "STF",
+    "ref": "Súmula 625",
+    "texto": "Controvérsia sobre matéria de direito não impede concessão de mandado de segurança."
+  },
+  {
+    "id": "sum-stf-629",
+    "tribunal": "STF",
+    "ref": "Súmula 629",
+    "texto": "A impetração de mandado de segurança coletivo por entidade de classe em favor dos associados independe da autorização destes."
+  },
+  {
+    "id": "sum-stf-654",
+    "tribunal": "STF",
+    "ref": "Súmula 654",
+    "texto": "A garantia da irretroatividade da lei, prevista no art. 5º, XXXVI, da Constituição da República, não é invocável pela entidade estatal que a tenha editado."
+  },
+  {
+    "id": "sum-stj-345",
+    "tribunal": "STJ",
+    "ref": "Súmula 345",
+    "texto": "São devidos honorários advocatícios pela Fazenda Pública nas execuções individuais de sentença proferida em ações coletivas, ainda que não embargadas."
+  },
+  {
+    "id": "sum-stj-467",
+    "tribunal": "STJ",
+    "ref": "Súmula 467",
+    "texto": "Prescreve em cinco anos, contados do término do processo administrativo, a pretensão da Administração Pública de promover a execução da multa por infração ambiental."
+  },
+  {
+    "id": "sum-stj-525",
+    "tribunal": "STJ",
+    "ref": "Súmula 525",
+    "texto": "A Câmara de Vereadores não possui personalidade jurídica, apenas personalidade judiciária, somente podendo demandar em juízo para defender os seus direitos institucionais."
+  },
+  {
+    "id": "sum-stj-591",
+    "tribunal": "STJ",
+    "ref": "Súmula 591",
+    "texto": "É permitida a prova emprestada no processo administrativo disciplinar, desde que devidamente autorizada pelo juízo competente e respeitados o contraditório e a ampla defesa."
+  },
+  {
+    "id": "sum-stj-641",
+    "tribunal": "STJ",
+    "ref": "Súmula 641",
+    "texto": "A portaria de instauração do processo administrativo disciplinar prescinde da exposição detalhada dos fatos a serem apurados."
+  },
+  {
+    "id": "sum-stj-650",
+    "tribunal": "STJ",
+    "ref": "Súmula 650",
+    "texto": "A autoridade administrativa não dispõe de discricionariedade para aplicar ao servidor pena diversa de demissão quando caracterizadas as hipóteses previstas no art. 132 da Lei n. 8.112/1990."
+  },
+  {
+    "id": "sum-stj-652",
+    "tribunal": "STJ",
+    "ref": "Súmula 652",
+    "texto": "A responsabilidade civil da Administração Pública por danos ao meio ambiente, decorrente de sua omissão no dever de fiscalização, é de caráter solidário, mas de execução subsidiária."
   }
 ]
