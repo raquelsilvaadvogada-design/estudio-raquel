@@ -2779,6 +2779,1311 @@
                                                ],
                               "correta":  0,
                               "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q01",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q01)",
+                              "enunciado":  "Quanto ao conceito, à classificação e à interpretação das normas constitucionais, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Uma norma materialmente constitucional pode ser não escrita.",
+                                                   "B) O fato de uma norma constitucional atribuir certo poder geral a um órgão não pressupõe que ela haja atribuído outros poderes necessários à realização daquele.",
+                                                   "C) As normas constitucionais caracterizam-se por não terem exequibilidade imediata.",
+                                                   "D) Na interpretação das normas constitucionais originárias, deve-se considerar a hierarquia entre as normas materialmente constitucionais e as formalmente constitucionais.",
+                                                   "E) O intérprete da Constituição deve privilegiar o método gramatical ou literal, a fim de evitar interpretações contraditórias do texto constitucional."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q02",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q02)",
+                              "enunciado":  "Com relação à aplicabilidade das normas constitucionais, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Na avaliação dos direitos fundamentais, apenas aqueles positivados no texto constitucional têm aplicabilidade.",
+                                                   "B) A doutrina constitucional contemporânea não mais admite a existência de normas programáticas.",
+                                                   "C) A finalidade da norma encontrada no processo interpretativo não é necessariamente a desejada pelos que elaboraram a norma.",
+                                                   "D) Normas constitucionais que dependam de regulamentação não possuem eficácia por si mesmas.",
+                                                   "E) As normas constitucionais de eficácia plena não admitem regulamentação infraconstitucional."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q03",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q03)",
+                              "enunciado":  "A respeito da autonomia municipal, julgue os itens seguintes.\nI A Constituição Federal de 1946 foi a primeira que assegurou autonomia aos municípios e os reconheceu como entes da Federação.\nII Nos termos da Constituição Federal de 1988 (CF), os municípios detêm independência absoluta frente a ingerências dos respectivos estados.\nIII Não obstante a autonomia municipal e sua capacidade de legislar, a lei orgânica municipal deve observar preceitos da CF, como o mandato quadrienal para os prefeitos.\nIV O compartilhamento de determinadas competências entre os entes da Federação é sinal do federalismo cooperativo adotado pela CF.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas os itens I e II estão certos.",
+                                                   "B) Apenas os itens I e IV estão certos.",
+                                                   "C) Apenas os itens II e III estão certos.",
+                                                   "D) Apenas os itens III e IV estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q04",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q04)",
+                              "enunciado":  "Assinale a opção correta referente à advocacia pública.",
+                              "alternativas":  [
+                                                   "A) A advocacia pública deve, invariavelmente, atuar na defesa dos interesses das autoridades dos órgãos e das entidades cujo patrocínio lhe compete.",
+                                                   "B) Ao atuarem como consultores, os advogados públicos exercem função totalmente equivalente à dos advogados particulares das partes nos processos judiciais.",
+                                                   "C) O advogado público deve defender, em juízo, a posição da administração pública até a última instância, ainda que perceba ser tal posição contrária à lei.",
+                                                   "D) Em regra, os advogados públicos são advogados contratados pelos gestores públicos para a defesa de seus interesses em juízo.",
+                                                   "E) A advocacia pública exerce, em alguma medida, papel de controle da administração pública quanto à legalidade dos atos desta."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q05",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q05)",
+                              "enunciado":  "A ação declaratória de constitucionalidade (ADC)",
+                              "alternativas":  [
+                                                   "A) gera efeito vinculante, mas não erga omnes, no acórdão que a julga.",
+                                                   "B) não admite, por sua natureza, a concessão de medida liminar.",
+                                                   "C) não pode, em regra, ser ajuizada, de forma válida, após a imediata promulgação de uma lei para o fim de obter declaração antecipada de sua constitucionalidade.",
+                                                   "D) não exige o atendimento da pertinência temática pelos legitimados a promovê-la.",
+                                                   "E) exige quórum de julgamento de mérito inferior ao da ação direta de inconstitucionalidade (ADI)."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q06",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q06)",
+                              "enunciado":  "Acerca da intervenção estadual nos municípios, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) A lista das hipóteses de intervenção de estado em município previstas na CF deve ser interpretada como enumeração de caráter exemplificativo.",
+                                                   "B) A intervenção de Estado-membro em município pode ser decretada apenas pelo governador e pode dar-se por iniciativa dele ou por provocação.",
+                                                   "C) O procurador-geral de justiça, a mesa da assembleia legislativa e o conselho seccional da Ordem dos Advogados do Brasil (OAB) são legitimados a propor ação interventiva no tribunal de justiça estadual para que este requisite ao governador intervenção em município.",
+                                                   "D) Se o ato de intervenção de estado em município afastar o prefeito, deverão ocorrer, ao término da intervenção, novas eleições para a chefia do Poder Executivo municipal.",
+                                                   "E) Caso decrete intervenção em município, o governador de estado deverá submeter tal decreto à assembleia legislativa, no prazo de até trinta dias."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q07",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q07)",
+                              "enunciado":  "No que se refere às súmulas vinculantes e à sua disciplina na CF e na Lei n.º 11.417/2006, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) À luz da Lei n.º 11.417/2006, o Supremo Tribunal Federal (STF) não pode editar súmula vinculante após julgamento de um único processo sobre determinada matéria constitucional.",
+                                                   "B) Uma vez aprovado enunciado de súmula vinculante, não há possibilidade legal de modulação de seus efeitos.",
+                                                   "C) Com a adoção das súmulas vinculantes por meio da Emenda Constitucional n.º 45/2004, o direito brasileiro perdeu a natureza de sistema de civil law.",
+                                                   "D) Além do defensor público-geral da União, os demais legitimados para propor a edição, a revisão ou o cancelamento de enunciado de súmula vinculante restringem-se aos mesmos legitimados para a propositura de ADI.",
+                                                   "E) Por possuir natureza não jurisdicional, o procedimento para edição de súmula vinculante não admite a figura do amicus curiae."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q09",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q09)",
+                              "enunciado":  "Assinale a opção correta conforme a Lei Orgânica do Município de São Paulo.",
+                              "alternativas":  [
+                                                   "A) O município de São Paulo deve instituir programas para enviar à localidade de origem os migrantes sem emprego que nele se encontrem.",
+                                                   "B) Todas as proposições de natureza normativa aprovadas pela Câmara Municipal de São Paulo dependem de sanção do Poder Executivo municipal, representado pelo prefeito.",
+                                                   "C) Além da Procuradoria-Geral do Município de São Paulo, outros órgãos podem promover, mediante convênio, a inscrição e a cobrança judicial e extrajudicial da dívida ativa municipal.",
+                                                   "D) Após a posse, o prefeito municipal de São Paulo somente pode fixar domicílio em outro município se autorizado pela Câmara Municipal de São Paulo.",
+                                                   "E) São formas de exercício direto do poder pelo povo, no município, além do sufrágio universal, a iniciativa popular em projetos de lei, o plebiscito e o referendo."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q10",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q10)",
+                              "enunciado":  "No que diz respeito às atribuições dos municípios previstas na CF, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Os municípios possuem apenas competências administrativas relacionadas ao interesse local.",
+                                                   "B) A competência para prestar serviços de saúde pública é privativa dos municípios.",
+                                                   "C) Devido ao princípio da prevalência do interesse, no campo da competência legislativa concorrente, a legislação municipal prevalece sobre a estadual e a federal.",
+                                                   "D) O fato de a CF atribuir determinada matéria à competência legislativa da União não significa, necessariamente, que os municípios estejam impedidos de legislar sobre tal tema.",
+                                                   "E) Os municípios não podem legislar sobre matéria ambiental."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q11",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q11)",
+                              "enunciado":  "No que tange às competências municipais, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) É dos municípios a competência para legislar integralmente sobre os bens integrantes do patrimônio histórico nacional situados em seu território.",
+                                                   "B) Os municípios possuem competências exclusivas, como é o caso da competência para instituir e arrecadar os tributos que lhes caibam, observadas as normas constitucionais e infraconstitucionais aplicáveis.",
+                                                   "C) A autonomia municipal no regime da Constituição Federal de 1988 (CF) limita-se à capacidade de aprovar a lei orgânica.",
+                                                   "D) Devido à autonomia municipal, a proporcionalidade do número de vereadores em face da população é definida na lei orgânica.",
+                                                   "E) Prefeitos municipais são julgados no âmbito do tribunal de justiça do estado em que se insere o município, por qualquer delito praticado no exercício da função."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q12",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q12)",
+                              "enunciado":  "Relativamente à administração pública e ao regime dos servidores públicos, assinale a opção correta à luz do disposto na CF, do entendimento do Supremo Tribunal Federal (STF) e do estabelecido na doutrina de referência.",
+                              "alternativas":  [
+                                                   "A) Todos os cargos públicos providos mediante concurso são acessíveis aos brasileiros natos e naturalizados.",
+                                                   "B) A exigência constitucional de concurso público para acesso aos cargos e empregos públicos restringe-se à primeira investidura dos indivíduos nos cargos e empregos.",
+                                                   "C) Apesar do princípio da periodicidade de revisão da remuneração dos servidores públicos, o Poder Judiciário não pode compelir o Executivo a propor lei para esse fim, e a omissão no envio desse projeto não gera direito a indenização.",
+                                                   "D) Há entendimento amplo da doutrina segundo o qual emendas constitucionais podem validamente suprimir direitos sociais de servidores públicos.",
+                                                   "E) A proibição de acumular trabalhos públicos não se estende à administração pública indireta."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q13",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q13)",
+                              "enunciado":  "No que diz respeito ao Poder Executivo, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Há consenso na doutrina de que o Poder Executivo exerce funções bem delimitadas e distintas das dos demais poderes, devido à rígida e absoluta separação dos poderes na CF.",
+                                                   "B) No regime de responsabilidade do presidente da República, ele será suspenso de suas funções se a Câmara dos Deputados receber denúncia por infração penal comum.",
+                                                   "C) Inclui-se entre as atribuições do presidente da República propor ao Congresso Nacional a declaração de estado de defesa e de estado de sítio.",
+                                                   "D) As atribuições constitucionais do presidente da República são indelegáveis.",
+                                                   "E) Ao processo de responsabilização criminal comum e por crime de responsabilidade do presidente da República aplica-se o Código de Processo Penal apenas de forma subsidiária, quando for o caso."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q14",
+                              "disciplina":  "Constitucional",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q14)",
+                              "enunciado":  "No que se refere à arguição de descumprimento de preceito fundamental (ADPF), assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) O princípio de subsidiariedade torna inadmissível a ADPF quando houver qualquer via processual, de caráter difuso ou concentrado, hábil a levar ao Poder Judiciário determinado contencioso constitucional.",
+                                                   "B) A ADPF desempenha importante papel no controle concentrado de constitucionalidade, por permitir levar ao STF contenciosos constitucionais pertinentes ao direito pré-constitucional e ao direito municipal.",
+                                                   "C) Os preceitos fundamentais passíveis de controle por meio de ADPF são precisamente aqueles elencados no art. 5.º da CF e as cláusulas pétreas.",
+                                                   "D) Analogamente ao que se exige para admissão de ação declaratória de constitucionalidade, em ADPF o autor precisa demonstrar controvérsia judicial relevante acerca do tema constitucional.",
+                                                   "E) No caso de ADPF em que se questione ato jurídico federal em face da CF, a legitimidade passiva para responder à ação será necessariamente do Congresso Nacional."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q15",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q15)",
+                              "enunciado":  "No que concerne aos princípios gerais da tributação e aos impostos, julgue os itens que se seguem.\nI A repartição de receitas tributárias implica deslocamento da competência para instituir e arrecadar os impostos a serem repartidos.\nII Em matéria de instituição de impostos, a competência residual é da União.\nIII Se uma pessoa jurídica de direito público interno detiver competência para prestar determinado serviço específico e divisível aos contribuintes, ela, em princípio, poderá instituir taxa correspondente, observando o regramento constitucional.\nIV O princípio da estrita legalidade aplica-se a todos os impostos, no que diz respeito à definição de hipóteses de incidência, alíquotas e bases de cálculo.\nEstão corretos apenas os itens",
+                              "alternativas":  [
+                                                   "A) I e II.",
+                                                   "B) I e III.",
+                                                   "C) II e III.",
+                                                   "D) II e IV.",
+                                                   "E) I, III e IV."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q16",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q16)",
+                              "enunciado":  "Determinados órgãos da administração pública direta, autárquica e fundacional do município de São Paulo pretendem celebrar contrato administrativo nos seguintes termos: o órgão A, para prestação de serviço em que, por suas características, sejam necessárias contratações permanentes; o órgão B, para realização de obra de engenharia em que, por suas características, haja necessidade de contratações frequentes e o projeto seja padronizado, sem complexidade técnica e operacional; o órgão C, para aquisição de bem previamente definido quantitativamente pela administração; e o órgão D, para locação de bens para atendimento a programas de governo. Nessa situação hipotética, nos termos do Decreto n.º 62.100/2022, poderá ser adotado o sistema de registro de preços no contrato administrativo a ser celebrado por",
+                              "alternativas":  [
+                                                   "A) A, B e C, somente.",
+                                                   "B) todos os órgãos citados.",
+                                                   "C) A, B e D, somente.",
+                                                   "D) B, C e D, somente.",
+                                                   "E) A, C e D, somente."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q17",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q17)",
+                              "enunciado":  "A Lei n.º 8.666/1993 e a Lei n.º 13.019/2014 dispensam, respectivamente, a licitação e a realização do chamamento público na hipótese de",
+                              "alternativas":  [
+                                                   "A) celebração de contrato de programa com ente da Federação.",
+                                                   "B) intervenção da União no domínio econômico.",
+                                                   "C) guerra ou grave perturbação da ordem.",
+                                                   "D) comprometimento da segurança nacional.",
+                                                   "E) contratação com instituições de ensino, pesquisa e extensão."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q18",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q18)",
+                              "enunciado":  "O município de São Paulo pretende celebrar dois protocolos de intenções para consórcios públicos, sendo um com o município de Campinas e o outro com o estado de São Paulo. Nessa situação hipotética, nos termos da Lei n.º 11.107/2005, os referidos contratos de consórcio público serão celebrados com a ratificação dos protocolos de intenções mediante",
+                              "alternativas":  [
+                                                   "A) decreto, e a área de atuação de ambos os consórcios será a área territorial do município de São Paulo.",
+                                                   "B) decreto, e a área de atuação do consórcio público com o estado de São Paulo será a área territorial do município de São Paulo.",
+                                                   "C) portaria administrativa, e a área de atuação de ambos os consórcios será a área territorial do município de São Paulo.",
+                                                   "D) lei, e a área de atuação de ambos os consórcios será a área territorial do município de São Paulo.",
+                                                   "E) lei, e a área de atuação do consórcio público com o estado de São Paulo será a área territorial do município de São Paulo."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q19",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q19)",
+                              "enunciado":  "Conforme a Lei n.º 13.303/2016, a atribuição de implementar e supervisionar os sistemas de gestão de riscos e de controle interno estabelecidos para a prevenção e mitigação dos principais riscos a que está exposta a empresa pública ou a sociedade de economia mista compete",
+                              "alternativas":  [
+                                                   "A) ao acionista controlador.",
+                                                   "B) ao conselho de administração.",
+                                                   "C) ao conselho fiscal.",
+                                                   "D) à diretoria.",
+                                                   "E) ao comitê de auditoria estatutário."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q20",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q20)",
+                              "enunciado":  "Após regular processo licitatório, determinado órgão público celebrou três contratos administrativos (A, B e C), regidos pela Lei n.º 8.666/1993. Posteriormente, ocorreram as seguintes situações:\nI modificação do projeto do contrato A, para melhor adequação técnica aos seus objetivos;\nII necessidade de modificação do valor do contrato B, em decorrência de diminuição quantitativa de seu objeto, nos limites permitidos pela lei; e\nIII conveniência em substituir a garantia de execução do contrato C.\nNessa situação hipotética, à luz da Lei n.º 8.666/1993, a administração pública, com as devidas justificativas, poderá alterar",
+                              "alternativas":  [
+                                                   "A) os três contratos unilateralmente.",
+                                                   "B) os três contratos somente por acordo entre as partes.",
+                                                   "C) unilateralmente somente os contratos B e C.",
+                                                   "D) unilateralmente somente o contrato A.",
+                                                   "E) unilateralmente somente os contratos A e B."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q21",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q21)",
+                              "enunciado":  "Assinale a opção correta com base no disposto na Lei n.º 12.846/2013 (Lei Anticorrupção).",
+                              "alternativas":  [
+                                                   "A) A instauração e o julgamento de processo administrativo para apuração da responsabilidade de pessoa jurídica são atos de competência exclusiva da Controladoria-Geral da União (CGU).",
+                                                   "B) O processo administrativo para apuração da responsabilidade de pessoa jurídica será conduzido por comissão composta por, no mínimo, um membro do Ministério Público e um membro do Poder Judiciário.",
+                                                   "C) A aplicação da sanção de multa na esfera administrativa reduz pela metade o valor atrelado à obrigação de reparar o dano causado.",
+                                                   "D) O processo administrativo previsto nessa lei é incompatível com a aplicação da desconsideração da personalidade jurídica, ainda que haja provas de que a pessoa jurídica tenha sido usada para facilitar, encobrir ou dissimular a prática dos atos ilícitos previstos na lei ou para provocar confusão patrimonial.",
+                                                   "E) A responsabilidade da pessoa jurídica se mantém na hipótese de alteração contratual, transformação, incorporação, fusão ou cisão societária."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q22",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q22)",
+                              "enunciado":  "A respeito dos acordos de leniência previstos na Lei n.º 12.846/2013 (Lei Anticorrupção), julgue os itens a seguir.\nI O acordo de leniência poderá ser celebrado com as pessoas jurídicas que efetivamente colaborarem com a apuração dos atos lesivos previstos nessa lei por meio da identificação dos demais envolvidos na infração, se houver, e da entrega de informações e documentos que comprovem o ilícito.\nII A celebração do acordo de leniência eximirá a pessoa jurídica da obrigação de reparar integralmente o dano causado.\nIII Os efeitos do acordo de leniência serão estendidos às pessoas jurídicas que integram o mesmo grupo econômico, de fato e de direito, desde que todas firmem o acordo em conjunto e desde que sejam respeitadas as condições nele estabelecidas.\nIV O objeto do acordo de leniência é limitado aos atos lesivos previstos nessa lei, não podendo abranger os ilícitos previstos na Lei de Licitações e Contratos Administrativos, a exemplo da inexecução total ou parcial do contrato.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas o item II está certo.",
+                                                   "B) Apenas os itens I e III estão certos.",
+                                                   "C) Apenas os itens I, III e IV estão certos.",
+                                                   "D) Apenas os itens II e IV estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q24",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q24)",
+                              "enunciado":  "Julgue os itens a seguir, à luz do disposto na Lei de Introdução às Normas do Direito Brasileiro.\nI O agente público responderá pessoalmente por suas decisões ou opiniões técnicas em caso de dolo ou erro grosseiro.\nII A autoridade administrativa poderá celebrar compromisso com os interessados, independentemente da oitiva do órgão jurídico para eliminar irregularidade, incerteza jurídica ou situação contenciosa na aplicação do direito público.\nIII Na esfera judicial, é permitido decidir com base em valores jurídicos abstratos sem levar em conta as consequências práticas da decisão, mas não nas esferas controladora e administrativa.\nIV As autoridades públicas devem atuar para aumentar a segurança jurídica na aplicação das normas, inclusive por meio de regulamentos, súmulas administrativas e respostas a consultas.\nEstão certos apenas os itens",
+                              "alternativas":  [
+                                                   "A) I e III.",
+                                                   "B) I e IV.",
+                                                   "C) II e IV.",
+                                                   "D) I, II e III.",
+                                                   "E) II, III e IV."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q25",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q25)",
+                              "enunciado":  "Assinale a opção correta em relação à Lei n.º 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD).",
+                              "alternativas":  [
+                                                   "A) A LGPD é aplicável exclusivamente a pessoas jurídicas de direito privado.",
+                                                   "B) A LGPD se aplica ao tratamento de dados pessoais realizado para fins exclusivos de segurança pública, defesa nacional, segurança do Estado ou atividades de investigação e repressão de infrações penais.",
+                                                   "C) As normas gerais contidas na LGPD são de interesse nacional e devem ser observadas pela União, estados, Distrito Federal e municípios.",
+                                                   "D) A LGPD veda a tutela coletiva de direitos e interesses dos titulares de dados.",
+                                                   "E) A Secretaria Nacional do Consumidor (SENACON) tem competência exclusiva para fiscalizar e aplicar sanções em caso de violação à LGPD, mediante processo administrativo que assegure o contraditório, a ampla defesa e o direito de recurso."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q26",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q26)",
+                              "enunciado":  "Assinale a opção correta em relação à Lei n.º 14.230/2021, que trata da improbidade administrativa.",
+                              "alternativas":  [
+                                                   "A) O novo regime prescricional previsto nessa lei alcança a eficácia dos atos validamente praticados antes da alteração legislativa.",
+                                                   "B) A supressão da modalidade culposa do ato de improbidade administrativa nessa lei instituiu a possibilidade de responsabilização objetiva por ato de improbidade.",
+                                                   "C) A modalidade culposa do ato de improbidade administrativa revogada por essa lei deve ser aplicada retroativamente, com base no princípio da retroatividade da lei penal em benefício do réu.",
+                                                   "D) A reforma da Lei de Improbidade Administrativa promovida por essa lei abre oportunidade de revisão das condenações transitadas em julgado.",
+                                                   "E) São imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q29",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q29)",
+                              "enunciado":  "Em relação a bens públicos, assinale a opção correta, com base na legislação e na jurisprudência do Superior Tribunal de Justiça (STJ).",
+                              "alternativas":  [
+                                                   "A) A administração pública não pode exigir remuneração pelo uso do bem de uso comum, exceto durante a vigência de estado de emergência.",
+                                                   "B) A administração pública pode desistir da desapropriação se a indenização não tiver sido integralmente paga e se o bem puder ser devolvido sem modificação substancial que comprometa a sua utilização como antes do processo desapropriatório.",
+                                                   "C) Bens públicos móveis estão sujeitos a usucapião nos termos da jurisprudência pátria.",
+                                                   "D) Bens de uso comum do povo são destinados ao uso pela administração pública para a prestação de serviços à população, como, por exemplo, as repartições públicas.",
+                                                   "E) A alienação de bens da administração pública prescinde da existência de interesse público devidamente justificado, bastando a observância das regras previstas na Lei de Licitações Públicas."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q30",
+                              "disciplina":  "Administrativo",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q30)",
+                              "enunciado":  "Julgue os seguintes itens, a respeito da responsabilidade civil do estado.\nI Conforme a CF, a responsabilidade civil estatal subsume-se à teoria do risco integral, no que diz respeito tanto às condutas estatais comissivas quanto às omissivas.\nII Sob o regime da responsabilidade objetiva, a administração pública responderá civilmente pela ação ou omissão administrativa mesmo diante de evidências de ocorrência de culpa atribuível à própria vítima.\nIII Em caso de inobservância do dever específico de proteção previsto na CF, o Estado é responsável pela morte de detento.\nIV O Estado não responde objetivamente por danos decorrentes de crime praticado por pessoa foragida do sistema prisional, quando não for demonstrado o nexo causal direto entre o momento da fuga e a conduta praticada.\nV A ação por danos causados por agente público deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo parte ilegítima para a ação o autor do ato, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas os itens I e II estão certos.",
+                                                   "B) Apenas os itens III e V estão certos.",
+                                                   "C) Apenas os itens I, II e IV estão certos.",
+                                                   "D) Apenas os itens III, IV e V estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q31",
+                              "disciplina":  "Ambiental",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q31)",
+                              "enunciado":  "De acordo com a Lei Municipal n.º 17.794/2022, é considerada significativa a vegetação de porte arbóreo que seja",
+                              "alternativas":  [
+                                                   "A) destinada a proteger sítios de excepcional valor paisagístico, científico ou histórico.",
+                                                   "B) indicada no plano plurianual de manejo agroflorestal como essencial à manutenção das condições de reprodução da fauna urbana.",
+                                                   "C) manipulada geneticamente com a finalidade de propiciar a absorção dos poluentes atmosféricos nocivos à saúde humana.",
+                                                   "D) reconhecida por ato privativo da presidência do Instituto Brasileiro do Meio Ambiente (IBAMA), em razão de sua localização, raridade, antiguidade, condição de porta-sementes ou por motivo de interesse histórico, científico ou paisagístico.",
+                                                   "E) originária de área exótica extraterritorial, originalmente revestida pela vegetação significativa, já recuperada de acordo com planos de reflorestamento, hibridização ou de regeneração natural e(ou) artificial."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q32",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q32)",
+                              "enunciado":  "Assinale a opção correta no que concerne ao parcelamento do solo urbano, com base no disposto na Lei n.º 6.766/1979 e suas alterações.",
+                              "alternativas":  [
+                                                   "A) É permitido vender ou prometer vender parcela de loteamento ou desmembramento não registrado desde que o loteamento ou desmembramento que não esteja registrado não tenha sido ainda regularmente executado, mas já tenha recebido notificação da prefeitura municipal.",
+                                                   "B) Cabe exclusivamente ao Ministério Público promover ação destinada a impedir construção em desacordo com restrições legais ou contratuais.",
+                                                   "C) Regularizado o loteamento pelo loteador, o Ministério Público promoverá judicialmente a autorização para levantar as prestações depositadas, com os acréscimos de correção monetária e juros, sendo necessária a citação da prefeitura para integrar o processo judicial.",
+                                                   "D) Tendo sido regularizado o loteamento ou o desmembramento pela prefeitura municipal ou pelo Distrito Federal, quando for o caso, o adquirente do lote, comprovando o depósito de todas as prestações do preço avençado, poderá obter o registro de propriedade do lote adquirido, valendo, para tanto, o compromisso de venda e compra devidamente firmado.",
+                                                   "E) Nas desapropriações, serão considerados loteados ou loteáveis, para fins de indenização, os terrenos ainda não vendidos ou compromissados que sejam objeto de loteamento ou desmembramento não registrado."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q33",
+                              "disciplina":  "Ambiental",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q33)",
+                              "enunciado":  "Com vistas à proteção das paisagens naturais notáveis e do meio ambiente, ao combate à poluição em qualquer de suas formas e à preservação das florestas, da fauna e da flora, o município deve",
+                              "alternativas":  [
+                                                   "A) formular, executar e adotar as medidas necessárias ao cumprimento da política municipal de meio ambiente e promover, no estado, a integração de programas e ações de órgãos e entidades da administração pública federal, estadual e municipal relacionados à proteção e à gestão ambiental.",
+                                                   "B) suprimir e manejar vegetação, florestas e formações sucessoras em florestas públicas municipais e em unidades de conservação instituídas pelo município, inclusive em áreas de proteção ambiental (APA).",
+                                                   "C) estimular a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente e promover as atividades e empreendimentos lucrativos, dispensando-os de licenciamento prévio.",
+                                                   "D) promover, com exclusividade, o licenciamento ambiental das atividades ou empreendimentos que causem ou possam causar impacto ambiental de âmbito regional, conforme tipologia definida pelos respectivos conselhos estaduais de meio ambiente, considerados os critérios de porte, potencial poluidor e natureza da atividade.",
+                                                   "E) articular a cooperação técnica, científica e financeira, em apoio às políticas nacional, estadual e municipal de meio ambiente, bem como promover o desenvolvimento de estudos e pesquisas direcionados à proteção e à gestão ambiental, divulgando os resultados obtidos."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q35",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q35)",
+                              "enunciado":  "Assinale a opção em que os institutos jurídicos e políticos apresentados constituem instrumentos da política urbana.",
+                              "alternativas":  [
+                                                   "A) desapropriação; concessão de direito real de uso; usucapião especial de imóvel urbano",
+                                                   "B) regulação de zonas de livre comércio, servidão administrativa; limitações administrativas; benefícios fiscais e financeiros",
+                                                   "C) processo administrativo-disciplinar; pesquisas de opinião; plano diretor; direito de superfície",
+                                                   "D) preempção; reconvenção; parcelamento; edificação ou utilização compulsórios; regulação das zonas de livre comércio",
+                                                   "E) tombamento de imóveis ou de mobiliário urbano; alteração dos integrantes do Conselho Consultivo do Serviço do Patrimônio Histórico e Artístico Nacional; instituição de unidades de conservação"
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q36",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q36)",
+                              "enunciado":  "A ordenação e o controle do uso do solo, uma das diretrizes da política urbana, visa evitar, entre outros problemas, a",
+                              "alternativas":  [
+                                                   "A) dispersão da população de baixa renda nos municípios que integram a região metropolitana.",
+                                                   "B) instalação de empreendimentos ou atividades que possam funcionar como empecilho à geração de tráfego.",
+                                                   "C) deterioração das áreas urbanizadas e a poluição e a degradação ambiental.",
+                                                   "D) exposição da população a riscos de desastres e a condução não autorizada de animais domésticos por pedestres em vias públicas urbanas.",
+                                                   "E) utilização inadequada de imóveis urbanos em prejuízo da rede hoteleira pela oferta de aluguéis por temporada."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q37",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q37)",
+                              "enunciado":  "De acordo com o disposto no Estatuto da Cidade, entre os instrumentos utilizados no planejamento municipal, constam",
+                              "alternativas":  [
+                                                   "A) o zoneamento ambiental, o zoneamento ecológico-econômico regional e os projetos de distribuição de renda por distrito eleitoral.",
+                                                   "B) planos, programas e projetos setoriais, diretrizes orçamentárias e orçamento anual.",
+                                                   "C) o plano diretor, o plano plurianual, os programas de combate à vulnerabilização habitacional das famílias carentes e a erradicação da pobreza.",
+                                                   "D) a reformulação da matriz urbanística, a substituição dos espaços coletivos por espaços de integração público-privados e a gestão orçamentário-participativa.",
+                                                   "E) planos de desenvolvimento econômico e social de geração de emprego e renda e programas de mobilidade urbana focados no deslocamento interestadual e no fluxo de insumos e matérias-primas."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q38",
+                              "disciplina":  "Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q38)",
+                              "enunciado":  "Os metais que se extraem das minas são",
+                              "alternativas":  [
+                                                   "A) frutos naturais.",
+                                                   "B) produtos.",
+                                                   "C) rendimentos.",
+                                                   "D) partes integrantes.",
+                                                   "E) frutos industriais."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q39",
+                              "disciplina":  "Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q39)",
+                              "enunciado":  "Marcos, credor de Paulo, recebeu de Cláudia o pagamento da dívida de Paulo e transferiu a ela, expressamente, todos os seus direitos enquanto credor. Nessa situação hipotética, ocorreu o pagamento por",
+                              "alternativas":  [
+                                                   "A) cessão.",
+                                                   "B) sub-rogação.",
+                                                   "C) assunção de dívida.",
+                                                   "D) novação.",
+                                                   "E) compensação."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q40",
+                              "disciplina":  "Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q40)",
+                              "enunciado":  "Maria ajuizou ação de indenização contra a concessionária de transporte público do seu município, pelos danos que sofreu após ter caído no interior da composição do metrô ao ter sido empurrada por outros passageiros no momento do embarque. Nessa situação hipotética, de acordo com a jurisprudência do Superior Tribunal de Justiça (STJ), a concessionária",
+                              "alternativas":  [
+                                                   "A) não tem responsabilidade, em razão do caso fortuito.",
+                                                   "B) tem responsabilidade subjetiva.",
+                                                   "C) não tem responsabilidade, em razão da força maior.",
+                                                   "D) não tem responsabilidade, em razão do fortuito externo.",
+                                                   "E) tem responsabilidade objetiva."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q43",
+                              "disciplina":  "Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q43)",
+                              "enunciado":  "Um mesmo fato resultou na propositura de ação de improbidade administrativa e ação penal contra determinada pessoa, tendo a ação de improbidade sido julgada improcedente por ter restado provado que o agente não agira com dolo e não obtivera vantagem indevida. Por sua vez, a configuração do delito, apontado na ação penal como crime contra a administração pública, exigia que a conduta do agente fosse dolosa. Diante desses elementos, a defesa do réu requereu o trancamento da ação penal com fundamento na atipicidade da conduta. Tendo essa situação hipotética como referência, assinale a opção correta com base no entendimento do Superior Tribunal de Justiça (STJ).",
+                              "alternativas":  [
+                                                   "A) As esferas civil, penal e administrativa são absolutamente independentes e autônomas entre si, de modo que as decisões tomadas no âmbito administrativo ou cível não vinculam a seara criminal.",
+                                                   "B) A improcedência da ação de improbidade administrativa, quando decorrente da ausência de dolo e da não obtenção de vantagem indevida pelo agente, na hipótese de os fatos serem os mesmos que resultaram na ação penal, esvazia a justa causa para a manutenção desta.",
+                                                   "C) Afasta-se a independência das instâncias civil e penal quando a ação penal for julgada improcedente por ausência de prova de ter o réu concorrido para a infração penal.",
+                                                   "D) Ocorre a vinculação das instâncias civil e penal quando a ação penal for julgada procedente por ficar provado que o réu concorreu para a infração penal.",
+                                                   "E) O reconhecimento da transgressão disciplinar e a aplicação da respectiva punição dependem da procedência da ação penal, estando a administração obrigada a aguardar a finalização do processo na esfera penal."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q44",
+                              "disciplina":  "Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q44)",
+                              "enunciado":  "A respeito da herança jacente, assinale a opção correta, considerando a legislação vigente acerca do assunto e o entendimento do STJ.",
+                              "alternativas":  [
+                                                   "A) Até a declaração de vacância, corre o prazo para que o imóvel possa ser usucapido pelo particular que o detém.",
+                                                   "B) O estado-membro é o sucessor dos bens jacentes.",
+                                                   "C) É vedado ao juiz do domicílio do autor da herança determinar, de ofício, a abertura do procedimento de arrecadação da herança jacente.",
+                                                   "D) Logo que aberta a sucessão, os bens que compõem a herança jacente passam a integrar o patrimônio do ente público.",
+                                                   "E) A jacência, por pressupor incerteza quanto à existência dos herdeiros, tem como consequência necessária a declaração de vacância."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q45",
+                              "disciplina":  "Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q45)",
+                              "enunciado":  "Acerca da usucapião extraordinária e do parcelamento do solo urbano, julgue os itens subsequentes, de acordo com o Código Civil e o entendimento dos tribunais superiores.\nI Adquire a propriedade aquele que, pelo prazo de dez anos, possuir como seu um imóvel no qual estabeleça sua moradia habitual, exercendo a posse mansa, pacífica e ininterrupta, ainda que não possua título nem esteja de boa-fé.\nII Adquire a propriedade o possuidor que, pelo prazo de quinze anos, possuir como seu um imóvel, de forma mansa, pacífica e ininterrupta, desde que tenha título e esteja de boa-fé.\nIII A usucapião não pode ser obstada em razão de a área usucapienda ser inferior ao módulo estabelecido em lei municipal.\nIV O parcelamento do solo urbano é exigido para a aquisição originária da propriedade.\nEstão certos apenas os itens",
+                              "alternativas":  [
+                                                   "A) I e III.",
+                                                   "B) I e IV.",
+                                                   "C) II e III.",
+                                                   "D) I, II e IV.",
+                                                   "E) II, III e IV."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q46",
+                              "disciplina":  "Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q46)",
+                              "enunciado":  "De acordo com o STJ, constitui requisito para a aplicação da teoria da imprevisão",
+                              "alternativas":  [
+                                                   "A) a inimputabilidade da excessiva onerosidade da prestação ao lesado.",
+                                                   "B) a ocorrência de contratos de execução continuada ou diferida.",
+                                                   "C) a desproporção manifesta entre o valor da prestação devida e o do momento de sua execução.",
+                                                   "D) a superveniência de acontecimento extraordinário e imprevisível.",
+                                                   "E) o fato de a prestação tornar-se excessivamente onerosa para uma das partes."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q48",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q48)",
+                              "enunciado":  "Quanto às respostas do réu e ao litisconsórcio, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) A desistência da ação, desde que aceita pelo réu, obsta o prosseguimento do processo quanto à reconvenção.",
+                                                   "B) A reconvenção pode ser proposta somente contra o autor, sendo vedada a sua propositura contra o autor e terceiros.",
+                                                   "C) A reconvenção pode ser proposta pelo réu em litisconsórcio ativo facultativo com terceiro.",
+                                                   "D) Para que o réu proponha a reconvenção, é preciso que ele ofereça contestação no mesmo ato processual.",
+                                                   "E) O autor não tem a chance de manifestar-se processualmente sobre a reconvenção que lhe tenha sido proposta."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q49",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q49)",
+                              "enunciado":  "Considerando a sistemática dos recursos previstos no Código de Processo Civil (CPC), assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Para que a renúncia ao direito de recorrer seja considerada eficaz, é necessário o aceite da parte contrária.",
+                                                   "B) A legitimidade do Ministério Público para recorrer depende da sua participação como parte no processo.",
+                                                   "C) O relator pode suspender a decisão recorrida liminarmente, desde que haja risco de dano e probabilidade de provimento do recurso.",
+                                                   "D) A decisão só pode ser impugnada no seu todo, sendo vedada a sua impugnação parcial.",
+                                                   "E) O recurso adesivo, em apelação, poderá ser conhecido mesmo que haja desistência do recurso principal."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q50",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q50)",
+                              "enunciado":  "Tendo em vista a recente alteração legislativa que modificou a dinâmica dos pressupostos e requisitos de admissibilidade do recurso especial, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Haverá relevância das questões de direito discutidas no recurso especial caso o acórdão recorrido contrarie jurisprudência dominante do STJ.",
+                                                   "B) O STJ, por motivo de inexistência de relevância das questões de direito, pode não conhecer do recurso pela manifestação de 3/5 dos membros da seção competente para julgamento.",
+                                                   "C) Lei federal não poderá prever casos de relevância das questões de direito discutidas em recurso especial para além das hipóteses já elencadas na CF.",
+                                                   "D) Somente pelo voto de 2/3 do Conselho Especial do STJ, poderá ser negado seguimento a recurso por ausência de relevância das questões de direito discutidas no recurso especial.",
+                                                   "E) O valor da causa não poderá ser utilizado como critério para definição da existência de relevância das questões de direito discutidas no recurso especial."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q51",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q51)",
+                              "enunciado":  "Acerca do mandado de segurança em temas ligados ao ofício da Procuradoria-Geral do Município de São Paulo (PGM/SP), segundo a jurisprudência pacificada do STJ, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) O processamento e o julgamento de mandado de segurança contra ato do juizado especial de um município competem ao tribunal de justiça a que este estiver vinculado.",
+                                                   "B) A teoria da encampação é cabível no mandado de segurança, mesmo que não haja vínculo hierárquico entre a autoridade que houver prestado informações e a que houver ordenado a prática do ato impugnado.",
+                                                   "C) Não é cabível impetrar mandado de segurança contra atos praticados em licitações promovidas por sociedades de economia mista ou empresas públicas.",
+                                                   "D) O mandado de segurança é cabível para obter a convalidação da compensação tributária efetuada pelo contribuinte.",
+                                                   "E) É adequado utilizar o mandado de segurança para a declaração do direito à compensação tributária."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q52",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q52)",
+                              "enunciado":  "Assinale a opção que indica o procedimento a ser instaurado na hipótese de relevante questão de direito em que seja conveniente a prevenção ou a composição de divergência entre câmaras ou turmas do tribunal.",
+                              "alternativas":  [
+                                                   "A) incidente de arguição de inconstitucionalidade",
+                                                   "B) incidente de assunção de competência",
+                                                   "C) incidente de resolução de demandas repetitivas",
+                                                   "D) procedimento de julgamento estendido do recurso",
+                                                   "E) procedimento de conflito de competência"
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q53",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q53)",
+                              "enunciado":  "Sentença proferida em desfavor do município de São Paulo reconheceu o direito de servidores, em litisconsórcio, ao recebimento de valores pecuniários. Iniciado o cumprimento da sentença, a fazenda pública não apresentou impugnação, mas, vinte dias após sua regular intimação, interpôs pedido de limitação do referido litisconsórcio, aduzindo que a grande quantidade de credores dificultaria sua defesa, uma vez que cada servidor havia apresentado a própria memória de cálculo ao requerer o cumprimento da decisão. A partir da situação hipotética apresentada, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) A limitação do litisconsórcio não é possível na fase de cumprimento de sentença, em razão da preclusão ocorrida na fase cognitiva do processo.",
+                                                   "B) A impugnação do litisconsórcio deveria ter sido apresentada em peça processual apartada do cumprimento de sentença, no prazo de trinta dias após a intimação da fazenda pública.",
+                                                   "C) A arguição de limitação do litisconsórcio deveria ter sido feita na fundamentação da impugnação, no prazo de trinta dias úteis.",
+                                                   "D) Se o pedido de limitação do litisconsórcio for aceito, a fazenda pública retomará o prazo para apresentação de resposta, o que não acontecerá se o pedido for rejeitado.",
+                                                   "E) Independentemente do acolhimento ou da rejeição do pedido de limitação do litisconsórcio, o prazo para impugnação será interrompido e integralmente devolvido à fazenda pública."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q54",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q54)",
+                              "enunciado":  "Em ação ajuizada contra a fazenda pública relativamente a imbróglio no qual era cabível autocomposição, não sendo o caso de indeferimento da petição inicial ou de improcedência liminar do pedido, o juiz da causa determinou a citação da pessoa jurídica de direito público, com vinte dias de antecedência, e designou audiência de conciliação, por entender ser possível a resolução do conflito por autocomposição. Nessa situação hipotética, o juiz atuou",
+                              "alternativas":  [
+                                                   "A) erroneamente, uma vez que deveria ter determinado a citação da fazenda pública com, no máximo, quinze dias de antecedência.",
+                                                   "B) corretamente, uma vez que a fazenda pública pode resolver o conflito por autocomposição.",
+                                                   "C) corretamente, uma vez que, em relação à fazenda pública, é obrigatória a designação da audiência de conciliação.",
+                                                   "D) erroneamente, uma vez que a fazenda pública deveria ter sido intimada para informar se desejava ou não participar da audiência.",
+                                                   "E) corretamente, uma vez que a audiência de conciliação deve ser designada, independentemente de a contenda admitir ou não autocomposição."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q55",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q55)",
+                              "enunciado":  "Em conformidade com a teoria geral dos precedentes judiciais, assinale a opção correta no que concerne à hermenêutica jurídica.",
+                              "alternativas":  [
+                                                   "A) Ocorre overriding quando o tribunal muda o seu entendimento a respeito de uma questão anteriormente debatida.",
+                                                   "B) Os institutos do reversal e do overruling têm efeitos iguais.",
+                                                   "C) Obiter dictum consiste na não aplicação de um precedente justificada pela diferença entre o objeto nele tratado e aquele enfrentado em uma segunda ação.",
+                                                   "D) Transformation é a superação parcial de um precedente em razão da superveniência de uma nova regra ou princípio legal.",
+                                                   "E) Ocorre signaling quando o órgão jurisdicional indica que o núcleo do precedente está prestes a ser superado."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q56",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q56)",
+                              "enunciado":  "Quanto aos tipos de tutela jurisdicional dispostos no CPC, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) A concessão da tutela de urgência pode ocorrer tanto de forma liminar quanto após a justificação prévia.",
+                                                   "B) A tutela antecipada, por ter natureza precária, jamais poderá tornar-se estável.",
+                                                   "C) O requerimento de tutela provisória em caráter incidental dependerá do pagamento de custas complementares.",
+                                                   "D) A tutela concedida em caráter antecedente perderá a sua eficácia se não for efetivada em até quinze dias.",
+                                                   "E) Não é permitido ao juiz exigir caução real ou fidejussória idônea para ressarcir danos que a outra parte possa vir a sofrer na concessão da tutela de urgência."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q57",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q57)",
+                              "enunciado":  "Camila, servidora pública, ajuizou ação contra o município de São Paulo, postulando o pagamento de determinada quantia com base em lei municipal. A referida execução transitou em julgado em janeiro de 2015, tornando-se título executivo em favor de Camila. Em janeiro de 2022, o STF, ao apreciar recurso extraordinário movido pelo mesmo município no que se referia a outra servidora, decidiu, com base em lei similar à do caso de Camila, pela inconstitucionalidade da referida lei municipal. Em razão desse julgado, o município pretende apresentar o instrumento jurídico mais adequado para a defesa de seus interesses no caso em questão. Com base na situação hipotética apresentada, nas disposições do CPC e na jurisprudência dos tribunais superiores, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) O município deve apresentar ação ordinária no rito do procedimento comum.",
+                                                   "B) O município deve apresentar ação rescisória, cujo prazo tem início com o trânsito em julgado da decisão proferida pelo STF.",
+                                                   "C) O município deve apresentar reclamação constitucional.",
+                                                   "D) O município deve apresentar ação declaratória de nulidade (querela nullitatis).",
+                                                   "E) Não cabe a apresentação de nenhum remédio jurídico para o caso, visto que o processo formou coisa julgada material."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q58",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q58)",
+                              "enunciado":  "A respeito da execução fiscal, assinale a opção correta, de acordo com o Código de Processo Civil (CPC) e com a jurisprudência dos tribunais superiores.",
+                              "alternativas":  [
+                                                   "A) Segundo a jurisprudência atual do Superior Tribunal de Justiça, medidas executivas atípicas, como apreensão de passaporte ou de carteira nacional de habilitação, podem ser adotadas tão logo decorrido o prazo para a indicação de bens à penhora.",
+                                                   "B) Depois de proposta a execução fiscal e fixada a competência, é possível que esta seja deslocada, caso o domicílio do executado seja alterado.",
+                                                   "C) A execução fiscal será proposta no foro do lugar onde o réu tiver bens.",
+                                                   "D) O bem indivisível poderá ser levado à alienação no processo de execução, desde que se garanta ao coproprietário ou ao cônjuge meeiro, alheio à execução, o correspondente à sua quota-parte, incidente sobre o valor do leilão, ainda que este seja inferior ao da avaliação.",
+                                                   "E) A efetiva constrição patrimonial e a efetiva citação, ainda que por edital, são aptas a interromper o curso da prescrição intercorrente, não bastando para tal o mero peticionamento em juízo, sendo requerida, por exemplo, a feitura da penhora sobre ativos financeiros ou sobre outros bens."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q59",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q59)",
+                              "enunciado":  "Em relação a precatórios ou requisição de pequeno valor, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) O pagamento de obrigação de pequeno valor será realizado no prazo de 45 dias, contados da entrega da requisição, mediante depósito na agência de banco oficial mais próxima da residência do exequente.",
+                                                   "B) Expedir-se-á, por intermédio do procurador geral da fazenda competente, precatório em favor do exequente, observando-se o disposto na Constituição Federal de 1988.",
+                                                   "C) A ordem de apresentação de precatórios de pagamentos devidos pela fazenda pública municipal em virtude de sentença judiciária dar-se-á por disponibilidade orçamentária.",
+                                                   "D) Não serão devidos honorários no cumprimento de sentença contra a fazenda pública que enseje expedição de precatório, desde que não tenha sido impugnada.",
+                                                   "E) Tratando-se de impugnação parcial à execução, a parte não questionada pela executada não poderá ser cumprida enquanto não houver o julgamento da impugnação."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q60",
+                              "disciplina":  "Processo Civil",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q60)",
+                              "enunciado":  "O município de São Paulo está sendo objeto de execução judicial com base em uma decisão judicial respaldada em lei considerada inconstitucional pelo plenário do Supremo Tribunal Federal (STF), em uma análise de constitucionalidade difusa, cuja decisão foi emitida após o trânsito em julgado da decisão executória. No que se refere à situação hipotética apresentada, considerando as disposições do CPC, assim como a jurisprudência dos tribunais superiores, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) O procurador deve orientar o município a cumprir a decisão judicial e, posteriormente, a qualquer tempo, interpor ação declaratória de inexigibilidade e inexistência do título executivo judicial, visto que fundado em lei inconstitucional.",
+                                                   "B) Não há remédio cabível, haja vista a garantia constitucional da coisa julgada.",
+                                                   "C) O procurador deve apresentar ação rescisória, cujo prazo será contado do trânsito em julgado da decisão proferida pelo STF.",
+                                                   "D) O procurador deve apresentar impugnação ao cumprimento de sentença, tendo em vista a inexigibilidade do título executivo.",
+                                                   "E) O procurador deve orientar o município a não cumprir a decisão judicial, uma vez que esta fora fundada em lei inconstitucional, motivo que torna desnecessária a propositura de medida judicial."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q61",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q61)",
+                              "enunciado":  "A empresa Concretude Ltda., especializada em argamassa para construção civil, realizou um serviço de construção civil no valor de R$ 200 mil. O fisco municipal exigiu o pagamento do imposto sobre serviços de qualquer natureza (ISS) sobre o valor total do serviço. A Concretude Ltda. contestou, alegando que gastou R$ 120 mil em materiais de construção. Diante disso, a empresa entrou com uma ação judicial com o objetivo de excluir esses materiais da base de cálculo do ISS, solicitando, assim, que a alíquota de 4% fosse aplicada apenas sobre os R$ 80 mil restantes, referentes aos serviços prestados. Considerando a situação hipotética apresentada, assinale a opção correta, com base na jurisprudência do Superior Tribunal de Justiça (STJ).",
+                              "alternativas":  [
+                                                   "A) A prestação do serviço de fornecimento de concreto, por empreitada, destinado à construção civil, preparado durante o trajeto até a obra por meio de betoneiras acopladas a caminhões, está sujeita exclusivamente à incidência do ICMS.",
+                                                   "B) É vedado aos municípios fixarem alíquota do ISS abaixo de 5% por vedação legal.",
+                                                   "C) Os materiais produzidos dentro do local da prestação de serviços de construção civil devem ser deduzidos da base de cálculo do ISS.",
+                                                   "D) A base de cálculo do ISS não deverá incluir os materiais empregados no serviço de construção civil apenas nos casos em que o prestador não for contribuinte do imposto sobre ICMS.",
+                                                   "E) A base de cálculo do ISS é o preço do serviço de construção civil contratado, não sendo possível deduzir os materiais empregados, salvo se produzidos pelo prestador fora do local da obra e por ele destacadamente comercializados com a incidência do ICMS."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q62",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q62)",
+                              "enunciado":  "Com base na Constituição Federal de 1988 e na jurisprudência dos tribunais superiores, julgue os itens a seguir.\nI Uma sociedade de economia mista estadual, que atue como prestadora exclusiva do serviço público de abastecimento de água potável e coleta e tratamento de esgotos sanitários, possui o direito à imunidade tributária recíproca sobre impostos federais incidentes sobre seu patrimônio, renda e serviços, desde que haja a prestação de um serviço público, que não ocorra a distribuição de lucros aos acionistas e que essa sociedade não atue em regime concorrencial.\nII As entidades religiosas podem se qualificar como instituições de assistência social, para aproveitar os benefícios da imunidade tributária prevista na Constituição Federal de 1988, que abrange não apenas os impostos incidentes sobre o patrimônio, renda e serviços dessas entidades, mas também os impostos relacionados à importação de bens a serem utilizados na realização de seus objetivos estatutários.\nIII A sociedade de economia mista, prestação de serviço público, cuja participação acionária é negociada em bolsas de valores, e que, inequivocamente, está voltada à remuneração do capital de seus controladores ou acionistas, está abrangida pela regra de imunidade tributária.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas o item I está certo.",
+                                                   "B) Apenas o item III está certo.",
+                                                   "C) Apenas os itens I e II estão certos.",
+                                                   "D) Apenas os itens II e III estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q63",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q63)",
+                              "enunciado":  "Acerca dos princípios de direito tributário, à luz da Constituição Federal e da jurisprudência dos tribunais superiores, julgue os próximos itens.\nI Não viola a legalidade tributária a lei que determina um limite máximo para uma taxa e permite que um ato normativo infralegal estabeleça o valor da taxa de forma proporcional aos custos da atuação estatal, desde que esse valor não possa ser atualizado pelo próprio conselho de fiscalização em um percentual superior aos índices de correção monetária legalmente estabelecidos.\nII A revogação de um benefício fiscal por meio de um ato normativo não constitui um aumento indireto do tributo, portanto, não está sujeita ao princípio da anterioridade tributária.\nIII A redução ou extinção de descontos para pagamento de tributos conforme condições estabelecidas em lei, como o pagamento antecipado em parcela única, é equiparada à majoração do tributo, sujeitando-se ao princípio da anterioridade tributária.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas o item I está certo.",
+                                                   "B) Apenas o item II está certo.",
+                                                   "C) Apenas os itens I e III estão certos.",
+                                                   "D) Apenas os itens II e III estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q65",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q65)",
+                              "enunciado":  "Acerca do crédito tributário e das obrigações tributárias, julgue os itens a seguir.\nI A obrigação tributária principal refere-se ao dever de pagar o tributo original, enquanto o dever de pagar juros e correção é considerado uma obrigação tributária acessória.\nII A multa tributária não é considerada um tributo em si, mas a obrigação de pagá-la possui natureza tributária.\nIII A entrega de declaração pelo contribuinte reconhecendo débito fiscal não constitui automaticamente o crédito tributário, podendo ser necessárias outras providências por parte do fisco para formalizar a cobrança.\nIV No lançamento por homologação, também denominado autolançamento, quaisquer atos anteriores à homologação, realizados pelo sujeito passivo ou por terceiros, com o objetivo de extinguir total ou parcialmente o crédito tributário, não têm influência sobre a obrigação tributária.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas o item II está certo.",
+                                                   "B) Apenas os itens I e III estão certos.",
+                                                   "C) Apenas os itens I e IV estão certos.",
+                                                   "D) Apenas os itens II e IV estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q66",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q66)",
+                              "enunciado":  "À luz da jurisprudência do STF, é correto afirmar que o rol constitucional dos serviços sujeitos ao imposto sobre serviços (ISS) é",
+                              "alternativas":  [
+                                                   "A) exemplificativo, admitindo-se a incidência do tributo sobre as atividades relacionadas aos serviços elencados na Lei Complementar n.º 116/2003, em razão de interpretação extensiva.",
+                                                   "B) taxativo, admitindo-se, entretanto, a incidência do tributo sobre as atividades relacionadas aos serviços elencados na Lei Complementar n.º 116/2003, em razão de analogia.",
+                                                   "C) exemplificativo, admitindo-se a incidência do tributo sobre as atividades inerentes aos serviços elencados na Lei Complementar n.º 116/2003, em razão de analogia.",
+                                                   "D) taxativo, não sendo admitido o emprego de analogia nem de interpretação extensiva no que concerne às atividades listadas na Lei Complementar n.º 116/2003.",
+                                                   "E) taxativo, admitindo-se, entretanto, a incidência do tributo sobre as atividades inerentes aos serviços elencados na Lei Complementar n.º 116/2003, em razão de interpretação extensiva."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q67",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q67)",
+                              "enunciado":  "A respeito da responsabilidade de sócios e administradores em relação à cobrança do crédito tributário, assinale a opção correta conforme a jurisprudência dos tribunais superiores.",
+                              "alternativas":  [
+                                                   "A) Quando empresa deixa de funcionar no respectivo domicílio fiscal, sem comunicar às autoridades competentes, há presunção absoluta da sua dissolução irregular, sendo cabível o redirecionamento das execuções fiscais aos sócios-gerentes, no que caracterizada infração à lei.",
+                                                   "B) A falta de pagamento de tributo pela sociedade é causa suficiente para se pleitear a responsabilidade subsidiária dos seus sócios.",
+                                                   "C) É cabível o redirecionamento da execução fiscal contra sócio que, ainda que se tenha retirado regularmente da empresa e não tenha concorrido para sua posterior dissolução irregular, haja exercido poderes de administração ao tempo dos fatos geradores dos tributos cobrados no feito executivo.",
+                                                   "D) O redirecionamento da execução fiscal somente alcançará os sócios que exercessem poderes de administração quando da constituição do fato gerador do tributo cobrado e, concomitantemente, da dissolução irregular da empresa.",
+                                                   "E) É cabível o redirecionamento da execução fiscal contra sócio que exercesse poderes de administração na data em que se configurou a dissolução irregular da sociedade, ainda que ele não tenha exercido os mesmos poderes quando ocorrido o fato gerador do tributo não adimplido."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q68",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q68)",
+                              "enunciado":  "No que concerne à inscrição e à cobrança da dívida ativa tributária, julgue os próximos itens de acordo com a CF, o CTN e a jurisprudência dos tribunais superiores.\nI A origem e a natureza do crédito são requisitos obrigatórios a serem observados no termo de inscrição da dívida ativa.\nII A possibilidade de protesto de certidão de dívida ativa (CDA) limita-se às inscrições relativas a tributos federais.\nIII No caso de execução fiscal ajuizada contra empresa cuja falência haja sido decretada em momento anterior ao ajuizamento do feito executivo, é possível, até a decisão em primeira instância, retificar a identificação do polo passivo da CDA para constar a informação de que a parte executada se encontra em estado falimentar.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas o item I está certo.",
+                                                   "B) Apenas o item II está certo.",
+                                                   "C) Apenas os itens I e III estão certos.",
+                                                   "D) Apenas os itens II e III estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q69",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q69)",
+                              "enunciado":  "A respeito do imposto sobre a transmissão inter vivos de bens imóveis (ITBI), assinale a opção correta consoante a CF e a jurisprudência dos tribunais superiores.",
+                              "alternativas":  [
+                                                   "A) A aquisição de imóveis por meio de usucapião constitui exemplo de fato gerador do ITBI.",
+                                                   "B) A celebração de contrato de promessa de compra e venda não é causa suficiente para a cobrança do ITBI.",
+                                                   "C) A transferência de imóveis por meio de acessão física não enseja a cobrança do ITBI quando envolvida alteração na propriedade decorrente de força maior (por exemplo, fenômeno da natureza).",
+                                                   "D) A imunidade constitucional do ITBI em relação à transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital é ampla, não se limitando ao valor do capital social a ser integralizado.",
+                                                   "E) É legítima a fixação, em lei municipal, de alíquotas progressivas para o ITBI com base no valor venal do imóvel, desde que a lei seja posterior à Emenda Constitucional n.º 29/2000."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q70",
+                              "disciplina":  "Tributário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q70)",
+                              "enunciado":  "Considerando as disposições da Lei Municipal n.º 14.107/2005 a respeito do processo administrativo fiscal no município de São Paulo, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Da decisão final proferida em primeira instância caberá recurso de revisão, a ser apreciado pelas câmaras julgadoras.",
+                                                   "B) A notificação do sujeito passivo a respeito do início do procedimento de fiscalização tributária deve ser feita, em ordem de preferência, pessoalmente, por via postal, por via eletrônica ou por edital.",
+                                                   "C) A execução do procedimento fiscal relativo à apuração de obrigação tributária ou infração é vinculada, não podendo ser dispensada, ainda que os custos superem a expectativa do correspondente benefício tributário.",
+                                                   "D) O órgão lançador ou a autoridade autuante do tributo, condicionada à anuência do superior imediato, pode corrigir eventuais erros existentes na notificação de lançamento e no auto de infração, desde que não tenha havido impugnação do contribuinte nem inscrição do crédito em dívida ativa.",
+                                                   "E) É possível, mediante pedido direcionado aos presidentes das câmaras julgadoras, a instauração de incidente de resolução de demandas repetitivas quando verificada a repetição de processos que contenham controvérsia sobre a mesma questão de direito."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q71",
+                              "disciplina":  "Financeiro",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q71)",
+                              "enunciado":  "Considere-se que determinado estado da Federação tenha aprovado lei em cujo texto conste o seguinte dispositivo legal: “O estado X repassará aos municípios, até o décimo dia subsequente ao da quinzena vencida, as parcelas do imposto sobre a circulação de mercadorias e prestação de serviços (ICMS) e de outros tributos a que têm direito.” Esse dispositivo, segundo a jurisprudência do STF, é",
+                              "alternativas":  [
+                                                   "A) constitucional, haja vista a inexistência de lei complementar federal que trate do prazo para liberação dos repasses das receitas tributárias.",
+                                                   "B) inconstitucional, porque ao município não pertence qualquer parcela referente ao ICMS.",
+                                                   "C) constitucional, porque é compatível com lei complementar federal que trata do prazo para liberação dos repasses das receitas tributárias.",
+                                                   "D) constitucional, visto que, apesar de existir lei complementar federal que trata da matéria de forma diversa, predomina o interesse regional para tratar do prazo para liberação dos repasses das receitas tributárias.",
+                                                   "E) inconstitucional, em razão de conflitar com lei complementar federal que trata de forma diversa o prazo para liberação dos repasses das receitas tributárias."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q72",
+                              "disciplina":  "Financeiro",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q72)",
+                              "enunciado":  "De acordo com a lei de responsabilidade fiscal, o projeto de lei orçamentária anual deverá",
+                              "alternativas":  [
+                                                   "A) dispor sobre o equilíbrio entre receitas e despesas.",
+                                                   "B) ser acompanhado de medidas de compensação a renúncias de receita e ao aumento de despesas obrigatórias de caráter continuado.",
+                                                   "C) consignar dotação para investimento com duração superior a um exercício financeiro, mesmo que tal verba não esteja prevista no plano plurianual.",
+                                                   "D) conter reserva de contingência, cuja forma de utilização e montante, definido com base nas metas de resultado primário, serão estabelecidos na lei de diretrizes orçamentárias.",
+                                                   "E) conter o anexo de riscos fiscais, no qual serão avaliados os passivos contingentes e outros riscos capazes de afetar as contas públicas, com informações das providências a serem tomadas caso eles se concretizem."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q73",
+                              "disciplina":  "Financeiro",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q73)",
+                              "enunciado":  "Relativamente ao montante de trinta salários mínimos para a requisição de pequeno valor previsto no art. 87, inciso II, do Ato das Disposições Constitucionais Transitórias, o Município de São Paulo",
+                              "alternativas":  [
+                                                   "A) pode fixar o valor em patamar inferior ao previsto para o pagamento de suas requisições de pequeno valor, desde que mediante lei e em consonância com a sua capacidade econômica.",
+                                                   "B) não pode fixar o valor em patamar inferior ao previsto para o pagamento de suas requisições de pequeno valor.",
+                                                   "C) não pode fixar o valor em patamar inferior ao previsto para o pagamento de suas requisições de pequeno valor, salvo se houver decretação de calamidade pública.",
+                                                   "D) pode fixar com ampla discricionariedade o valor em patamar inferior ao previsto para o pagamento de suas requisições de pequeno valor, desde que mediante decreto do prefeito.",
+                                                   "E) pode fixar com ampla discricionariedade o valor em patamar inferior ao previsto para o pagamento de suas requisições de pequeno valor, desde que mediante lei."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q74",
+                              "disciplina":  "Financeiro",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q74)",
+                              "enunciado":  "O regime de adiantamento previsto na Lei n.º 4.320/1964\nI constitui excepcionalidade ao pagamento de despesa por tesouraria ou pagadoria regularmente instituídos por estabelecimentos bancários credenciados.\nII é aplicável aos casos de despesas não definidas em lei.\nIII representa a entrega de numerário a servidor, independentemente de empenho, para o fim de realizar despesas que não podem subordinar-se ao processo normal de aplicação.\nIV não pode ser utilizado para servidor em alcance.\nV não pode ser utilizado para servidor responsável por outro adiantamento.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas os itens I e IV estão certos.",
+                                                   "B) Apenas os itens II e III estão certos.",
+                                                   "C) Apenas os itens I, II e V estão certos.",
+                                                   "D) Apenas os itens III, IV e V estão certos.",
+                                                   "E) Todos os itens estão certos."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q75",
+                              "disciplina":  "Financeiro",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q75)",
+                              "enunciado":  "O prefeito de determinado município deseja obter recursos para a realização de obras de cobertura de pavimento asfáltico em vias urbanas. Para tanto, ele pretende formalizar um contrato cujo objeto é o recebimento antecipado de valores devidos pela empresa São Pedro Transporte S.A., empresa de economia mista responsável pela gestão do sistema de transporte público de passageiros da cidade, cujo acionista majoritário é a prefeitura do município. Nessa situação hipotética, de acordo com as normas de direito financeiro, a pretensão do prefeito é",
+                              "alternativas":  [
+                                                   "A) legalmente prevista, uma vez que a operação decorre de dívida líquida e certa devida pela empresa ao município.",
+                                                   "B) admitida, visto que o contrato a ser firmado não se enquadra como operação de crédito.",
+                                                   "C) autorizada, haja vista que o município pode validamente contratar operação de crédito com sua empresa de economia mista.",
+                                                   "D) vedada, visto que, apesar de não se tratar de operação de crédito, os recursos destinados a investimentos devem originar-se da receita orçamentária.",
+                                                   "E) vedada, pois o contrato a ser firmado equipara-se a uma operação de crédito."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q76",
+                              "disciplina":  "Previdenciário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q76)",
+                              "enunciado":  "Entre os princípios que regem a seguridade social estabelecidos na CF, o princípio da universalidade da cobertura e do atendimento é",
+                              "alternativas":  [
+                                                   "A) restrito aos que não possuem nenhuma espécie de proteção social, em caso de infortúnio que provoque a incapacidade da pessoa de prover a própria subsistência.",
+                                                   "B) restrito apenas aos que mantêm vínculo efetivo com o Regime Geral de Previdência Social (RGPS), tendo por objetivo a concessão de benefícios e serviços capazes de garantir o sustento do segurado em caso de infortúnio.",
+                                                   "C) extensivo a todos aqueles que necessitem de proteção social, independentemente de vínculo com qualquer espécie de regime previdenciário.",
+                                                   "D) restrito aos ex-segurados do Regime Geral de Previdência Social (RGPS) que, em decorrência de desemprego involuntário, encontrem-se sem proteção securitária.",
+                                                   "E) extensivo apenas aos que mantêm vínculo com o Regime Geral de Previdência Social (RGPS) ou com regime próprio de previdência social (RPPS), em caso de infortúnio que provoque a necessidade de proteção previdenciária."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q77",
+                              "disciplina":  "Previdenciário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q77)",
+                              "enunciado":  "A contagem recíproca do tempo de contribuição entre o RGPS e o RPPS dos Servidores do Município de São Paulo é",
+                              "alternativas":  [
+                                                   "A) inadmissível, uma vez que a lei que disciplina o RPPS dos Servidores do Município de São Paulo não contempla essa possibilidade.",
+                                                   "B) admissível desde que o segurado complemente o valor da contribuição decorrente das diferenças de alíquotas aplicadas entre um sistema e outro.",
+                                                   "C) inadmissível tão somente para efeito de aposentadoria por tempo de contribuição.",
+                                                   "D) inadmissível tão somente para aposentadoria compulsória e aposentadoria especial por efetiva exposição a agentes químicos, físicos e biológicos prejudiciais à saúde.",
+                                                   "E) admissível para qualquer espécie de aposentadoria, hipótese em que os referidos sistemas se compensarão financeiramente."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q78",
+                              "disciplina":  "Previdenciário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q78)",
+                              "enunciado":  "João, servidor público titular de cargo efetivo com vinculação ativa ao RPPS dos Servidores do Município de São Paulo, contribuía regularmente para o custeio desse regime previdenciário, quando, em fevereiro de 2023, faleceu. Ele era viúvo e morava com seu pai, Pedro, de 74 anos de idade, e com seus três filhos: Francisco, de 21 anos de idade; Roberto, de 23 anos de idade; e Carlos, de 26 anos de idade. Francisco e Roberto são solteiros e estudantes universitários. Carlos é pessoa com deficiência intelectual congênita. João era provedor econômico de seu pai e de todos os filhos, pois nenhum deles possuía fonte de renda. Na situação hipotética apresentada, de acordo com o Decreto municipal n.º 61.150/2022, a pensão por morte de João",
+                              "alternativas":  [
+                                                   "A) será devida tanto ao pai dele quanto a todos os filhos dele.",
+                                                   "B) não será devida ao pai dele nem a nenhum dos filhos dele.",
+                                                   "C) será devida apenas a Pedro, seu pai.",
+                                                   "D) será devida apenas a Pedro, seu pai, e a Carlos, filho que é pessoa com deficiência intelectual congênita.",
+                                                   "E) será devida apenas a Francisco, Roberto e Carlos, seus três filhos."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q79",
+                              "disciplina":  "Previdenciário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q79)",
+                              "enunciado":  "No que se refere à previdência social do setor público do Brasil, julgue os itens a seguir.\nI O professor que acumular dois cargos públicos nessa função, vinculados a entes federativos diversos, e que completar o tempo de contribuição para efeito de aposentaria em ambos os cargos não poderá acumular duas aposentadorias.\nII O plano de benefícios do regime de previdência complementar dos servidores públicos ocupantes de cargo efetivo da União será efetivado por intermédio de entidade fechada de previdência complementar ou de entidade aberta de previdência complementar.\nIII O agente público federal que ocupa exclusivamente cargo em comissão declarado, em lei, de livre nomeação e exoneração tem seus direitos previdenciários regulamentados pelo RPPS dos servidores da União.\nIV O servidor titular de cargo efetivo da União que tenha completado as exigências para a aposentadoria voluntária e que opte por permanecer em atividade fará jus a um abono de permanência equivalente a 50% do valor a que teria direito se tivesse entrado em gozo da aposentadoria.\nAssinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas o item I está certo.",
+                                                   "B) Apenas o item II está certo.",
+                                                   "C) Apenas o item III está certo.",
+                                                   "D) Apenas os itens II e IV estão certos.",
+                                                   "E) Apenas os itens I, III e IV estão certos."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q80",
+                              "disciplina":  "Previdenciário",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q80)",
+                              "enunciado":  "Acerca do regime de previdência complementar, julgue os itens que se seguem.\nI O regime de previdência complementar adota o regime financeiro de capitalização, com formação de reservas constituídas pelas contribuições recebidas e rentabilidade dos recursos investidos, com vistas ao pagamento dos benefícios ao longo do tempo.\nII A adesão ao regime previdência complementar é facultativa e desvinculada da previdência pública — RGPS e RPPS.\nIII As entidades fechadas de previdência complementar podem ter fins lucrativos, sendo constituídas sob a forma de sociedades anônimas, com o objetivo de instituir e operar planos de benefícios de caráter previdenciário.\nIV A Emenda Constitucional n.º 103/2019 impôs a todos os entes federativos a obrigação de instituir regime de previdência complementar aos seus servidores em até dois anos da data da sua entrada em vigor.\nEstão certos apenas os itens",
+                              "alternativas":  [
+                                                   "A) I e II.",
+                                                   "B) I e III.",
+                                                   "C) II e IV.",
+                                                   "D) I, III e IV.",
+                                                   "E) II, III e IV."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q81",
+                              "disciplina":  "Trabalho",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q81)",
+                              "enunciado":  "No que tange aos tipos de relação de trabalho, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) O trabalhador em domicílio, que efetua as atividades em sua habitação por conta do empregador, possui os mesmos direitos e deveres do trabalhador que realiza as atividades na sede da empresa.",
+                                                   "B) A continuidade e a exclusividade na prestação de serviços impedem a caracterização do contrato de trabalho como autônomo, por serem requisitos da relação de emprego.",
+                                                   "C) A existência de penalidade disciplinar no Estatuto do Policial Militar impede o reconhecimento da relação de emprego decorrente do trabalho particular prestado por policial militar diretamente a empresa privada.",
+                                                   "D) O trabalho temporário pode ser realizado mediante contrato escrito celebrado entre o trabalhador e a tomadora de serviços, desde que para atender necessidade de substituição transitória de pessoal permanente ou demanda complementar de serviços.",
+                                                   "E) É vedada a utilização da modalidade de contrato de trabalho temporário para a atividade fim da contratante."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q82",
+                              "disciplina":  "Trabalho",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q82)",
+                              "enunciado":  "No que concerne a sucessão trabalhista e grupos econômicos, assinale a opção correta, com base na Consolidação das Leis do Trabalho (CLT) e na jurisprudência do Tribunal Superior do Trabalho (TST).",
+                              "alternativas":  [
+                                                   "A) Na sucessão de empresas, os débitos trabalhistas devidos por empresa sucessora que se encontre em liquidação extrajudicial não sofrem a incidência de juros de mora, ficando também a empresa sucedida desincumbida de tal ônus.",
+                                                   "B) Caracterizará necessariamente grupo econômico o fato de uma ou mais empresas estarem sob controle e administração de outra ou, ainda, o fato de haver identidade de sócios.",
+                                                   "C) Alterações na estrutura jurídica da empresa não afetam os direitos adquiridos dos empregados, mas os sócios retirantes respondem solidariamente pelas obrigações trabalhistas da sociedade relativas ao período em que figuraram como sócios nas ações ajuizadas pelo prazo de até três anos depois de averbadas as modificações contratuais.",
+                                                   "D) Comprovada a fraude na sucessão empresarial, a empresa sucedida responderá solidariamente com a sucessora quanto às obrigações trabalhistas.",
+                                                   "E) Em regra, a prestação de serviços a mais de uma empresa do mesmo grupo econômico durante a mesma jornada de trabalho caracteriza a coexistência de mais de um contrato de emprego, conforme jurisprudência dominante."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q83",
+                              "disciplina":  "Trabalho",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q83)",
+                              "enunciado":  "Acerca da terceirização no serviço público, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Na terceirização do serviço público, a empresa contratante transfere ao contratado, pessoa física ou jurídica prestadora de serviços, a execução de quaisquer de suas atividades.",
+                                                   "B) Constatada irregularidade na contratação de trabalhador em terceirização trabalhista com ente da administração pública, será reconhecido o vínculo de emprego do obreiro com a tomadora de serviço.",
+                                                   "C) Os empregados da pessoa jurídica prestadora de serviços terceirizados têm direito a atendimento médico ou ambulatorial existente nas dependências da contratante, sendo este um dos motivos que ensejam a proibição de subcontratação de outras empresas para a efetiva realização dos serviços da prestadora.",
+                                                   "D) A administração pública e o contratado são responsáveis diretos e solidários pelos encargos trabalhistas e previdenciários resultantes da execução do contrato de prestação de serviços terceirizados, sendo que a inadimplência pode restringir o uso de obras e edificações.",
+                                                   "E) Ao contratar serviços contínuos com regime de dedicação exclusiva de mão de obra, a administração pode dispor em edital que os valores destinados a verbas rescisórias dos empregados do contratado que participarem da execução dos serviços serão pagos pelo contratante ao contratado somente na ocorrência do fato gerador."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q84",
+                              "disciplina":  "Processo do Trabalho",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q84)",
+                              "enunciado":  "Conforme a jurisprudência do TST quanto aos dissídios individuais em que a fazenda pública seja parte, estará sujeita ao reexame necessário a decisão",
+                              "alternativas":  [
+                                                   "A) contrária à fazenda pública, cuja condenação for em valor correspondente a mil salários mínimos para os estados.",
+                                                   "B) fundada em súmula ou orientação jurisprudencial do TST.",
+                                                   "C) fundamentada em acórdão proferido pelo Supremo Tribunal Federal ou pelo Tribunal Superior do Trabalho em julgamento de recurso repetitivo.",
+                                                   "D) fundada em entendimento coincidente com orientação vinculante firmada no âmbito administrativo do próprio ente público, consolidada em manifestação, parecer ou súmula administrativa.",
+                                                   "E) consubstanciada em entendimento firmado em incidente de resolução de demandas repetitivas."
+                                               ],
+                              "correta":  0,
+                              "explicacao":  "Gabarito oficial definitivo: letra A."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q86",
+                              "disciplina":  "Penal e Processual Penal",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q86)",
+                              "enunciado":  "Marcos foi denunciado e condenado pela prática dos delitos de peculato e falsificação de documento público. As penas foram fixadas em 2 anos e 10 dias-multa para cada um dos delitos. Na sentença, considerando que, mediante uma única ação com desígnios autônomos, o réu praticou dois crimes distintos, o juízo aumentou a reprimenda em 1/6, fixando a sanção definitiva, em relação à pena privativa de liberdade, em 2 anos e 4 meses. Considerando a situação hipotética apresentada, é correto afirmar que houve o reconhecimento do",
+                              "alternativas":  [
+                                                   "A) crime continuado, caso em que a aplicação das penas de multa deve seguir o sistema do cúmulo material.",
+                                                   "B) concurso formal de crimes, caso em que a aplicação das penas de multa deve seguir o sistema da exasperação.",
+                                                   "C) crime continuado, caso em que a aplicação das penas de multa deve seguir o sistema da exasperação.",
+                                                   "D) concurso material de crimes, caso em que a aplicação das penas de multa deve seguir o sistema do cúmulo material.",
+                                                   "E) concurso formal de crimes, caso em que a aplicação das penas de multa deve seguir o sistema do cúmulo material."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q88",
+                              "disciplina":  "Penal e Processual Penal",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q88)",
+                              "enunciado":  "Considerando as disposições do Código Penal, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) O exercício legal de direito afasta a culpabilidade do agente e o excesso é punível se doloso ou culposo.",
+                                                   "B) O estado de necessidade afasta a ilicitude da conduta e o excesso só é punível se doloso.",
+                                                   "C) O estrito cumprimento de dever legal afasta a culpabilidade do agente e se aplica exclusivamente aos funcionários públicos.",
+                                                   "D) O exercício legal de direito afasta a ilicitude da conduta e o excesso é punível se doloso ou culposo.",
+                                                   "E) A legítima defesa afasta a ilicitude da conduta e o excesso só é punível se doloso."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q89",
+                              "disciplina":  "Penal e Processual Penal",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q89)",
+                              "enunciado":  "Francisco foi autuado administrativamente por infração ambiental e, por esse motivo, firmou termo de ajustamento de conduta (TAC) com o órgão competente. Não obstante, o Ministério Público ofereceu denúncia contra ele pelo mesmo fato. Na sua resposta, Francisco alegou que a assinatura do TAC impediria o oferecimento da ação penal. No mérito, pediu o reconhecimento do princípio da insignificância. Considerando a situação hipotética apresentada e o entendimento jurisprudencial do Superior Tribunal de Justiça (STJ) acerca do assunto, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) A assinatura do TAC configura óbice à persecução penal em juízo e o princípio da insignificância não se aplica aos crimes ambientais.",
+                                                   "B) A assinatura do TAC não configura óbice à persecução penal em juízo e o princípio da insignificância se aplica aos crimes ambientais.",
+                                                   "C) A assinatura do TAC configura óbice à persecução penal em juízo e o princípio da insignificância se aplica aos crimes ambientais.",
+                                                   "D) A assinatura do TAC não configura óbice à persecução penal em juízo e o princípio da insignificância não se aplica aos crimes ambientais.",
+                                                   "E) A assinatura do TAC configura óbice à persecução penal em juízo se firmado pelo Ministério Público e o princípio da insignificância se aplica aos crimes ambientais."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q90",
+                              "disciplina":  "Penal e Processual Penal",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q90)",
+                              "enunciado":  "Em relação aos crimes de abuso de autoridade, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) A divergência na interpretação de lei ou na avaliação da prova configura abuso de autoridade.",
+                                                   "B) São penas restritivas de direitos a prestação de serviços à comunidade ou a entidades públicas e a suspensão temporária e sem vencimentos do cargo, função ou mandato, as quais podem ser aplicadas de forma autônoma ou cumulativa.",
+                                                   "C) Apenas membros de Poderes podem ser sujeitos ativos de tais infrações penais, excluída a possibilidade da prática por procuradores municipais.",
+                                                   "D) A ação penal nos crimes de abuso de autoridade é pública condicionada à representação.",
+                                                   "E) A perda do cargo público e a inabilitação temporária para o exercício de função pública são efeitos automáticos da condenação."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q91",
+                              "disciplina":  "Difusos e Coletivos",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q91)",
+                              "enunciado":  "Com base no que dispõe o Estatuto da Pessoa Idosa (Lei Federal n.º 10.741/2003), assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Essa lei destina-se a regular os direitos assegurados somente às pessoas com idade igual ou superior a 65 anos.",
+                                                   "B) A União e os estados, mas não os municípios, são entes legitimados a ajuizar ações cíveis fundadas em interesses difusos, coletivos e individuais dos idosos.",
+                                                   "C) A pessoa idosa receberá restituição do imposto de renda conforme a data de entrega da respectiva declaração, sem tratamento prioritário.",
+                                                   "D) Entre as pessoas idosas, não existe grupo etário com prioridade especial.",
+                                                   "E) A obrigação de prestar alimentos à pessoa idosa é solidária, podendo esta optar por apenas um dos prestadores obrigados."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q92",
+                              "disciplina":  "Difusos e Coletivos",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q92)",
+                              "enunciado":  "À luz do disposto no Estatuto da Criança e do Adolescente (Lei Federal n.º 8.069/1990), assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Apenas os pais ou seus substitutos legais estão autorizados a usar castigo físico para disciplinar crianças e adolescentes, desde que proporcional, no intuito de educá-los.",
+                                                   "B) É revogável a qualquer tempo a adoção de criança e adolescente que se mostre posteriormente prejudicial ao adotado.",
+                                                   "C) Uma das diretrizes da política de atendimento dos direitos da criança e do adolescente é a municipalização.",
+                                                   "D) É prevista a criação dos conselhos estaduais e do Conselho Nacional dos Direitos da Criança e do Adolescente, não existindo previsão de mesma entidade em nível municipal.",
+                                                   "E) Não há remuneração prevista para os membros do conselho tutelar de cada município, os quais são eleitos de forma direta pela população, exigindo-se deles apenas idade mínima e terceiro grau completo de instrução."
+                                               ],
+                              "correta":  2,
+                              "explicacao":  "Gabarito oficial definitivo: letra C."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q93",
+                              "disciplina":  "Difusos e Coletivos",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q93)",
+                              "enunciado":  "À luz do que estabelece o Código de Defesa do Consumidor (Lei Federal n.º 8.078/1990), assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Entes despersonalizados não podem ser considerados fornecedores.",
+                                                   "B) A preservação do mínimo existencial na repactuação de dívidas e concessão de crédito é um direito básico do consumidor.",
+                                                   "C) O fornecedor lojista tem o direito de recusar a venda de seu produto a qualquer pessoa que adentre o seu estabelecimento, ainda que mediante oferta de pronto pagamento.",
+                                                   "D) São produtos apenas os bens materiais, sejam eles móveis ou imóveis; os bens imateriais não podem ser considerados produtos.",
+                                                   "E) Serviço e produto defeituosos, geradores do fato do serviço ou do produto, são aqueles que não funcionam, a exemplo de um aparelho de televisão que não liga."
+                                               ],
+                              "correta":  1,
+                              "explicacao":  "Gabarito oficial definitivo: letra B."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q94",
+                              "disciplina":  "Ambiental",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q94)",
+                              "enunciado":  "Considerando o disposto na Constituição Federal de 1988 (CF) acerca do meio ambiente e do direito ambiental, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Exige-se da instalação de qualquer obra, e não apenas das potencialmente lesivas ao meio ambiente, estudo prévio de impacto ambiental, o qual, via de regra, será sigiloso.",
+                                                   "B) A legitimidade para mover ação popular para anulação de ato lesivo ao meio ambiente é exclusiva da União, de estado ou município.",
+                                                   "C) A defesa do meio ambiente é um dos princípios constitucionais da ordem social, mas não da ordem econômica do país.",
+                                                   "D) Não haverá diferenciação de regime fiscal em relação a biocombustíveis destinados ao consumo final e combustíveis fósseis.",
+                                                   "E) O imóvel rural que não esteja cumprindo sua função social poderá ser desapropriado pela União por interesse social, sendo a preservação do meio ambiente um dos requisitos do cumprimento da função social."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q95",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q95)",
+                              "enunciado":  "Com base no que estabelece o Estatuto da Cidade (Lei Federal n.º 10.257/2001), assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) À União, aos estados e aos municípios compete concorrentemente legislar sobre normas gerais de direito urbanístico.",
+                                                   "B) Entende-se por direito de preempção a possibilidade de o município alugar compulsoriamente qualquer imóvel em seu perímetro.",
+                                                   "C) O solo urbano não edificado, subutilizado ou não utilizado somente poderá sofrer parcelamento, edificação ou utilização compulsória mediante determinação judicial.",
+                                                   "D) Caso a obrigação de parcelar, edificar ou utilizar não esteja atendida em cinco anos, o município manterá a cobrança pela alíquota máxima, até que se cumpra a referida obrigação.",
+                                                   "E) Considere-se que Marta, pessoa sem instrução e proprietária de pequena chácara no interior do estado de São Paulo, se mude para a pequena casa de sua vizinha Iris após o falecimento desta, sabendo que ela não tem nenhum parente vivo, nem mesmo longínquo. Considere-se, ainda, que Marta lá resida por 20 anos consecutivos com sua família, sem que jamais alguém apareça para reclamar o imóvel. Nessa situação hipotética, Marta tem direito de propriedade sobre a casa que havia sido de Iris, por meio do reconhecimento da usucapião especial de imóvel urbano."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q98",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q98)",
+                              "enunciado":  "Considerando o disposto na Lei do Parcelamento do Solo Urbano, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) É permitido que parcela de loteamento ainda não registrado seja objeto de contrato de promessa de compra e venda, mas não de contrato de compra e venda enquanto não ultimado o registro.",
+                                                   "B) Considera-se lote o terreno nas dimensões que atendam aos índices urbanísticos definidos pelo plano diretor ou lei municipal para a zona em que se situe, independentemente da existência ou não de infraestrutura.",
+                                                   "C) A princípio, não é vedado o parcelamento do solo em áreas de preservação ecológica.",
+                                                   "D) Projeto de loteamento e desmembramento de solo urbano deverá ser aprovado por prefeitura municipal ou, quando for o caso, pelo Distrito Federal.",
+                                                   "E) A área loteada situada em mais de uma circunscrição imobiliária poderá ser registrada primeiramente em qualquer uma das circunscrições."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q99",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q99)",
+                              "enunciado":  "Assinale a opção correta à luz do disposto no Estatuto da Cidade (Lei n.º 10.257/2001).",
+                              "alternativas":  [
+                                                   "A) Por coeficiente básico entende-se a área edificável, cálculo que é feito levando-se em consideração fatores como o adensamento populacional, a geração de tráfego, a demanda por transporte público e a paisagem urbana natural e cultural.",
+                                                   "B) Todos os empreendimentos em área urbana dependem da elaboração de estudo prévio de impacto na vizinhança para a obtenção de licença de construção.",
+                                                   "C) O direito de construir, previsto em plano diretor, é intransferível para outro local que não o já autorizado por lei.",
+                                                   "D) Considera-se operação urbana consorciada o conjunto de intervenções coordenadas conjuntamente pelo poder público municipal e pelos investidores privados, com ampla participação da comunidade, com vistas a alcançar transformações urbanísticas estruturais em determinada área.",
+                                                   "E) O direito de construir poderá ser exercido acima do coeficiente básico até o limite do coeficiente máximo, ambos definidos pelo plano diretor, mediante contrapartida do beneficiário."
+                                               ],
+                              "correta":  4,
+                              "explicacao":  "Gabarito oficial definitivo: letra E."
+                          },
+                          {
+                              "id":  "cebraspe-pgm-sp-2023-q100",
+                              "disciplina":  "Urbanístico",
+                              "origem":  "PGM-SP 2023 — CEBRASPE (Q100)",
+                              "enunciado":  "Com base na Medida Provisória n.º 2.220/2001, que trata da concessão de uso especial para fins de moradia, assinale a opção correta.",
+                              "alternativas":  [
+                                                   "A) Aquele que, até 22/12/2016, possuiu como seu, por 10 anos, ininterruptamente e sem oposição, até 500 m2 de imóvel público urbano e que o utilize para sua moradia ou de sua família tem o direito à concessão de uso especial para fins de moradia em relação ao bem objeto da posse.",
+                                                   "B) A concessão de uso especial para fins de moradia é concedida mediante contrapartida do beneficiário.",
+                                                   "C) O beneficiário pode receber a concessão de uso especial para fins de moradia novamente, em relação a um segundo imóvel, caso comprove que o primeiro se tornou inservível por deterioração após a concessão.",
+                                                   "D) O herdeiro legítimo que já resida no imóvel quando da abertura da sucessão pode continuar, de pleno direito, na posse do imóvel.",
+                                                   "E) O título de concessão de uso especial para fins de moradia é obtido apenas pela via judicial."
+                                               ],
+                              "correta":  3,
+                              "explicacao":  "Gabarito oficial definitivo: letra D."
                           }
                       ],
     "portugues":  [
