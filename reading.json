@@ -88,5 +88,29 @@
     "categoria": "Sherlock Holmes (Domínio Público)",
     "titulo": "The Final Problem — Opening",
     "texto": "It is with a heavy heart that I take up my pen to write these the last words in which I shall ever record the singular gifts by which my friend Mr. Sherlock Holmes was distinguished. In an incoherent and, as I deeply feel, an entirely inadequate fashion, I have endeavored to give some account of my strange experiences in his company from the chance which first brought us together at the period of the 'Study in Scarlet,' up to the time of his interference in the matter of the 'Naval Treaty'—an interference which had the unquestionable effect of preventing a serious international complication. It was my intention to have stopped there, and to have said nothing of that event which has created a void in my life which the lapse of two years has done little to fill. My hand has been forced, however, by the recent letters in which Colonel James Moriarty defends the memory of his brother, and I have no choice but to lay the facts before the public exactly as they occurred. I alone know the absolute truth of the matter, and I am satisfied that the time has come when no good purpose is to be served by its suppression. As far as I know, there have been only three accounts in the public press: that in the Journal de Geneve on May 6th, 1891, the Reuter's despatch in the English papers on May 7th, and finally the recent letter to which I have alluded. Of these the first and second were extremely condensed, while the last is, as I shall now show, an absolute perversion of the facts. It lies with me to tell for the first time what really took place between Professor Moriarty and Mr. Sherlock Holmes."
+  },
+  {
+    "id": "read-psalm-100",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Psalm 100 (Complete)",
+    "texto": "Make a joyful noise unto the LORD, all ye lands.\nServe the LORD with gladness: come before his presence with singing.\nKnow ye that the LORD he is God: it is he that hath made us, and not we ourselves; we are his people, and the sheep of his pasture.\nEnter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.\nFor the LORD is good; his mercy is everlasting; and his truth endureth to all generations."
+  },
+  {
+    "id": "read-isaiah-40",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Isaiah 40:28–31",
+    "texto": "Hast thou not known? hast thou not heard, that the everlasting God, the LORD, the Creator of the ends of the earth, fainteth not, neither is weary? there is no searching of his understanding.\nHe giveth power to the faint; and to them that have no might he increaseth strength.\nEven the youths shall faint and be weary, and the young men shall utterly fall:\nBut they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+  },
+  {
+    "id": "read-holmes-9",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Adventure of the Engineer's Thumb — Opening",
+    "texto": "Of all the problems which have been submitted to my friend, Mr. Sherlock Holmes, for solution during the years of our intimacy, there were only two which I was the means of introducing to his notice—that of Mr. Hatherley's thumb, and that of Colonel Warburton's madness."
+  },
+  {
+    "id": "read-holmes-10",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Adventure of the Noble Bachelor — Opening",
+    "texto": "The Lord St. Simon marriage, and its curious termination, have long ceased to be a subject of interest in those exalted circles in which the unfortunate bridegroom moves. Fresh scandals have eclipsed it, and their more piquant details have drawn the gossips away from this four-year-old drama. As I have reason to believe, however, that the full facts have never been revealed to the general public, and as my friend Sherlock Holmes had a considerable share in clearing the matter up, I feel that no memoir of him would be complete without some little sketch of this remarkable episode."
   }
 ]
