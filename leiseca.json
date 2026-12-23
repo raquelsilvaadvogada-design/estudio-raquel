@@ -1,218 +1,338 @@
 [
-  {
-    "id": "lei-cf-1",
-    "diploma": "CF/88",
-    "artigo": "Art. 1º — Fundamentos da República",
-    "texto": "A República Federativa do Brasil tem como fundamentos: I - soberania; II - cidadania; III - dignidade da pessoa humana; IV - valores sociais do trabalho e da livre iniciativa; V - pluralismo político."
-  },
-  {
-    "id": "lei-cf-5-caput",
-    "diploma": "CF/88",
-    "artigo": "Art. 5º, caput — Igualdade",
-    "texto": "Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade."
-  },
-  {
-    "id": "lei-cf-30",
-    "diploma": "CF/88",
-    "artigo": "Art. 30, I e II — Competência dos Municípios",
-    "texto": "Compete aos Municípios: I - legislar sobre assuntos de interesse local; II - suplementar a legislação federal e a estadual no que couber."
-  },
-  {
-    "id": "lei-cf-37",
-    "diploma": "CF/88",
-    "artigo": "Art. 37, caput — Princípios (LIMPE)",
-    "texto": "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência."
-  },
-  {
-    "id": "lei-cf-37-p6",
-    "diploma": "CF/88",
-    "artigo": "Art. 37, §6º — Responsabilidade Civil do Estado",
-    "texto": "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
-  },
-  {
-    "id": "lei-cf-100",
-    "diploma": "CF/88",
-    "artigo": "Art. 100, caput — Precatórios",
-    "texto": "Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos."
-  },
-  {
-    "id": "lei-cf-225",
-    "diploma": "CF/88",
-    "artigo": "Art. 225, caput — Meio Ambiente",
-    "texto": "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações."
-  },
-  {
-    "id": "lei-cpc-183",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 183 — Prazos em dobro da Fazenda",
-    "texto": "A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação pessoal."
-  },
-  {
-    "id": "lei-cpc-496",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 496 — Remessa Necessária",
-    "texto": "Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depois de confirmada pelo tribunal, a sentença proferida contra a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público (observadas as dispensas dos §§3º e 4º)."
-  },
-  {
-    "id": "lei-cpc-300",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 300 — Tutela de Urgência",
-    "texto": "A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo."
-  },
-  {
-    "id": "lei-14133-5",
-    "diploma": "Lei 14.133/2021",
-    "artigo": "Art. 5º — Princípios das Licitações",
-    "texto": "Legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável."
-  },
-  {
-    "id": "lei-14133-28",
-    "diploma": "Lei 14.133/2021",
-    "artigo": "Art. 28 — Modalidades de Licitação",
-    "texto": "São modalidades de licitação: I - pregão; II - concorrência; III - concurso; IV - leilão; V - diálogo competitivo."
-  },
-  {
-    "id": "lei-cc-99",
-    "diploma": "Código Civil",
-    "artigo": "Art. 99 — Classificação dos Bens Públicos",
-    "texto": "São bens públicos: I - os de uso comum do povo; II - os de uso especial; III - os dominicais."
-  },
-  {
-    "id": "lei-cc-102",
-    "diploma": "Código Civil",
-    "artigo": "Art. 102 — Usucapião de Bens Públicos",
-    "texto": "Os bens públicos não estão sujeitos a usucapião."
-  },
-  {
-    "id": "lei-clt-2",
-    "diploma": "CLT",
-    "artigo": "Art. 2º, caput — Conceito de Empregador",
-    "texto": "Considera-se empregador a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço."
-  },
-  {
-    "id": "lei-6938-14",
-    "diploma": "Lei 6.938/1981",
-    "artigo": "Art. 14, §1º — Responsabilidade Ambiental Objetiva",
-    "texto": "Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade."
-  },
-  {
-    "id": "lei-cf-29",
-    "diploma": "CF/88",
-    "artigo": "Art. 29, caput — Lei Orgânica Municipal",
-    "texto": "O Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos."
-  },
-  {
-    "id": "lei-cf-37-ii",
-    "diploma": "CF/88",
-    "artigo": "Art. 37, II — Concurso Público",
-    "texto": "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração."
-  },
-  {
-    "id": "lei-cf-37-xxi",
-    "diploma": "CF/88",
-    "artigo": "Art. 37, XXI — Licitação Pública",
-    "texto": "Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações."
-  },
-  {
-    "id": "lei-cf-97",
-    "diploma": "CF/88",
-    "artigo": "Art. 97 — Reserva de Plenário",
-    "texto": "Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público."
-  },
-  {
-    "id": "lei-cf-150-vi-a",
-    "diploma": "CF/88",
-    "artigo": "Art. 150, VI, a — Imunidade Tributária Recíproca",
-    "texto": "Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios instituir impostos sobre patrimônio, renda ou serviços, uns dos outros."
-  },
-  {
-    "id": "lei-cpc-75-i-iii",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 75, I a III — Representação da Fazenda em Juízo",
-    "texto": "Serão representados em juízo, ativa e passivamente: I - a União, pela Advocacia-Geral da União, diretamente ou mediante órgão vinculado; II - o Estado e o Distrito Federal, por seus procuradores; III - o Município, por seu prefeito, procurador ou Associação de Representação de Municípios, quando expressamente autorizada."
-  },
-  {
-    "id": "lei-cpc-85-p3",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 85, §3º — Honorários contra a Fazenda Pública",
-    "texto": "Nas causas em que a Fazenda Pública for parte, a fixação dos honorários observará os critérios estabelecidos nos incisos I a IV do § 2º e os seguintes percentuais: I - mínimo de 10% e máximo de 20% até 200 salários-mínimos; II - mínimo de 8% e máximo de 10% acima de 200 até 2.000 salários-mínimos; III - mínimo de 5% e máximo de 8% acima de 2.000 até 20.000 salários-mínimos; IV - mínimo de 3% e máximo de 5% acima de 20.000 até 100.000 salários-mínimos; V - mínimo de 1% e máximo de 3% acima de 100.000 salários-mínimos."
-  },
-  {
-    "id": "lei-cpc-534-p2",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 534, §2º — Cumprimento de Sentença contra a Fazenda",
-    "texto": "No cumprimento de sentença que impuser à Fazenda Pública o dever de pagar quantia certa, a multa de 10% e os honorários de 10% previstos no art. 523, § 1º, não se aplicam à Fazenda Pública."
-  },
-  {
-    "id": "lei-cpc-535",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 535, caput — Impugnação da Fazenda Pública",
-    "texto": "A Fazenda Pública será intimada na pessoa de seu representante judicial, por carga, remessa ou meio eletrônico, para, querendo, no prazo de 30 (trinta) dias e nos próprios autos, impugnar a execução."
-  },
-  {
-    "id": "lei-cpc-910",
-    "diploma": "CPC/2015",
-    "artigo": "Art. 910, caput — Execução de Título Extrajudicial contra a Fazenda",
-    "texto": "Na execução fundada em título extrajudicial, a Fazenda Pública será citada para opor embargos em 30 (trinta) dias."
-  },
-  {
-    "id": "lei-14133-11",
-    "diploma": "Lei 14.133/2021",
-    "artigo": "Art. 11 — Objetivos do Processo Licitatório",
-    "texto": "O processo licitatório tem por objetivos: I - assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto; II - assegurar tratamento isonômico entre os licitantes, bem como a justa competição; III - evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos; IV - incentivar a inovação e o desenvolvimento nacional sustentável."
-  },
-  {
-    "id": "lei-14133-74",
-    "diploma": "Lei 14.133/2021",
-    "artigo": "Art. 74, caput — Inexigibilidade de Licitação",
-    "texto": "É inexigível a licitação quando inviável a competição, em especial nos casos de: I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos; II - contratação de profissional do setor artístico; III - serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização; IV - credenciamento; V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha."
-  },
-  {
-    "id": "lei-14133-75-i-ii",
-    "diploma": "Lei 14.133/2021",
-    "artigo": "Art. 75, I e II — Dispensa em Razão do Valor",
-    "texto": "É dispensável a licitação: I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de compras e serviços em geral, não abrangidos pelo inciso I deste artigo (valores atualizados anualmente por decreto federal)."
-  },
-  {
-    "id": "lei-14133-124",
-    "diploma": "Lei 14.133/2021",
-    "artigo": "Art. 124 — Alteração dos Contratos Administrativos",
-    "texto": "Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes casos: I - unilateralmente pela Administração (modificação do projeto/especificações ou acréscimo/diminuição quantitativa nos limites permitidos); II - por acordo entre as partes (substituição da garantia, regime de execução, forma de pagamento ou restabelecimento do equilíbrio econômico-financeiro)."
-  },
-  {
-    "id": "lei-14133-137",
-    "diploma": "Lei 14.133/2021",
-    "artigo": "Art. 137, caput — Extinção dos Contratos",
-    "texto": "Constituirão motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa: I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais; II - desatendimento das determinações regulares; III - alteração social ou modificação que prejudique a execução; IV - decretação de falência ou insolvência civil; V - caso fortuito ou força maior; VI e VII - atrasos na licença ambiental ou liberação de área; VIII - razões de interesse público; IX - descumprimento de reserva de cargos."
-  },
-  {
-    "id": "lei-clt-3",
-    "diploma": "CLT",
-    "artigo": "Art. 3º, caput — Conceito de Empregado",
-    "texto": "Considera-se empregado toda pessoa física que prestar serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário."
-  },
-  {
-    "id": "lei-clt-11",
-    "diploma": "CLT",
-    "artigo": "Art. 11, I — Prescrição Trabalhista",
-    "texto": "A pretensão quanto a créditos resultantes das relações de trabalho prescreve em cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho."
-  },
-  {
-    "id": "lei-clt-484-a",
-    "diploma": "CLT",
-    "artigo": "Art. 484-A — Extinção do Contrato por Acordo",
-    "texto": "O contrato de trabalho poderá ser extinto por acordo entre empregado e empregador, caso em que serão devidas as seguintes verbas trabalhistas: I - por metade: o aviso prévio, se indenizado, e a indenização sobre o saldo do FGTS (20%); II - na integralidade, as demais verbas trabalhistas (saque limitado a 80% do FGTS, sem seguro-desemprego)."
-  },
-  {
-    "id": "lei-clt-790-a",
-    "diploma": "CLT",
-    "artigo": "Art. 790-A — Isenção de Custas da Fazenda Pública",
-    "texto": "São isentos do pagamento de custas, além dos beneficiários de justiça gratuita: I - a União, os Estados, o Distrito Federal, os Municípios e respectivas autarquias e fundações públicas federais, estaduais ou municipais que não explorem atividade econômica; II - o Ministério Público do Trabalho."
-  },
-  {
-    "id": "lei-clt-884",
-    "diploma": "CLT",
-    "artigo": "Art. 884, caput — Embargos à Execução Trabalhista",
-    "texto": "Garantida a execução ou penhorados os bens, terá o executado 5 (cinco) dias para apresentar embargos, cabendo igual prazo ao exequente para impugnação (observado o prazo de 30 dias para a Fazenda Pública conforme art. 1º-B da Lei 9.494/1997)."
-  }
+    {
+        "id":  "lei-cf-1",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 1º — Fundamentos da República",
+        "texto":  "A República Federativa do Brasil tem como fundamentos: I - soberania; II - cidadania; III - dignidade da pessoa humana; IV - valores sociais do trabalho e da livre iniciativa; V - pluralismo político."
+    },
+    {
+        "id":  "lei-cf-5-caput",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 5º, caput — Igualdade",
+        "texto":  "Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade."
+    },
+    {
+        "id":  "lei-cf-30",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 30, I e II — Competência dos Municípios",
+        "texto":  "Compete aos Municípios: I - legislar sobre assuntos de interesse local; II - suplementar a legislação federal e a estadual no que couber."
+    },
+    {
+        "id":  "lei-cf-37",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 37, caput — Princípios (LIMPE)",
+        "texto":  "A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência."
+    },
+    {
+        "id":  "lei-cf-37-p6",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 37, §6º — Responsabilidade Civil do Estado",
+        "texto":  "As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa."
+    },
+    {
+        "id":  "lei-cf-100",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 100, caput — Precatórios",
+        "texto":  "Os pagamentos devidos pelas Fazendas Públicas Federal, Estaduais, Distrital e Municipais, em virtude de sentença judiciária, far-se-ão exclusivamente na ordem cronológica de apresentação dos precatórios e à conta dos créditos respectivos."
+    },
+    {
+        "id":  "lei-cf-225",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 225, caput — Meio Ambiente",
+        "texto":  "Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações."
+    },
+    {
+        "id":  "lei-cpc-183",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 183 — Prazos em dobro da Fazenda",
+        "texto":  "A União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público gozarão de prazo em dobro para todas as suas manifestações processuais, cuja contagem terá início a partir da intimação pessoal."
+    },
+    {
+        "id":  "lei-cpc-496",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 496 — Remessa Necessária",
+        "texto":  "Está sujeita ao duplo grau de jurisdição, não produzindo efeito senão depois de confirmada pelo tribunal, a sentença proferida contra a União, os Estados, o Distrito Federal, os Municípios e suas respectivas autarquias e fundações de direito público (observadas as dispensas dos §§3º e 4º)."
+    },
+    {
+        "id":  "lei-cpc-300",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 300 — Tutela de Urgência",
+        "texto":  "A tutela de urgência será concedida quando houver elementos que evidenciem a probabilidade do direito e o perigo de dano ou o risco ao resultado útil do processo."
+    },
+    {
+        "id":  "lei-14133-5",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 5º — Princípios das Licitações",
+        "texto":  "Legalidade, impessoalidade, moralidade, publicidade, eficiência, interesse público, probidade administrativa, igualdade, planejamento, transparência, eficácia, segregação de funções, motivação, vinculação ao edital, julgamento objetivo, segurança jurídica, razoabilidade, competitividade, proporcionalidade, celeridade, economicidade e desenvolvimento nacional sustentável."
+    },
+    {
+        "id":  "lei-14133-28",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 28 — Modalidades de Licitação",
+        "texto":  "São modalidades de licitação: I - pregão; II - concorrência; III - concurso; IV - leilão; V - diálogo competitivo."
+    },
+    {
+        "id":  "lei-cc-99",
+        "diploma":  "Código Civil",
+        "artigo":  "Art. 99 — Classificação dos Bens Públicos",
+        "texto":  "São bens públicos: I - os de uso comum do povo; II - os de uso especial; III - os dominicais."
+    },
+    {
+        "id":  "lei-cc-102",
+        "diploma":  "Código Civil",
+        "artigo":  "Art. 102 — Usucapião de Bens Públicos",
+        "texto":  "Os bens públicos não estão sujeitos a usucapião."
+    },
+    {
+        "id":  "lei-clt-2",
+        "diploma":  "CLT",
+        "artigo":  "Art. 2º, caput — Conceito de Empregador",
+        "texto":  "Considera-se empregador a empresa, individual ou coletiva, que, assumindo os riscos da atividade econômica, admite, assalaria e dirige a prestação pessoal de serviço."
+    },
+    {
+        "id":  "lei-6938-14",
+        "diploma":  "Lei 6.938/1981",
+        "artigo":  "Art. 14, §1º — Responsabilidade Ambiental Objetiva",
+        "texto":  "Sem obstar a aplicação das penalidades previstas neste artigo, é o poluidor obrigado, independentemente da existência de culpa, a indenizar ou reparar os danos causados ao meio ambiente e a terceiros, afetados por sua atividade."
+    },
+    {
+        "id":  "lei-cf-29",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 29, caput — Lei Orgânica Municipal",
+        "texto":  "O Município reger-se-á por lei orgânica, votada em dois turnos, com o interstício mínimo de dez dias, e aprovada por dois terços dos membros da Câmara Municipal, que a promulgará, atendidos os princípios estabelecidos nesta Constituição, na Constituição do respectivo Estado e os seguintes preceitos."
+    },
+    {
+        "id":  "lei-cf-37-ii",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 37, II — Concurso Público",
+        "texto":  "A investidura em cargo ou emprego público depende de aprovação prévia em concurso público de provas ou de provas e títulos, de acordo com a natureza e a complexidade do cargo ou emprego, na forma prevista em lei, ressalvadas as nomeações para cargo em comissão declarado em lei de livre nomeação e exoneração."
+    },
+    {
+        "id":  "lei-cf-37-xxi",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 37, XXI — Licitação Pública",
+        "texto":  "Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações."
+    },
+    {
+        "id":  "lei-cf-97",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 97 — Reserva de Plenário",
+        "texto":  "Somente pelo voto da maioria absoluta de seus membros ou dos membros do respectivo órgão especial poderão os tribunais declarar a inconstitucionalidade de lei ou ato normativo do Poder Público."
+    },
+    {
+        "id":  "lei-cf-150-vi-a",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 150, VI, a — Imunidade Tributária Recíproca",
+        "texto":  "Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios instituir impostos sobre patrimônio, renda ou serviços, uns dos outros."
+    },
+    {
+        "id":  "lei-cpc-75-i-iii",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 75, I a III — Representação da Fazenda em Juízo",
+        "texto":  "Serão representados em juízo, ativa e passivamente: I - a União, pela Advocacia-Geral da União, diretamente ou mediante órgão vinculado; II - o Estado e o Distrito Federal, por seus procuradores; III - o Município, por seu prefeito, procurador ou Associação de Representação de Municípios, quando expressamente autorizada."
+    },
+    {
+        "id":  "lei-cpc-85-p3",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 85, §3º — Honorários contra a Fazenda Pública",
+        "texto":  "Nas causas em que a Fazenda Pública for parte, a fixação dos honorários observará os critérios estabelecidos nos incisos I a IV do § 2º e os seguintes percentuais: I - mínimo de 10% e máximo de 20% até 200 salários-mínimos; II - mínimo de 8% e máximo de 10% acima de 200 até 2.000 salários-mínimos; III - mínimo de 5% e máximo de 8% acima de 2.000 até 20.000 salários-mínimos; IV - mínimo de 3% e máximo de 5% acima de 20.000 até 100.000 salários-mínimos; V - mínimo de 1% e máximo de 3% acima de 100.000 salários-mínimos."
+    },
+    {
+        "id":  "lei-cpc-534-p2",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 534, §2º — Cumprimento de Sentença contra a Fazenda",
+        "texto":  "No cumprimento de sentença que impuser à Fazenda Pública o dever de pagar quantia certa, a multa de 10% e os honorários de 10% previstos no art. 523, § 1º, não se aplicam à Fazenda Pública."
+    },
+    {
+        "id":  "lei-cpc-535",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 535, caput — Impugnação da Fazenda Pública",
+        "texto":  "A Fazenda Pública será intimada na pessoa de seu representante judicial, por carga, remessa ou meio eletrônico, para, querendo, no prazo de 30 (trinta) dias e nos próprios autos, impugnar a execução."
+    },
+    {
+        "id":  "lei-cpc-910",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 910, caput — Execução de Título Extrajudicial contra a Fazenda",
+        "texto":  "Na execução fundada em título extrajudicial, a Fazenda Pública será citada para opor embargos em 30 (trinta) dias."
+    },
+    {
+        "id":  "lei-14133-11",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 11 — Objetivos do Processo Licitatório",
+        "texto":  "O processo licitatório tem por objetivos: I - assegurar a seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, inclusive no que se refere ao ciclo de vida do objeto; II - assegurar tratamento isonômico entre os licitantes, bem como a justa competição; III - evitar contratações com sobrepreço ou com preços manifestamente inexequíveis e superfaturamento na execução dos contratos; IV - incentivar a inovação e o desenvolvimento nacional sustentável."
+    },
+    {
+        "id":  "lei-14133-74",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 74, caput — Inexigibilidade de Licitação",
+        "texto":  "É inexigível a licitação quando inviável a competição, em especial nos casos de: I - aquisição de materiais, de equipamentos ou de gêneros ou contratação de serviços que só possam ser fornecidos por produtor, empresa ou representante comercial exclusivos; II - contratação de profissional do setor artístico; III - serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização; IV - credenciamento; V - aquisição ou locação de imóvel cujas características de instalações e de localização tornem necessária sua escolha."
+    },
+    {
+        "id":  "lei-14133-75-i-ii",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 75, I e II — Dispensa em Razão do Valor",
+        "texto":  "É dispensável a licitação: I - para contratação que envolva valores inferiores a R$ 100.000,00 (cem mil reais), no caso de obras e serviços de engenharia ou de serviços de manutenção de veículos automotores; II - para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de compras e serviços em geral, não abrangidos pelo inciso I deste artigo (valores atualizados anualmente por decreto federal)."
+    },
+    {
+        "id":  "lei-14133-124",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 124 — Alteração dos Contratos Administrativos",
+        "texto":  "Os contratos regidos por esta Lei poderão ser alterados, com as devidas justificativas, nos seguintes casos: I - unilateralmente pela Administração (modificação do projeto/especificações ou acréscimo/diminuição quantitativa nos limites permitidos); II - por acordo entre as partes (substituição da garantia, regime de execução, forma de pagamento ou restabelecimento do equilíbrio econômico-financeiro)."
+    },
+    {
+        "id":  "lei-14133-137",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 137, caput — Extinção dos Contratos",
+        "texto":  "Constituirão motivos para extinção do contrato, a qual deverá ser formalmente motivada nos autos do processo, assegurados o contraditório e a ampla defesa: I - não cumprimento ou cumprimento irregular de normas editalícias ou de cláusulas contratuais; II - desatendimento das determinações regulares; III - alteração social ou modificação que prejudique a execução; IV - decretação de falência ou insolvência civil; V - caso fortuito ou força maior; VI e VII - atrasos na licença ambiental ou liberação de área; VIII - razões de interesse público; IX - descumprimento de reserva de cargos."
+    },
+    {
+        "id":  "lei-clt-3",
+        "diploma":  "CLT",
+        "artigo":  "Art. 3º, caput — Conceito de Empregado",
+        "texto":  "Considera-se empregado toda pessoa física que prestar serviços de natureza não eventual a empregador, sob a dependência deste e mediante salário."
+    },
+    {
+        "id":  "lei-clt-11",
+        "diploma":  "CLT",
+        "artigo":  "Art. 11, I — Prescrição Trabalhista",
+        "texto":  "A pretensão quanto a créditos resultantes das relações de trabalho prescreve em cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho."
+    },
+    {
+        "id":  "lei-clt-484-a",
+        "diploma":  "CLT",
+        "artigo":  "Art. 484-A — Extinção do Contrato por Acordo",
+        "texto":  "O contrato de trabalho poderá ser extinto por acordo entre empregado e empregador, caso em que serão devidas as seguintes verbas trabalhistas: I - por metade: o aviso prévio, se indenizado, e a indenização sobre o saldo do FGTS (20%); II - na integralidade, as demais verbas trabalhistas (saque limitado a 80% do FGTS, sem seguro-desemprego)."
+    },
+    {
+        "id":  "lei-clt-790-a",
+        "diploma":  "CLT",
+        "artigo":  "Art. 790-A — Isenção de Custas da Fazenda Pública",
+        "texto":  "São isentos do pagamento de custas, além dos beneficiários de justiça gratuita: I - a União, os Estados, o Distrito Federal, os Municípios e respectivas autarquias e fundações públicas federais, estaduais ou municipais que não explorem atividade econômica; II - o Ministério Público do Trabalho."
+    },
+    {
+        "id":  "lei-clt-884",
+        "diploma":  "CLT",
+        "artigo":  "Art. 884, caput — Embargos à Execução Trabalhista",
+        "texto":  "Garantida a execução ou penhorados os bens, terá o executado 5 (cinco) dias para apresentar embargos, cabendo igual prazo ao exequente para impugnação (observado o prazo de 30 dias para a Fazenda Pública conforme art. 1º-B da Lei 9.494/1997)."
+    },
+    {
+        "id":  "lei-cf-18",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 18, caput — Organização Político-Administrativa",
+        "texto":  "A organização político-administrativa da República Federativa do Brasil compreende a União, os Estados, o Distrito Federal e os Municípios, todos autônomos, nos termos desta Constituição."
+    },
+    {
+        "id":  "lei-cf-24-p1-p4",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 24, §§ 1º a 4º — Competência Legislativa Concorrente",
+        "texto":  "§ 1º No âmbito da legislação concorrente, a competência da União limitar-se-á a estabelecer normas gerais. § 2º A competência da União para legislar sobre normas gerais não exclui a competência suplementar dos Estados. § 3º Inexistindo lei federal sobre normas gerais, os Estados exercerão a competência legislativa plena, para atender a suas peculiaridades. § 4º A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário."
+    },
+    {
+        "id":  "lei-cf-37-xix",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 37, XIX — Criação de Entidades da Administração Indireta",
+        "texto":  "Somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação."
+    },
+    {
+        "id":  "lei-cf-38",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 38, I a III — Servidor Público em Mandato Eletivo",
+        "texto":  "Ao servidor público da administração direta, autárquica e fundacional, no exercício de mandato eletivo, aplicam-se as seguintes disposições: I - tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função; II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração; III - investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior."
+    },
+    {
+        "id":  "lei-cf-41",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 41, caput e § 1º — Estabilidade do Servidor Público",
+        "texto":  "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público. § 1º O servidor público estável só perderá o cargo: I - em virtude de sentença judicial transitada em julgado; II - mediante processo administrativo em que lhe seja assegurada ampla defesa; III - mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa."
+    },
+    {
+        "id":  "lei-cf-100-p1",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 100, § 1º — Precatórios: Débitos de Natureza Alimentícia",
+        "texto":  "Os débitos de natureza alimentícia compreendem aqueles decorrentes da relação laboral ou previdenciária, independentemente da sua natureza tributária, inclusive os oriundos de repetição de indébito incidente sobre remuneração ou proventos de aposentadoria, bem como indenizações por morte ou por invalidez, fundadas em responsabilidade civil, em virtude de sentença judicial transitada em julgado, e serão pagos com preferência sobre todos os demais débitos, exceto sobre aqueles referidos no § 2º deste artigo."
+    },
+    {
+        "id":  "lei-cf-100-p3",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 100, § 3º — Requisição de Pequeno Valor (RPV)",
+        "texto":  "O disposto no caput deste artigo relativamente à expedição de precatórios não se aplica aos pagamentos de obrigações definidas em leis como de pequeno valor que as Fazendas referidas devam fazer em virtude de sentença judicial transitada em julgado."
+    },
+    {
+        "id":  "lei-cf-131",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 131, caput — Advocacia-Geral da União (AGU)",
+        "texto":  "A Advocacia-Geral da União é a instituição que, diretamente ou através de órgão vinculado, representa a União, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico do Poder Executivo."
+    },
+    {
+        "id":  "lei-cf-132",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 132, caput — Procuradores dos Estados e do DF",
+        "texto":  "Os Procuradores dos Estados e do Distrito Federal, organizados em carreira, na qual o ingresso dependerá de concurso público de provas e títulos, com a participação da Ordem dos Advogados do Brasil em todas as suas fases, exercerão a representação judicial e a consultoria jurídica das respectivas unidades federadas."
+    },
+    {
+        "id":  "lei-cf-133",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 133 — Advocacia (Função Essencial à Justiça)",
+        "texto":  "O advogado é indispensável à administração da justiça, sendo inviolável por seus atos e manifestações no exercício da profissão, nos limites da lei."
+    },
+    {
+        "id":  "lei-14133-1",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 1º, caput — Âmbito de Aplicação da Lei de Licitações",
+        "texto":  "Esta Lei estabelece normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios, e abrange: I - os órgãos dos Poderes Legislativo e Judiciário da União, dos Estados e do Distrito Federal e os órgãos do Poder Legislativo dos Municípios, quando no desempenho de função administrativa; II - os fundos especiais e as demais entidades controladas direta ou indiretamente pela Administração Pública."
+    },
+    {
+        "id":  "lei-14133-18",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 18, caput — Fase Preparatória do Processo Licitatório",
+        "texto":  "A fase preparatória do processo licitatório é caracterizada pelo planejamento e deve compatibilizar-se com o plano de contratações anual de que trata o inciso VII do caput do art. 12 desta Lei, sempre que elaborado, e com as leis orçamentárias, bem como abordar todas as considerações técnicas, mercadológicas e de gestão que podem interferir na contratação, compreendidos: I - a descrição da necessidade da contratação fundamentada em estudo técnico preliminar que caracterize o interesse público envolvido; II - a definição do objeto para o atendimento da necessidade, por meio de termo de referência, anteprojeto, projeto básico ou projeto executivo, conforme o caso; III - a definição das condições de execução e pagamento, das garantias exigidas e ofertadas e das condições de recebimento; IV - o orçamento estimado, com as composições dos preços utilizados para sua formação; V - a elaboração do edital de licitação; VI - a elaboração de minuta de contrato, quando necessária, que constará obrigatoriamente como anexo do edital de licitação; VII - o regime de fornecimento de bens, de prestação de serviços ou de execução de obras e serviços de engenharia, observados os potenciais de economia de escala; VIII - a modalidade de licitação, o critério de julgamento, o modo de disputa e a adequação e eficiência da forma de combinação desses parâmetros, para os fins de seleção da proposta apta a gerar o resultado de contratação mais vantajoso para a Administração Pública, considerado todo o ciclo de vida do objeto; IX - a motivação circunstanciada das condições do edital, tais como justificativa de exigências de qualificação técnica, mediante indicação das parcelas de maior relevância técnica ou valor significativo do objeto, e de qualificação econômico-financeira, justificativa dos critérios de pontuação e julgamento das propostas técnicas, nas licitações com julgamento por melhor técnica ou técnica e preço, e justificativa das regras pertinentes à participação de empresas em consórcio; X - a análise dos riscos que possam comprometer o sucesso da licitação e a boa execução contratual; XI - a motivação sobre o momento da divulgação do orçamento da licitação, observado o art. 24 desta Lei."
+    },
+    {
+        "id":  "lei-14133-33",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 33 — Critérios de Julgamento",
+        "texto":  "O julgamento das propostas será realizado de acordo com os seguintes critérios: I - menor preço; II - maior desconto; III - melhor técnica ou conteúdo artístico; IV - técnica e preço; V - maior lance, no caso de leilão; VI - maior retorno econômico."
+    },
+    {
+        "id":  "lei-14133-72",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 72, caput — Instrução da Contratação Direta",
+        "texto":  "O processo de contratação direta, que compreende os casos de inexigibilidade e de dispensa de licitação, deverá ser instruído com os seguintes documentos: I - documento de formalização de demanda e, se for o caso, estudo técnico preliminar, análise de riscos, termo de referência, projeto básico ou projeto executivo; II - estimativa de despesa, que deverá ser calculada na forma estabelecida no art. 23 desta Lei; III - parecer jurídico e pareceres técnicos, se for o caso, que demonstrem o atendimento dos requisitos exigidos; IV - demonstração da compatibilidade da previsão de recursos orçamentários com o compromisso a ser assumido; V - comprovação de que o contratado preenche os requisitos de habilitação e qualificação mínima necessária; VI - razão da escolha do contratado; VII - justificativa de preço; VIII - autorização da autoridade competente."
+    },
+    {
+        "id":  "lei-14133-89",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 89, caput e § 1º — Formalização dos Contratos Administrativos",
+        "texto":  "Os contratos de que trata esta Lei regular-se-ão pelas suas cláusulas e pelos preceitos de direito público, e a eles serão aplicados, supletivamente, os princípios da teoria geral dos contratos e as disposições de direito privado. § 1º Todo contrato deverá mencionar os nomes das partes e os de seus representantes, a finalidade, o ato que autorizou sua lavratura, o número do processo da licitação ou da contratação direta e a sujeição dos contratantes às normas desta Lei e às cláusulas contratuais."
+    },
+    {
+        "id":  "lei-14133-104",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 104, caput — Prerrogativas da Administração (Cláusulas Exorbitantes)",
+        "texto":  "O regime jurídico dos contratos instituído por esta Lei confere à Administração, em relação a eles, as prerrogativas de: I - modificá-los, unilateralmente, para melhor adequação às finalidades de interesse público, respeitados os direitos do contratado; II - extingui-los, unilateralmente, nos casos especificados nesta Lei; III - fiscalizar sua execução; IV - aplicar sanções motivadas pela inexecução total ou parcial do ajuste; V - ocupar provisoriamente bens móveis e imóveis e utilizar pessoal e serviços vinculados ao objeto do contrato nas hipóteses de: a) risco à prestação de serviços essenciais; b) necessidade de acautelar apuração administrativa de faltas contratuais pelo contratado, inclusive após extinção do contrato."
+    },
+    {
+        "id":  "lei-14133-115",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 115, caput — Execução dos Contratos",
+        "texto":  "O contrato deverá ser executado fielmente pelas partes, de acordo com as cláusulas avençadas e as normas desta Lei, e cada parte responderá pelas consequências de sua inexecução total ou parcial."
+    },
+    {
+        "id":  "lei-14133-125",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 125 — Limites de Acréscimos e Supressões Contratuais",
+        "texto":  "Nas alterações unilaterais a que se refere o inciso I do caput do art. 124 desta Lei, o contratado será obrigado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato que se fizerem nas obras, nos serviços ou nas compras, e, no caso de reforma de edifício ou de equipamento, o limite para os acréscimos será de 50% (cinquenta por cento)."
+    },
+    {
+        "id":  "lei-14133-147",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 147, caput — Nulidade do Contrato e Interesse Público",
+        "texto":  "Constatada irregularidade no procedimento licitatório ou na execução contratual, caso não seja possível o saneamento, a decisão sobre a suspensão da execução ou sobre a declaração de nulidade do contrato somente será adotada na hipótese em que se revelar medida de interesse público, com avaliação, entre outros, dos seguintes aspectos: I - impactos econômicos e financeiros decorrentes do atraso na fruição dos benefícios do objeto do contrato; II - riscos sociais, ambientais e à segurança da população local decorrentes do atraso na fruição dos benefícios do objeto do contrato; III - motivação social e ambiental do contrato; IV - custo da deterioração ou da perda das parcelas executadas; V - despesa necessária à preservação das instalações e dos serviços já executados; VI - despesa inerente à desmobilização e ao posterior retorno às atividades; VII - medidas efetivamente adotadas pelo titular do órgão ou entidade para o saneamento dos indícios de irregularidades apontados; VIII - custo total e estágio de execução física e financeira dos contratos, dos convênios, das obras ou das parcelas envolvidas; IX - fechamento de postos de trabalho diretos e indiretos em razão da paralisação; X - custo para realização de nova licitação ou celebração de novo contrato; XI - custo de oportunidade do capital durante o período de paralisação."
+    },
+    {
+        "id":  "lei-14133-156",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 156, caput — Sanções Administrativas",
+        "texto":  "Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções: I - advertência; II - multa; III - impedimento de licitar e contratar; IV - declaração de inidoneidade para licitar ou contratar."
+    }
 ]
