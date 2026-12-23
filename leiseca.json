@@ -334,5 +334,125 @@
         "diploma":  "Lei 14.133/2021",
         "artigo":  "Art. 156, caput — Sanções Administrativas",
         "texto":  "Serão aplicadas ao responsável pelas infrações administrativas previstas nesta Lei as seguintes sanções: I - advertência; II - multa; III - impedimento de licitar e contratar; IV - declaração de inidoneidade para licitar ou contratar."
+    },
+    {
+        "id":  "lei-cpc-183-p1-p2",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 183, §§ 1º e 2º — Intimação Pessoal e Exceções da Fazenda",
+        "texto":  "§ 1º A intimação pessoal far-se-á por carga, remessa ou meio eletrônico. § 2º Não se aplica o benefício da contagem em dobro quando a lei estabelecer, de forma expressa, prazo próprio para o ente público."
+    },
+    {
+        "id":  "lei-cpc-219",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 219 — Contagem de Prazos em Dias Úteis",
+        "texto":  "Na contagem de prazo em dias, estabelecido por lei ou pelo juiz, computar-se-ão somente os dias úteis. Parágrafo único. O disposto neste artigo aplica-se somente aos prazos processuais."
+    },
+    {
+        "id":  "lei-cpc-294",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 294 — Tutela Provisória (Espécies)",
+        "texto":  "A tutela provisória pode fundamentar-se em urgência ou evidência. Parágrafo único. A tutela provisória de urgência, cautelar ou antecipada, pode ser concedida em caráter antecedente ou incidental."
+    },
+    {
+        "id":  "lei-cpc-311",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 311 — Tutela da Evidência",
+        "texto":  "A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao resultado útil do processo, quando: I - ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte; II - as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de casos repetitivos ou em súmula vinculante; III - se tratar de pedido reipersecutório fundado em prova documental adequada do contrato de depósito, caso em que será decretada a ordem de entrega do objeto custodiado, sob cominação de multa; IV - a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu não oponha prova capaz de gerar dúvida razoável. Parágrafo único. Nas hipóteses dos incisos II e III, o juiz poderá decidir liminarmente."
+    },
+    {
+        "id":  "lei-cpc-534-caput",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 534, caput — Demonstrativo no Cumprimento contra a Fazenda",
+        "texto":  "No cumprimento de sentença que impuser à Fazenda Pública o dever de pagar quantia certa, o exequente apresentará demonstrativo discriminado e atualizado do crédito contendo: I - o nome completo e o número de inscrição no Cadastro de Pessoas Físicas ou no Cadastro Nacional da Pessoa Jurídica do exequente; II - o índice de correção monetária adotado; III - os juros aplicados e as respectivas taxas; IV - o termo inicial e o termo final dos juros e da correção monetária utilizados; V - a periodicidade da capitalização dos juros, se for o caso; VI - a especificação dos eventuais descontos obrigatórios realizados."
+    },
+    {
+        "id":  "lei-cpc-535-p3",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 535, § 3º — Precatório e RPV no Cumprimento contra a Fazenda",
+        "texto":  "Não impugnada a execução ou rejeitadas as arguições da executada: I - expedir-se-á, por intermédio do presidente do tribunal competente, precatório em favor do exequente, observando-se o disposto na Constituição Federal; II - por ordem do juiz, dirigida à autoridade na pessoa de quem o ente público foi citado para o processo, o pagamento de obrigação de pequeno valor será realizado no prazo de 2 (dois) meses contado da entrega da requisição, mediante depósito na agência de banco oficial mais próxima da residência do exequente."
+    },
+    {
+        "id":  "lei-cpc-1003-p5",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.003, § 5º — Prazo Unificado dos Recursos",
+        "texto":  "Excetuados os embargos de declaração, o prazo para interpor os recursos e para responder-lhes é de 15 (quinze) dias."
+    },
+    {
+        "id":  "lei-cpc-1009-p1",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.009, § 1º — Apelação e Questões Interlocutórias",
+        "texto":  "As questões resolvidas na fase de conhecimento, se a decisão a seu respeito não comportar agravo de instrumento, não são cobertas pela preclusão e devem ser suscitadas em preliminar de apelação, eventualmente interposta contra a decisão final, ou nas contrarrazões."
+    },
+    {
+        "id":  "lei-cpc-1015-i-iii",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.015, caput, I a III — Agravo de Instrumento (Principais Hipóteses)",
+        "texto":  "Cabe agravo de instrumento contra as decisões interlocutórias que versarem sobre: I - tutelas provisórias; II - mérito do processo; III - rejeição da alegação de convenção de arbitragem."
+    },
+    {
+        "id":  "lei-cpc-1022",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.022, caput — Embargos de Declaração",
+        "texto":  "Cabem embargos de declaração contra qualquer decisão judicial para: I - esclarecer obscuridade ou eliminar contradição; II - suprir omissão de ponto ou questão sobre o qual devia se pronunciar o juiz de ofício ou a requerimento; III - corrigir erro material."
+    },
+    {
+        "id":  "lei-clt-2-p2",
+        "diploma":  "CLT",
+        "artigo":  "Art. 2º, § 2º — Grupo Econômico e Responsabilidade Solidária",
+        "texto":  "Sempre que uma ou mais empresas, tendo, embora, cada uma delas, personalidade jurídica própria, estiverem sob a direção, controle ou administração de outra, ou ainda quando, mesmo guardando cada uma sua autonomia, integrem grupo econômico, serão responsáveis solidariamente pelas obrigações decorrentes da relação de emprego."
+    },
+    {
+        "id":  "lei-clt-10-a",
+        "diploma":  "CLT",
+        "artigo":  "Art. 10-A, caput — Responsabilidade do Sócio Retirante",
+        "texto":  "O sócio retirante responde subsidiariamente pelas obrigações trabalhistas da sociedade relativas ao período em que figurou como sócio, somente em ações ajuizadas até dois anos depois de averbada a modificação do contrato, observada a seguinte ordem de preferência: I - a empresa devedora; II - os sócios atuais; e III - os sócios retirantes."
+    },
+    {
+        "id":  "lei-clt-448-a",
+        "diploma":  "CLT",
+        "artigo":  "Art. 448-A, caput — Sucessão Empresarial ou de Empregadores",
+        "texto":  "Caracterizada a sucessão empresarial ou de empregadores prevista nos arts. 10 e 448 desta Consolidação, as obrigações trabalhistas, inclusive as contraídas à época em que os empregados trabalhavam para a empresa sucedida, são de responsabilidade do sucessor."
+    },
+    {
+        "id":  "lei-clt-455",
+        "diploma":  "CLT",
+        "artigo":  "Art. 455, caput — Subempreitada e Responsabilidade",
+        "texto":  "Nos contratos de subempreitada responderá o subempreiteiro pelas obrigações derivadas do contrato de trabalho que celebrar, cabendo, todavia, aos empregados, o direito de reclamação contra o empreiteiro principal pelo inadimplemento daquelas obrigações por parte do primeiro."
+    },
+    {
+        "id":  "lei-clt-477-p6",
+        "diploma":  "CLT",
+        "artigo":  "Art. 477, § 6º — Prazo para Pagamento das Verbas Rescisórias",
+        "texto":  "A entrega ao empregado de documentos que comprovem a comunicação da extinção contratual aos órgãos competentes bem como o pagamento dos valores constantes do instrumento de rescisão ou recibo de quitação deverão ser efetuados até dez dias contados a partir do término do contrato."
+    },
+    {
+        "id":  "lei-clt-477-p8",
+        "diploma":  "CLT",
+        "artigo":  "Art. 477, § 8º — Multa por Atraso nas Verbas Rescisórias",
+        "texto":  "A inobservância do disposto no § 6º deste artigo sujeitará o infrator à multa de 160 BTN, por trabalhador, bem assim ao pagamento da multa a favor do empregado, em valor equivalente ao seu salário, devidamente corrigido pelo índice de variação do BTN, salvo quando, comprovadamente, o trabalhador der causa à mora."
+    },
+    {
+        "id":  "lei-clt-487",
+        "diploma":  "CLT",
+        "artigo":  "Art. 487, caput — Aviso Prévio",
+        "texto":  "Não havendo prazo estipulado, a parte que, sem justo motivo, quiser rescindir o contrato deverá avisar a outra da sua resolução com a antecedência mínima de: I - oito dias, se o pagamento for efetuado por semana ou tempo inferior; II - trinta dias aos que perceberem por quinzena ou mês, ou que tenham mais de 12 (doze) meses de serviço na empresa."
+    },
+    {
+        "id":  "lei-clt-775",
+        "diploma":  "CLT",
+        "artigo":  "Art. 775, caput — Contagem dos Prazos Processuais Trabalhistas",
+        "texto":  "Os prazos estabelecidos neste Título serão contados em dias úteis, com exclusão do dia do começo e inclusão do dia do vencimento."
+    },
+    {
+        "id":  "lei-clt-895",
+        "diploma":  "CLT",
+        "artigo":  "Art. 895, caput — Recurso Ordinário (Prazo de 8 Dias)",
+        "texto":  "Cabe recurso ordinário para a instância superior: I - das decisões definitivas ou terminativas das Varas e Juízos, no prazo de 8 (oito) dias; e II - das decisões definitivas ou terminativas dos Tribunais Regionais, em processos de sua competência originária, no prazo de 8 (oito) dias, quer nos dissídios individuais, quer nos dissídios coletivos."
+    },
+    {
+        "id":  "lei-clt-897-a",
+        "diploma":  "CLT",
+        "artigo":  "Art. 897-A, caput — Embargos de Declaração na CLT",
+        "texto":  "Caberão embargos de declaração da sentença ou acórdão, no prazo de cinco dias, devendo seu julgamento ocorrer na primeira audiência ou sessão subseqüente a sua apresentação, registrado na certidão, admitido efeito modificativo da decisão nos casos de omissão e contradição no julgado e manifesto equívoco no exame dos pressupostos extrínsecos do recurso."
     }
 ]
