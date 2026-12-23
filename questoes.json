@@ -4278,6 +4278,156 @@
                                            ],
                           "correta":  3,
                           "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-sup-q01",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q01)",
+                          "enunciado":  "Texto CG1A1 (resumo): O capitalismo de vigilância é uma mutação do capitalismo da informação. As Big Techs usam TIC para expropriar a experiência humana, que se torna matéria-prima processada como dados comportamentais. O usuário cede gratuitamente suas informações ao concordar com termos de uso ou usar serviços gratuitos. A expansão das tecnologias digitais, o estouro da bolha da internet em 2000 e os ataques de 11 de setembro impulsionaram esse modelo, no qual a Google passou a vender dados criando um mercado de comportamentos futuros. Ao se generalizar, o capitalismo de vigilância capturou o efeito democratizador da Internet e passou a elaborar instrumentos para modificar e conformar os nossos comportamentos.\n\nCom relação às ideias do texto CG1A1, assinale a opção correta.",
+                          "alternativas":  [
+                                               "A) O capitalismo da informação, uma mutação do capitalismo de vigilância, aproveita os dados cedidos gratuitamente pelos usuários da Internet.",
+                                               "B) O sucesso do modelo de personalização de alguns produtos, no início dos anos 2000, se deu graças ao capitalismo de vigilância empreendido pelas startups.",
+                                               "C) Para o usuário das TIC, é vantagem ceder gratuitamente suas informações, uma vez que, assim, ele pode utilizar serviços gratuitos e circular tranquilamente em espaços onde as máquinas estão presentes.",
+                                               "D) O capitalismo de vigilância cria instrumentos para modificar e conformar os comportamentos dos usuários da Internet.",
+                                               "E) O capitalismo de vigilância possui efeito democratizador, uma vez que abre a todos o acesso à informação, por meio do aprofundamento da vida cotidiana."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-sup-q02",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q02)",
+                          "enunciado":  "Em cada uma das opções a seguir, é apresentada uma proposta de reescrita do seguinte trecho do texto CG1A1: “As Big Techs — seguidas por outras firmas, laboratórios e governos — usam tecnologias da informação e comunicação (TIC) para expropriar a experiência humana, que se torna matéria-prima processada e mercantilizada como dados comportamentais.” Assinale a opção cuja proposta de reescrita, além de estar gramaticalmente correta, preserva os sentidos originais do texto.",
+                          "alternativas":  [
+                                               "A) As Big Techs, seguidas de outras firmas, laboratórios e governos, usam tecnologias da informação e comunicação (TIC) para expropriar a experiência humana, que se torna matéria-prima processada e mercantilizada na forma de dados de comportamento.",
+                                               "B) As Big Techs, seguidas por outras firmas, laboratórios e governos — usam tecnologias da informação e comunicação (TIC) para reaproveitar a experiência humana, que se torna eventos processados e vendidos como dados comportamentais.",
+                                               "C) As Big Techs — acompanhadas por outras firmas, laboratórios e governos — usam tecnologias da informação e comunicação (TIC) para expropriar a experiência humana, que se tornam insumos processados e mercantilizados como dados comportamentais.",
+                                               "D) As Big Techs — seguidas por outras firmas, laboratórios e governos — usam tecnologias da informação e comunicação (TIC) para expropriar a experiência humana, que se tornam elementos processados e mercantilizados como dados comportamentais.",
+                                               "E) As Big Techs, bem como outras firmas, laboratórios e governos — aproveitam tecnologias da informação e comunicação (TIC) para recriar a experiência humana, que se torna matéria-prima processada e mercantilizada como dados comportamentais."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-sup-q03",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q03)",
+                          "enunciado":  "Considere os trechos do texto CG1A1:\n- 1º parágrafo, 3º período: “O usuário cede gratuitamente as suas informações ao concordar com termos de uso, utilizar serviços gratuitos ou, simplesmente, circular em espaços onde as máquinas estão presentes.”\n- 3º parágrafo, 3º período: “Para se prevenir contra novos ataques, as autoridades norte-americanas tornaram-se ávidas de programas de monitoramento dos usuários da Internet e se associaram às empresas de tecnologia.”\n- 4º parágrafo, 1º período: “Ao se generalizar na sociedade e se aprofundar na vida cotidiana, o capitalismo de vigilância capturou e desviou o efeito democratizador da Internet, que abrira a todos o acesso à informação.”\n\nNo que se refere aos aspectos linguísticos do texto CG1A1, assinale a opção correta.",
+                          "alternativas":  [
+                                               "A) A inserção do sinal indicativo de crase em “as suas informações” (terceiro período do primeiro parágrafo) manteria a correção gramatical e o sentido original do texto, uma vez que seu emprego é facultativo.",
+                                               "B) A flexão no plural da forma verbal “se associaram” (terceiro período do terceiro parágrafo) decorre da concordância com o sujeito “usuários da internet”, no mesmo período.",
+                                               "C) A oração “onde as máquinas estão presentes” (terceiro período do primeiro parágrafo) qualifica e restringe o termo “espaços”, no mesmo período.",
+                                               "D) A supressão de vírgula logo após “Internet” (primeiro período do quarto parágrafo) manteria o sentido original e a correção gramatical do texto.",
+                                               "E) No terceiro período do primeiro parágrafo, a vírgula empregada logo após “simplesmente” poderia ser retirada, sem prejuízo da coesão e da correção gramatical do texto, uma vez que, no contexto dado, seu uso é facultativo."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-sup-q04",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q04)",
+                          "enunciado":  "Considere os trechos do texto CG1A1:\n- 1º parágrafo, 1º período: “O capitalismo de vigilância é uma mutação do capitalismo da informação, o que nos coloca diante de um desafio civilizacional.”\n- 3º parágrafo, 2º período: “A primeira provocou a retração dos investimentos nas startups, o que levou a Google a explorar comercialmente os dados dos usuários de seus serviços.”\n- 4º parágrafo: “Ao se generalizar na sociedade e se aprofundar na vida cotidiana, o capitalismo de vigilância capturou e desviou o efeito democratizador da Internet, que abrira a todos o acesso à informação. Ele passou a elaborar instrumentos para modificar e conformar os nossos comportamentos.”\n\nCom referência à colocação e ao emprego dos pronomes no texto CG1A1, assinale a opção correta.",
+                          "alternativas":  [
+                                               "A) O pronome “Ele”, no início do segundo período do quarto parágrafo, funciona como elemento de coesão, uma vez que retoma a expressão “o efeito democratizador da Internet”, no período imediatamente anterior.",
+                                               "B) A próclise empregada em “nos coloca” (primeiro período do primeiro parágrafo) é opcional, de modo que o emprego da ênclise (coloca-nos) também seria correto.",
+                                               "C) O pronome “seus” (segundo período do terceiro parágrafo) funciona como elemento de coesão e retoma o termo “Google”, no mesmo período.",
+                                               "D) A correção gramatical do texto seria mantida se o vocábulo “que” (primeiro período do quarto parágrafo) fosse substituído por onde.",
+                                               "E) O pronome “nossos” em “nossos comportamentos” (segundo período do quarto parágrafo) tem valor demonstrativo."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-sup-q05",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q05)",
+                          "enunciado":  "No trecho “Outras circunstâncias foram ocasionais: o estouro da bolha da internet em 2000 e os ataques terroristas do 11 de setembro.” (primeiro período do terceiro parágrafo do texto CG1A1), o segmento “o estouro da bolha da internet em 2000 e os ataques terroristas do 11 de setembro” exerce a função de",
+                          "alternativas":  [
+                                               "A) objeto direto.",
+                                               "B) objeto indireto.",
+                                               "C) sujeito.",
+                                               "D) complemento nominal.",
+                                               "E) aposto."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-sup-q06",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q06)",
+                          "enunciado":  "No trecho “Para se prevenir contra novos ataques, as autoridades norte-americanas tornaram-se ávidas de programas de monitoramento dos usuários da Internet e se associaram às empresas de tecnologia.”, o termo “ávidas” poderia ser substituído, sem alterar o sentido e a correção gramatical do texto CG1A1, por",
+                          "alternativas":  [
+                                               "A) menosprezadas.",
+                                               "B) avarentas.",
+                                               "C) desejosas.",
+                                               "D) mesquinhas.",
+                                               "E) fadadas."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-reap-q03",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q03)",
+                          "enunciado":  "Considere o segundo parágrafo do texto CB1A1-I: “Embora essa nova realidade possa abrir grandes oportunidades, a transformação acelerada das ocupações gera também o risco de maior desigualdade.”\n\nAssinale a opção em que a proposta de reescrita apresentada preserva a correção gramatical e a coerência das ideias do segundo parágrafo do texto CB1A1-I.",
+                          "alternativas":  [
+                                               "A) Essa nova realidade pode abrir grandes oportunidades, entretanto a transformação acelerada das ocupações gera também o risco de aumento da desigualdade.",
+                                               "B) Essa nova realidade é a porta para grandes oportunidades, à despeito da transformação acelerada das ocupações que geram também o risco de maior desigualdade.",
+                                               "C) Ainda que essa nova realidade possa abrir grandes oportunidades, gerando também a transformação acelerada das ocupações e risco de maior desigualdade.",
+                                               "D) Ainda que hajam grandes oportunidades com essa nova realidade, a transformação acelerada das ocupações pode provocar o aumento da desigualdade.",
+                                               "E) Conquanto essa nova realidade pode abrir grandes oportunidades, é possível que a transformação acelerada das ocupações gerem também o risco de aumentar a desigualdade."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-reap-q04",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q04)",
+                          "enunciado":  "No trecho “O mundo tecnológico que emerge exige novas qualificações, ou mesmo novas alfabetizações, uma vez que as habilidades do século XXI estão em processo de redefinição radical (...)”, a oração “uma vez que as habilidades do século XXI estão em processo de redefinição radical” expressa circunstância de",
+                          "alternativas":  [
+                                               "A) tempo.",
+                                               "B) consequência.",
+                                               "C) proporcionalidade.",
+                                               "D) condição.",
+                                               "E) causa."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-reap-q05",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q05)",
+                          "enunciado":  "Considere os trechos do texto CB1A1-I:\n- “A 4.ª revolução industrial, marcada por avanços tecnológicos exponenciais, está produzindo uma transformação acelerada das ocupações (...)”\n- “O mundo tecnológico que emerge exige novas qualificações (...), o que reforça a importância de educação de qualidade (...) até o apoio às pequenas e médias empresas.”\n- “Entre as modalidades de programas para fomentar o emprego juvenil, as alianças público-privadas desempenham papel essencial (...)”\n\nEstariam mantidas a correção e a coerência das ideias do texto CB1A1-I caso se substituísse",
+                          "alternativas":  [
+                                               "A) o vocábulo “exponenciais” (primeiro período do primeiro parágrafo) por da maior importância.",
+                                               "B) a forma verbal “está” (primeiro período do primeiro parágrafo) por veem.",
+                                               "C) o segmento “o que reforça” (terceiro parágrafo) por onde intensifica.",
+                                               "D) o verbo “fomentar” (quarto parágrafo) por sucitar.",
+                                               "E) a expressão “às pequenas e médias empresas” (final do terceiro parágrafo) por à pequenos e médios empresários."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "cebraspe-trt8-2022-reap-q06",
+                          "disciplina":  "Português",
+                          "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q06)",
+                          "enunciado":  "Considere os trechos do texto CB1A1-I:\n- “A 4.ª revolução industrial, marcada por avanços tecnológicos exponenciais, está produzindo uma transformação acelerada das ocupações (...). A demanda por novas qualificações aumenta, e a obsolescência das existentes se acelera; além disso, muitas atividades rotineiras estão sujeitas à robotização (...)”\n- “O mundo tecnológico que emerge exige novas qualificações, ou mesmo novas alfabetizações, uma vez que as habilidades do século XXI estão em processo de redefinição radical, o que reforça a importância de educação de qualidade (...)”\n- “Entre as modalidades de programas para fomentar o emprego juvenil, as alianças público-privadas desempenham papel essencial (...)”\n\nNo que se refere ao emprego dos sinais de pontuação no texto CB1A1-I, assinale a opção correta.",
+                          "alternativas":  [
+                                               "A) A correção gramatical e os sentidos do texto seriam preservados se fosse eliminada a vírgula empregada logo após o termo “industrial” (primeiro período do primeiro parágrafo).",
+                                               "B) A vírgula empregada logo após a forma verbal “aumenta” (segundo período do primeiro parágrafo) tem a finalidade de separar orações cujos sujeitos são distintos.",
+                                               "C) A inserção de uma vírgula imediatamente após o vocábulo “público-privadas” (último parágrafo) manteria a correção gramatical e a coerência das ideias do texto.",
+                                               "D) A correção gramatical e a coerência das ideias do texto seriam mantidas caso fosse inserida uma vírgula imediatamente após a forma verbal “emerge” (início do terceiro parágrafo).",
+                                               "E) A substituição da vírgula empregada após o termo “radical” (terceiro parágrafo) por ponto final manteria a correção gramatical e os sentidos do texto, desde que feito o devido ajuste de minúscula para maiúscula no início do novo período."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
                       }
                   ],
     "informatica":  [
@@ -4455,6 +4605,156 @@
                                                  "C) III, apenas.",
                                                  "D) I e II, apenas.",
                                                  "E) II e III, apenas."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-sup-q12",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q12)",
+                            "enunciado":  "No LibreOffice Writer, para atribuir determinado padrão de tamanho e formato de título de itens ou seções de um documento, a opção disponível é",
+                            "alternativas":  [
+                                                 "A) Editar -\u003e Referência.",
+                                                 "B) Estilos -\u003e Título.",
+                                                 "C) Ferramentas -\u003e Estilos.",
+                                                 "D) Editar -\u003e Título.",
+                                                 "E) Formatar -\u003e Estilo de página padrão."
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-sup-q13",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q13)",
+                            "enunciado":  "No LibreOffice Writer, é possível aumentar ou diminuir a distância entre parágrafos ou entre as linhas do documento em edição por meio do menu",
+                            "alternativas":  [
+                                                 "A) Editar -\u003e Colar especial.",
+                                                 "B) Exibir -\u003e Limites do texto.",
+                                                 "C) Formatar disposição do texto.",
+                                                 "D) Inserir -\u003e Quebra de página.",
+                                                 "E) Formatar -\u003e Espaçamento."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-sup-q14",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q14)",
+                            "enunciado":  "No LibreOffice Calc, o assistente de funções é utilizado tanto para criar fórmulas na planilha quanto para verificar a construção da fórmula, identificadas, respectivamente, pelas guias",
+                            "alternativas":  [
+                                                 "A) Fórmula e Resultado.",
+                                                 "B) Soma e Argumento.",
+                                                 "C) Categoria e Matriz.",
+                                                 "D) Funções e Estrutura.",
+                                                 "E) Tipos de funções e Operadores."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-sup-q16",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q16)",
+                            "enunciado":  "Em uma pesquisa avançada utilizando-se o sítio Google, para se recuperar conteúdos que contenham exatamente o mesmo termo escrito na pesquisa, deve-se usar o operador",
+                            "alternativas":  [
+                                                 "A) intitle.",
+                                                 "B) * (asterisco).",
+                                                 "C) or.",
+                                                 "D) “ ” (aspas).",
+                                                 "E) related."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-sup-q17",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q17)",
+                            "enunciado":  "No Google Drive, um arquivo da área de armazenamento pode ser disponibilizado para outro usuário poder baixar, acessar ou editar por meio da opção",
+                            "alternativas":  [
+                                                 "A) Fazer uma cópia.",
+                                                 "B) Compartilhados comigo.",
+                                                 "C) Compartilhar.",
+                                                 "D) Disponível Offline.",
+                                                 "E) Fazer download."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-med-q12",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Médio) — CEBRASPE (Q12)",
+                            "enunciado":  "No LibreOffice Writer, para criar um novo documento a partir de alterações em um documento existente, mantendo-se a versão original do mesmo, usa-se a opção",
+                            "alternativas":  [
+                                                 "A) Fechar -\u003e Não salvar.",
+                                                 "B) Salvar.",
+                                                 "C) Salvar como modelo.",
+                                                 "D) Salvar como.",
+                                                 "E) Exportar diretamente como PDF."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-med-q13",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Médio) — CEBRASPE (Q13)",
+                            "enunciado":  "O LibreOffice Calc permite incluir, em tabelas, fórmulas para executar cálculos, retornar informações e manipular o conteúdo de outras células. Para realizar, por exemplo, operações de soma ou cálculo de média aritmética, as fórmulas são utilizadas com um conjunto de opções denominado",
+                            "alternativas":  [
+                                                 "A) funções.",
+                                                 "B) dados.",
+                                                 "C) caracteres especiais.",
+                                                 "D) campos.",
+                                                 "E) formato numérico."
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-med-q14",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Médio) — CEBRASPE (Q14)",
+                            "enunciado":  "No navegador da web Google Chrome, é possível ter acesso aos endereços das páginas visitadas pelo usuário, por data de visitação e por jornadas, via a opção",
+                            "alternativas":  [
+                                                 "A) Downloads.",
+                                                 "B) Limpar dados de navegação.",
+                                                 "C) Extensões.",
+                                                 "D) Histórico.",
+                                                 "E) Bookmarks."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-med-q15",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Médio) — CEBRASPE (Q15)",
+                            "enunciado":  "O Microsoft Edge é um navegador da Internet que, ao ser aberto, oferece um ambiente de consulta a conteúdos da Web. Esse ambiente é formado por",
+                            "alternativas":  [
+                                                 "A) janelas e guias.",
+                                                 "B) localizar na página.",
+                                                 "C) captura da web.",
+                                                 "D) ferramentas Microsoft Office.",
+                                                 "E) caixas de entrada."
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "cebraspe-trt8-2022-med-q16",
+                            "disciplina":  "Informática",
+                            "origem":  "TRT 8ª Região 2022 (Nível Médio) — CEBRASPE (Q16)",
+                            "enunciado":  "Para participar de uma reunião no Google Meet, um usuário convidado recebe um link de acesso à reunião. Para entrar na reunião, o usuário deverá acionar a opção",
+                            "alternativas":  [
+                                                 "A) Aplicar efeitos visuais.",
+                                                 "B) Ativar legendas.",
+                                                 "C) Ativar câmera.",
+                                                 "D) Pedir para participar.",
+                                                 "E) Ativar microfone."
                                              ],
                             "correta":  3,
                             "explicacao":  "Gabarito oficial definitivo: letra D."
@@ -4638,6 +4938,156 @@
                                      ],
                     "correta":  1,
                     "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-sup-q07",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q07)",
+                    "enunciado":  "Três analistas do Poder Judiciário — Ângela, Bianca e Cláudia —, com especialidades diferentes — contabilidade, medicina do trabalho e psicologia — e tempos de experiência diferentes — 12 anos, 15 anos e 20 anos —, foram designadas para emitir parecer técnico sobre um processo trabalhista. Cláudia não é a psicóloga e tem 12 anos de experiência, a contadora tem 20 anos de experiência e a psicóloga não é Bianca. Considerando-se essa situação hipotética, é correto afirmar que",
+                    "alternativas":  [
+                                         "A) a médica do trabalho tem mais de 14 anos de experiência.",
+                                         "B) Cláudia é a médica do trabalho.",
+                                         "C) Bianca tem menos de 16 anos de experiência.",
+                                         "D) Ângela é a contadora.",
+                                         "E) a psicóloga tem mais de 17 anos de experiência."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-sup-q08",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q08)",
+                    "enunciado":  "Considere os conectivos lógicos usuais (Conjunção: ^; Disjunção: v; Negação: ~; Condicional: =\u003e; Bicondicional: \u003c=\u003e) e assuma que as letras maiúsculas representem proposições lógicas. Considere, ainda, o texto a seguir: O direito do trabalho e a justiça social são os pilares de uma organização de trabalho mais justa e igualitária, e, por essa razão, o currículo do ensino médio inclui disciplinas sobre cidadania, direitos humanos e empreendedorismo consciente. Tendo em vista essas informações, o texto precedente pode ser expresso corretamente pela proposição lógica",
+                    "alternativas":  [
+                                         "A) P.",
+                                         "B) P ^ Q.",
+                                         "C) P =\u003e Q.",
+                                         "D) (P ^ Q) =\u003e (R ^ S ^ T).",
+                                         "E) (P ^ Q) =\u003e R."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-sup-q09",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q09)",
+                    "enunciado":  "Considere que as primeiras três colunas da tabela-verdade da proposição lógica P \u003c=\u003e (Q ^ R) sejam dadas na ordem padrão: (V,V,V), (V,V,F), (V,F,V), (V,F,F), (F,V,V), (F,V,F), (F,F,V), (F,F,F). Assinale a opção que apresenta a sequência de valores V ou F da última coluna da tabela-verdade apresentada.",
+                    "alternativas":  [
+                                         "A) V V V V V F V V",
+                                         "B) V F F F F V V V",
+                                         "C) V V V V F F F V",
+                                         "D) V V V F V F V F",
+                                         "E) V V F V V F V F"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-sup-q10",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q10)",
+                    "enunciado":  "Como os processos jurídicos são costumeiramente compostos de centenas de páginas e estudos indicam que mudar levemente a tonalidade das páginas pode facilitar a leitura, tomou-se uma decisão de que todo processo de determinado órgão será organizado de modo que as primeiras 25 páginas tenham fundo branco, as 20 seguintes tenham fundo bege, as 15 seguintes tenham fundo verde claro, com o referido procedimento sendo repetido de modo que as 25 páginas seguintes tenham fundo branco e assim sucessivamente. Se um processo de 400 páginas já tiver sido organizado conforme esse procedimento,",
+                    "alternativas":  [
+                                         "A) a página 67 terá ficado com fundo bege e a página 97 terá ficado com fundo branco.",
+                                         "B) a página 117 terá ficado com fundo verde claro e a página 142 terá ficado com fundo bege.",
+                                         "C) a página 330 terá ficado fundo verde claro e a página 390 terá ficado fundo bege.",
+                                         "D) a página 156 terá ficado fundo bege e a página 230 terá ficado fundo verde claro.",
+                                         "E) a página 280 terá ficado com fundo branco e a página 317 terá ficado com fundo verde claro."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-sup-q11",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Nível Superior) — CEBRASPE (Q11)",
+                    "enunciado":  "O Pará é um estado brasileiro onde há muitas festas, muitas danças e muitos ritmos populares. Ritmos famosos, como o carimbó, a lambada, a guitarrada, o calypso, o brega e o tecno-brega paraenses, fazem a alegria dos locais e dos turistas que visitam essa região. Uma pesquisa feita com vários grupos musicais que atuam nas grandes cidades do Pará revelou que, entre esses grupos musicais, 326 tocavam carimbó, 182 não tocavam lambada, 190 tocavam esses dois estilos de música e 148 tocavam apenas um desses dois estilos de música. Tendo em vista essas informações, é correto afirmar que o número de grupos musicais que participaram dessa pesquisa está entre",
+                    "alternativas":  [
+                                         "A) 200 e 260.",
+                                         "B) 260 e 320.",
+                                         "C) 320 e 380.",
+                                         "D) 380 e 440.",
+                                         "E) 440 e 500."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-reap-q07",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q07)",
+                    "enunciado":  "Entre seis técnicos judiciários de determinado tribunal, três serão escolhidos para compor uma comissão e os outros três serão designados como suplentes. Nessa situação hipotética, considerando-se que os seis técnicos judiciários sejam igualmente capazes, a quantidade de maneiras em que a distribuição dos técnicos poderá ser feita é igual a",
+                    "alternativas":  [
+                                         "A) 18.",
+                                         "B) 20.",
+                                         "C) 216.",
+                                         "D) 720.",
+                                         "E) 729."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-reap-q08",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q08)",
+                    "enunciado":  "Ao classificar 80 processos a fim de distribuí-los às áreas competentes para tratamento, um técnico judiciário verificou que, devido aos diversos critérios de classificação, 45 dos processos poderiam ser distribuídos ao setor A, 55 ao setor B e 15 a nenhum desses dois setores. Na situação hipotética precedente, a quantidade de processos que poderiam ser distribuídos a qualquer um dos setores A ou B é igual a",
+                    "alternativas":  [
+                                         "A) 10.",
+                                         "B) 30.",
+                                         "C) 35.",
+                                         "D) 40.",
+                                         "E) 65."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-reap-q09",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q09)",
+                    "enunciado":  "Considere-se a seguinte proposição P: “O juiz atendeu ao pedido do promotor e determinou a suspensão do porte de arma do suspeito.” A quantidade de linhas da tabela-verdade associada à proposição P é igual a",
+                    "alternativas":  [
+                                         "A) 32.",
+                                         "B) 16.",
+                                         "C) 8.",
+                                         "D) 2.",
+                                         "E) 4."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-reap-q10",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q10)",
+                    "enunciado":  "Considere-se a seguinte proposição P: “O juiz atendeu ao pedido do promotor e determinou a suspensão do porte de arma do suspeito.” Assinale a opção que indica corretamente a negação da proposição P.",
+                    "alternativas":  [
+                                         "A) O juiz não atendeu ao pedido do promotor ou não determinou a suspensão do porte de arma do suspeito.",
+                                         "B) O juiz atendeu ao pedido do promotor, mas não determinou a suspensão do porte de arma do suspeito.",
+                                         "C) Ou o juiz não atendeu ao pedido do promotor ou não determinou a suspensão do porte de arma do suspeito.",
+                                         "D) O juiz não atendeu ao pedido do promotor, mas determinou a suspensão do porte de arma do suspeito.",
+                                         "E) O juiz não atendeu ao pedido do promotor e não determinou a suspensão do porte de arma do suspeito."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "cebraspe-trt8-2022-reap-q11",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT 8ª Região 2022 (Reaplicação — Téc. Jud.) — CEBRASPE (Q11)",
+                    "enunciado":  "Considere-se a seguinte proposição P: “O juiz atendeu ao pedido do promotor e determinou a suspensão do porte de arma do suspeito.” Assinale a opção que, sob o ponto de vista da lógica sentencial, apresenta uma proposição equivalente à proposição P.",
+                    "alternativas":  [
+                                         "A) O juiz não só atendeu ao pedido do promotor, como também determinou a suspensão do porte de arma do suspeito.",
+                                         "B) Se o juiz atendeu ao pedido do promotor, então determinou a suspensão do porte de arma do suspeito.",
+                                         "C) Ou o juiz atendeu ao pedido do promotor ou determinou a suspensão do porte de arma do suspeito.",
+                                         "D) O juiz atendeu ao pedido do promotor se, e somente se, determinou a suspensão do porte de arma do suspeito.",
+                                         "E) Se o juiz não determinou a suspensão do porte de arma do suspeito, então não atendeu ao pedido do promotor."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
                 }
             ]
 }
