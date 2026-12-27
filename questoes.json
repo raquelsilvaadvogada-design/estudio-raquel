@@ -7503,6 +7503,156 @@
                                            ],
                           "correta":  1,
                           "explicacao":  "Gabarito oficial definitivo: letra B."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q01",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q01)",
+                          "enunciado":  "\"Mas a prática teve uma consequência terrível: os descendentes ficaram mais e mais parecidos geneticamente [...]\" (Texto 1, 3º parágrafo)\n\nManuais de estilo tendem a desaconselhar a repetição de palavras, sob a alegação de que isso prejudicaria a eufonia do texto.\n\nNa passagem acima, porém, a repetição do advérbio \"mais\" desempenha a função de indicar:",
+                          "alternativas":  [
+                                               "A) ressalva;",
+                                               "B) intensidade;",
+                                               "C) progressividade;",
+                                               "D) impessoalidade;",
+                                               "E) desfavorecimento."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q03",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q03)",
+                          "enunciado":  "No texto \"A bananeira está em perigo. Conheça as soluções.\", predomina a função referencial, na qual o enunciador é invisibilizado e o conteúdo (ou referente) é colocado em foco.\nApesar disso, há passagens em que se pode constatar a presença da função emotiva, na qual o enunciador ganha proeminência na construção do discurso.\n\nA única alternativa em que o elemento destacado NÃO é uma marca de função emotiva é:",
+                          "alternativas":  [
+                                               "A) \"A United Fruit, obviamente, não gostou.\" (14º parágrafo);",
+                                               "B) \"Mas a prática teve uma consequência terrível: [...]\" (3º parágrafo);",
+                                               "C) \"E voilà: desenvolveram bananeiras que produzem frutos sem sementes.\" (8º parágrafo);",
+                                               "D) \"O apelido veio da aparência dele, que tinha o rosto estranhamente deformado.\" (1º parágrafo);",
+                                               "E) \"Nasce uma nova bananeira – que, eis o problema, é geneticamente idêntica à anterior\" (5º parágrafo)."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q07",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q07)",
+                          "enunciado":  "\"Mas também tem um ponto fraco: as bananeiras são geneticamente idênticas, clones umas das outras.\" (Texto 1, linha fina, situada abaixo do título)\n\nNessa passagem, os dois-pontos introduzem uma especificação.\nDentre os usos abaixo, o único em que os dois-pontos NÃO introduzem uma especificação, e sim uma explicação, é:",
+                          "alternativas":  [
+                                               "A) \"E já existe um: o Fusarium oxysporum.\" (6º parágrafo);",
+                                               "B) \"Mas a prática teve uma consequência terrível: os descendentes ficaram mais e mais parecidos geneticamente [...]\" (3º parágrafo);",
+                                               "C) \"Isso porque os papuásios descobriram um método curioso para reproduzir a planta: bastava cortar e replantar um pedaço dela.\" (9º parágrafo);",
+                                               "D) \"Após a infecção, o solo fica contaminado por mais de 30 anos, e não há nada a fazer: o F. oxysporum é imune a todos os agrotóxicos.\" (7º parágrafo);",
+                                               "E) \"E também significa que a planta se reproduz de forma assexuada: o agricultor simplesmente corta um pedaço dela e enterra em outro lugar.\" (4º parágrafo)."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q08",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q08)",
+                          "enunciado":  "A conjunção \"e\" apresenta, primariamente, valor aditivo. Dentre as alternativas abaixo, o único caso em que ela exibe, adicionalmente, valor conclusivo é:",
+                          "alternativas":  [
+                                               "A) \"Trata-se de uma planta robusta e viçosa [...]\" (2º parágrafo);",
+                                               "B) \"E já existe um: o Fusarium oxysporum.\" (6º parágrafo);",
+                                               "C) \"[...] o agricultor simplesmente corta um pedaço dela e enterra em outro lugar.\" (4º parágrafo);",
+                                               "D) \"Após a infecção, o solo fica contaminado por mais de 30 anos, e não há nada a fazer [...]\" (7º parágrafo);",
+                                               "E) \"As tropas de Castillo invadiram o país em 18 de junho de 1954, o Exército não reagiu – e, nove dias depois, o presidente Guzmán acabou forçado a renunciar\" (16º parágrafo)."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q09",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q09)",
+                          "enunciado":  "Dentre as alternativas abaixo, o único caso em que o significado do elemento destacado (\"Mas\", \"de forma assexuada\", \"como\", \"por isso\" e \"à medida que\", respectivamente) foi identificado INCORRETAMENTE é:",
+                          "alternativas":  [
+                                               "A) \"Mas a prática teve uma consequência terrível: [...]\" (3º parágrafo) – oposição;",
+                                               "B) \"E também significa que a planta se reproduz de forma assexuada\" (4º parágrafo) – modo;",
+                                               "C) \"Ela não tem, como Carlos II não teve, um pai e uma mãe com genes bem diferentes [...]\" (5º parágrafo) – comparação;",
+                                               "D) \"As bananeiras são clones – por isso, um único patógeno pode exterminá-las todas.\" (5º parágrafo) – conclusão;",
+                                               "E) \"Os séculos se passaram, e, à medida que as rotas comerciais foram se espalhando pelo mundo, o mesmo aconteceu com a banana.\" (10º parágrafo) – finalidade."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q11",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q11)",
+                          "enunciado":  "Nas alternativas abaixo, vemos, à esquerda, uma passagem do texto 1 e, à direita, essa mesma passagem reescrita com o acréscimo ou supressão de pelo menos uma vírgula.\nO único caso em que essa alteração NÃO produz mudança substancial de significado NEM acarreta erro gramatical é:",
+                          "alternativas":  [
+                                               "A) \"O apelido veio da aparência dele, que tinha o rosto estranhamente deformado [...]\" (1º parágrafo) -\u003e O apelido veio da aparência dele, que tinha o rosto, estranhamente, deformado;",
+                                               "B) \"Carlos II, rei da Espanha entre 1665 e 1700, também era conhecido como Carlos, o Enfeitiçado.\" (1º parágrafo) -\u003e Carlos II, rei da Espanha entre 1665 e 1700, também era conhecido como Carlos o Enfeitiçado;",
+                                               "C) \"Carlos II, rei da Espanha entre 1665 e 1700, também era conhecido como Carlos, o Enfeitiçado.\" (1º parágrafo) -\u003e Carlos II rei da Espanha entre 1665 e 1700 também era conhecido como Carlos, o Enfeitiçado;",
+                                               "D) \"[...] os descendentes ficaram mais e mais parecidos geneticamente, e foram acumulando mutações causadoras de doenças\" (3º parágrafo) -\u003e Os descendentes ficaram mais e mais parecidos geneticamente e foram acumulando mutações causadoras de doenças;",
+                                               "E) \"A bananeira domesticada, cujas frutas nós comemos, não tem sementes.\" (4º parágrafo) -\u003e A bananeira domesticada cujas frutas nós comemos não tem sementes."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q12",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q12)",
+                          "enunciado":  "\"A bananeira domesticada, cujas frutas nós comemos, não tem sementes. Isso a torna muito mais agradável de consumir.\" (4º parágrafo)\n\nA reescritura dessa passagem que NÃO gera erro gramatical é:",
+                          "alternativas":  [
+                                               "A) A bananeira domesticada, cujas frutas nós comemos, não tem sementes. Isso torna-a muito mais agradável de consumir;",
+                                               "B) A bananeira domesticada, cujas frutas nós comemos, não tem sementes. Isso lhe torna muito mais agradável de consumir;",
+                                               "C) A bananeira domesticada, que as frutas nós comemos, não tem sementes. Isso a torna muito mais agradável de consumir;",
+                                               "D) A bananeira domesticada, cujo as frutas nós comemos, não tem sementes. Isso a torna muito mais agradável de consumir;",
+                                               "E) A bananeira domesticada, de cujas frutas nós nos aproveitamos, não tem sementes. Isso a torna muito mais agradável de consumir."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q13",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q13)",
+                          "enunciado":  "\"Mas também tem um ponto fraco: as bananeiras são geneticamente idênticas, clones umas das outras. Isso significa que uma doença poderia arrasar a produção mundial. Entenda o que ameaça a banana – e a corrida para tentar salvá-la.\" (linha fina, situada abaixo do título)\n\nNas alternativas a seguir, há versões modificadas dos três períodos que compõem a passagem acima. A única modificação que acarreta erro quanto ao uso do acento grave é:",
+                          "alternativas":  [
+                                               "A) Mas também tem um ponto fraco: as bananeiras são geneticamente idênticas umas às outras;",
+                                               "B) Isso leva à conclusão de que uma doença poderia arrasar a produção mundial;",
+                                               "C) Isso significa que uma doença poderia causar prejuízos à produção mundial;",
+                                               "D) Entenda o que ameaça a banana – e o esforço para que se chegue à uma maneira de salvá-la;",
+                                               "E) Entenda o que traz ameaças à banana – e a corrida para tentar salvá-la."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q14",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q14)",
+                          "enunciado":  "Nas alternativas abaixo, vemos, à esquerda, uma passagem do texto 1 e, à direita, essa mesma passagem reescrita com uma modificação.\nO único caso em que essa modificação NÃO produz erro quanto à flexão ou grafia de uma forma verbal é:",
+                          "alternativas":  [
+                                               "A) \"Trata-se de uma planta robusta e viçosa, que cresce rápido e dá muitos frutos: [...]\" (2º parágrafo) -\u003e Tratam-se de plantas robustas e viçosas, que crescem rápido e dão muitos frutos;",
+                                               "B) \"A bananeira domesticada, cujas frutas nós comemos, não tem sementes.\" (4º parágrafo) -\u003e As bananeiras domesticadas, cujas frutas nós comemos, não tem sementes;",
+                                               "C) \"A bananeira domesticada, cujas frutas nós comemos, não tem sementes.\" (4º parágrafo) -\u003e A bananeira domesticada, cujas frutas nós comemos, não possue sementes;",
+                                               "D) \"A bananeira domesticada, cujas frutas nós comemos, não tem sementes.\" (4º parágrafo) -\u003e Na bananeira domesticada, cujas frutas nós comemos, não há sementes;",
+                                               "E) \"E voilà: desenvolveram bananeiras que produzem frutos sem sementes\" (8º parágrafo) -\u003e E voilà: desenvolveu-se bananeiras que produzem frutos sem sementes."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tjms-2024-af-q15",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-MS 2024 (Analista Judiciário - Área Fim) — FGV (Q15)",
+                          "enunciado":  "\"A operação, de codinome PBSuccess, foi organizada pela CIA – que armou, financiou e treinou 480 homens [...] e também organizou um bloqueio naval.\" (15º parágrafo)\n\nA única reescritura do período acima que preserva todas as relações de significado da passagem original é:",
+                          "alternativas":  [
+                                               "A) A operação, de codinome PBSuccess, foi organizada pela CIA – que, além de armar, financiar e treinar 480 homens, ainda organizou um bloqueio naval;",
+                                               "B) A operação, de codinome PBSuccess, foi organizada pela CIA – que armou, a fim de financiar e treinar, 480 homens, e também organizou um bloqueio naval;",
+                                               "C) A operação, à medida que ficou conhecida como PBSuccess, foi organizada pela CIA – a qual armou, financiou e treinou 480 homens e, por conseguinte, organizou um bloqueio naval;",
+                                               "D) A operação, que ficou conhecida como PBSuccess, foi organizada pela CIA, a qual armou, financiou e treinou 480 homens, embora tenha organizado um bloqueio naval;",
+                                               "E) A operação, que teve como codinome PBSuccess, foi organizada pela CIA – que, no entanto, armou, financiou e treinou 480 homens e também organizou um bloqueio naval."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
                       }
                   ],
     "informatica":  [
@@ -7983,6 +8133,156 @@
                                              ],
                             "correta":  4,
                             "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-mprj-2025-proc-q36",
+                            "disciplina":  "Informática",
+                            "origem":  "MPRJ 2025 (Analista do Ministério Público - Área Processual) — FGV (Q36)",
+                            "enunciado":  "Muitos documentos possuem conteúdos sensíveis e só devem ser acessados por pessoas autorizadas, sendo possível implementar uma senha para acesso de leitura e ou manipulação.\nCom relação aos caminhos de criação de senhas para proteção dos documentos no Word, analise os itens a seguir\nI. selecionar o comando \"restringir edição com senha\" do menu arquivos \u003e informações \u003e proteger documento.\nII. selecionar o botão \"adicionar assinatura digital com senha\" do menu proteger \u003e informações \u003e proteger documento.\nIII. selecionar a opção \"criptografar com senha\" do menu arquivo \u003e informações \u003e proteger documento.\nEstá correto o que se afirmar em:",
+                            "alternativas":  [
+                                                 "A) I e II, apenas.",
+                                                 "B) I e III, apenas.",
+                                                 "C) II e III, apenas.",
+                                                 "D) II, apenas.",
+                                                 "E) III, apenas."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-mprj-2025-proc-q37",
+                            "disciplina":  "Informática",
+                            "origem":  "MPRJ 2025 (Analista do Ministério Público - Área Processual) — FGV (Q37)",
+                            "enunciado":  "Para uma navegação segura na internet o usuário deve tomar alguns cuidados específicos contra ameaças virtuais.\nO método mais seguro para evitar um ataque do tipo phishing através de um e-mail é",
+                            "alternativas":  [
+                                                 "A) abrir todos os anexos de desconhecidos do e-mail para validar as informações.",
+                                                 "B) responder prontamente os e-mails dos solicitantes.",
+                                                 "C) acessar o site indicado no e-mail digitando o endereço diretamente no navegador.",
+                                                 "D) não denunciar mensagens e anúncios suspeitos para os times de segurança da informação.",
+                                                 "E) ler todos os códigos QR no corpo do e-mail e apagar os anexos do e-mail."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "fgv-mprj-2025-proc-q38",
+                            "disciplina":  "Informática",
+                            "origem":  "MPRJ 2025 (Analista do Ministério Público - Área Processual) — FGV (Q38)",
+                            "enunciado":  "Para utilizar a internet é necessário utilizar conexões entre computadores ligados em rede, com isso se estabelece o tráfego de pacotes. Com relação às conexões e tráfego, analise os itens a seguir\nI. A velocidade de download se refere à rapidez com que um arquivo pode ser baixado de um serviço na Internet para um computador, sendo, em geral, maior a que a velocidade de upload.\nII. As velocidades máximas de upload e de download sempre são iguais, ambas são medidas em bits por segundo e podem variar ao longo do dia.\nIII. A velocidade de upload se refere à rapidez com que um arquivo pode ser recebido por um serviço na Internet, sendo, em geral, igual a velocidade de download.\nEstá correto o que se afirmar em:",
+                            "alternativas":  [
+                                                 "A) II e III, apenas.",
+                                                 "B) I e III, apenas.",
+                                                 "C) III, apenas.",
+                                                 "D) II, apenas.",
+                                                 "E) I, apenas."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-mprj-2025-proc-q39",
+                            "disciplina":  "Informática",
+                            "origem":  "MPRJ 2025 (Analista do Ministério Público - Área Processual) — FGV (Q39)",
+                            "enunciado":  "Jonas está utilizando um programa que apresentou um mal funcionamento no sistema operacional Windows 11. Ele foi informado pela equipe técnica da procuradoria que deveria utilizar o gestor de tarefas e finalizar a tarefa.\nA tecla de atalho de teclado que Jonas deve utilizar para ter acesso ao gestor de trabalho é.",
+                            "alternativas":  [
+                                                 "A) Ctrl+Shift+ESC",
+                                                 "B) Ctrl+Shift+DEL",
+                                                 "C) Ctrl+Alt+ENTER",
+                                                 "D) Ctrl+Shift+F8",
+                                                 "E) Ctrl+Alt+A"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "fgv-mprj-2025-proc-q40",
+                            "disciplina":  "Informática",
+                            "origem":  "MPRJ 2025 (Analista do Ministério Público - Área Processual) — FGV (Q40)",
+                            "enunciado":  "O programa Excel suporta diversos formatos específicos de leitura de planilhas.\nAs extensões suportadas pelo programa para leituras de pastas de trabalho binário e links simbólicos, são respectivamente",
+                            "alternativas":  [
+                                                 "A) .xltx e .csv",
+                                                 "B) .xlst e .lkb",
+                                                 "C) .xla e .bin",
+                                                 "D) .xlsb e .slk",
+                                                 "E) .xlb e .ods"
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-tjrs-2025-aj-q33",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q33)",
+                            "enunciado":  "Considere que existem desktops com diferentes versões do Windows 10 no TJRS, e que a Microsoft encerrará o suporte a esse sistema operacional em outubro de 2025. A analista Paula foi encarregada de verificar quantos desktops estão com a versão do Windows 10 na sua repartição. Dentre as diversas formas de identificar a versão, ela optou pelo uso de comandos digitados diretamente na interface da ferramenta Windows PowerShell.\nAssinale a opção que indica um comando incorreto.",
+                            "alternativas":  [
+                                                 "A) Winver.",
+                                                 "B) Sysinfo.",
+                                                 "C) Msinfo32.",
+                                                 "D) Slmgr /dlv.",
+                                                 "E) Systeminfo."
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "fgv-tjrs-2025-aj-q36",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q36)",
+                            "enunciado":  "Josafá e Josias utilizam OneDrive no Microsoft 365 para melhorar o desempenho das atividades diárias no TJ-RS. Com o objetivo de treinar os colegas da repartição, eles decidiram estudar a documentação oficial do produto.\nDiante desse cenário, analise as afirmativas a seguir.\nI. O recurso Arquivos sob Demanda do OneDrive permite que Josafá e Josias visualizem, pesquisem e interajam com os arquivos armazenados no OneDrive a partir do Windows Explorer, sem a necessidade de transferi-los integralmente para os seus dispositivos.\nII. O OneDrive se integra ao Microsoft Outlook, permitindo o compartilhamento fácil de arquivos armazenados na nuvem como se fossem anexos de e-mail. Esse recurso fornece uma experiência familiar de compartilhamento para o usuário, ao mesmo tempo que centraliza o armazenamento dos anexos no OneDrive.\nIII. O recurso Restauração de Arquivos do OneDrive permite que Josafá e Josias restaurem arquivos a partir de qualquer ponto dos últimos 30 dias. Para selecionar o tempo de recuperação desejado, o OneDrive exibe um histograma de atividades, facilitando a identificação de qual tempo recuperado atende às suas necessidades.\nEstá correto o que se afirma em",
+                            "alternativas":  [
+                                                 "A) II, apenas.",
+                                                 "B) III, apenas.",
+                                                 "C) I e II, apenas.",
+                                                 "D) II e III, apenas.",
+                                                 "E) I, II e III."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-tjrs-2025-aj-q37",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q37)",
+                            "enunciado":  "Fábio, um analista de suporte, precisa configurar os clientes de uma rede local do TJ-RS com o serviço de rede, que automatiza a atribuição de endereços IP e demais informações de configuração dos dispositivos conectados.\nO serviço a ser configurado se denomina",
+                            "alternativas":  [
+                                                 "A) VPN.",
+                                                 "B) DNS.",
+                                                 "C) IPv6.",
+                                                 "D) DHCP.",
+                                                 "E) IPSEC."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-tjrs-2025-aj-q39",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q39)",
+                            "enunciado":  "Elton reconhece que há riscos associados à execução automática de vírus presentes em macros ocultas em planilhas do Excel, provenientes de fontes externas. No entanto, sua estação de trabalho no TJ-RS está protegida, com antivírus e antimalware atualizados e o Microsoft Defender ativado. Diante disso, Elton precisa alterar as configurações de macro na \"Central de Confiabilidade\" do Excel 365, para habilitar a execução de macros VBA.\nConsiderando esse contexto, leia a sequência de ações que Elton deve realizar e que estão listadas a seguir.\nI. Selecionar a guia \"Arquivo\" e escolher \"Opções\".\nII. Na janela \"Opções do Excel\", selecionar \"Ativar Copitot\" e clicar no botão \"Configurações da Central de Confiança...\".\nIII. Na janela \"Central de Confiança\", selecionar a opção \"Gerenciador de Segurança de Scripts e Macros\" e Selecionar a opção \"Habilitar Macros VBA (não recomendado; código potencialmente perigoso pode ser executado\"), clicar no botão \"Confirmar\" e, por fim, em \"Salvar\".\nAs ações estão descritas corretamente em",
+                            "alternativas":  [
+                                                 "A) I, apenas.",
+                                                 "B) II, apenas.",
+                                                 "C) III, apenas.",
+                                                 "D) I e II, apenas.",
+                                                 "E) II e III, apenas."
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "fgv-tjrs-2025-aj-q42",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q42)",
+                            "enunciado":  "Otávio trabalha em uma organização pouco atenta às ameaças virtuais. Recentemente, a empresa foi vítima de um malware que, de maneira furtiva, infectou seus sistemas, bloqueou e criptografou dados, tornando-os inutilizáveis. Em termos gerais, os cibercriminosos sequestraram essas informações e exigiram um resgate em criptomoedas para desbloqueá-las.\nO malware descrito é conhecido como",
+                            "alternativas":  [
+                                                 "A) whaling.",
+                                                 "B) phishing.",
+                                                 "C) ransomware.",
+                                                 "D) engenharia social.",
+                                                 "E) negação de serviço."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
                         }
                     ],
     "rlm":  [
@@ -8463,6 +8763,156 @@
                                      ],
                     "correta":  0,
                     "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q29",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q29)",
+                    "enunciado":  "Em lógica, quantificadores são operadores que definem o alcance de uma proposição em relação a um domínio. O quantificador universal (∀) indica que a propriedade se aplica a todos os elementos do domínio, enquanto o quantificador existencial (∃) afirma que há pelo menos um elemento no domínio que satisfaz a propriedade.\nCom base nisso, assinale a sentença que pode ser expressa por meio de um quantificador universal.",
+                    "alternativas":  [
+                                         "A) Há leis que entraram em vigor no ano de 2002.",
+                                         "B) Todo juiz deve fundamentar suas decisões.",
+                                         "C) Existe uma norma suprema no ordenamento jurídico.",
+                                         "D) Em certos casos, a lei penal retroage para beneficiar o réu.",
+                                         "E) Algumas normas constitucionais têm aplicação imediata."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q30",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q30)",
+                    "enunciado":  "Com base no conceito lógico clássico de proposição, analise os itens a seguir.\nI. Todo réu tem direito à ampla defesa e ao contraditório?\nII. Apresente os documentos solicitados no prazo legal!\nIII. Testemunhas podem ser ouvidas sem a presença do juiz.\n\nÉ proposição o que se indica em",
+                    "alternativas":  [
+                                         "A) I, II e III.",
+                                         "B) I e II, apenas.",
+                                         "C) I e III, apenas.",
+                                         "D) II e III, apenas.",
+                                         "E) III, apenas."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q32",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q32)",
+                    "enunciado":  "Considere a seguinte situação:\nUm advogado informa ao seu cliente que seguirá defendendo seu caso se, e somente se, ele se comprometer a seguir à risca as suas orientações.\nSe representarmos essa situação por meio das proposições lógicas \"o advogado defende o cliente\" e \"o cliente segue as orientações\", o conectivo lógico que descreve corretamente a relação entre elas é o de",
+                    "alternativas":  [
+                                         "A) negação.",
+                                         "B) condicionalidade.",
+                                         "C) disjunção.",
+                                         "D) bicondicionalidade.",
+                                         "E) conjunção."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q36",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q36)",
+                    "enunciado":  "Considere o raciocínio a seguir.\nSe um contrato é válido, então está assinado pelas duas partes; o contrato não está assinado pelas duas partes; logo, o contrato não é válido.\nCom base na análise do raciocínio, assinale a opção em que ele está classificado corretamente do ponto de vista lógico.",
+                    "alternativas":  [
+                                         "A) Trata-se de um argumento dedutivo, porque a conclusão parece verdadeira dadas as premissas apresentadas, o que garante sua validade e veracidade.",
+                                         "B) Trata-se de um raciocínio analógico, em que a ausência das assinaturas é interpretada como uma diferença relevante em relação a outros documentos que costumam ser oficiais.",
+                                         "C) Trata-se de um raciocínio baseado nas normas e costumes do meio jurídico, em que a falta de assinatura é usada como critério prático para declarar a invalidez do contrato.",
+                                         "D) Trata-se de uma inferência abdutiva, em que a ausência das assinaturas é tomada como a explicação mais provável para a não oficialidade do documento.",
+                                         "E) Trata-se de um argumento dedutivo em que a ausência da assinatura pelas duas partes permite concluir, com base na estrutura lógica, que o contrato não é válido."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q37",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q37)",
+                    "enunciado":  "Considere a seguinte proposição lógica:\n\"Se José é alto, então Maria é alta ou Pedro é alto.\"\nSabendo que essa proposição é falsa, é correto concluir que",
+                    "alternativas":  [
+                                         "A) José é alto, Maria é alta, Pedro é alto.",
+                                         "B) José é alto, Maria não é alta, Pedro é alto.",
+                                         "C) José é alto, Maria não é alta, Pedro não é alto.",
+                                         "D) José não é alto, Maria não é alta, Pedro é alto.",
+                                         "E) José não é alto, Maria não é alta, Pedro não é alto."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q38",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q38)",
+                    "enunciado":  "Considere a sentença:\n\"Se Márcia é gaúcha, então é torcedora do Grêmio ou torcedora do Internacional\".\nAssinale a opção que indica uma sentença logicamente equivalente a essa.",
+                    "alternativas":  [
+                                         "A) Se Márcia não é gaúcha, então não é torcedora do Grêmio nem do Internacional.",
+                                         "B) Se Márcia não é torcedora do Grêmio, então não é gaúcha ou é torcedora do Internacional.",
+                                         "C) Se Márcia não é torcedora do Grêmio, então não é gaúcha nem é torcedora do Internacional.",
+                                         "D) Se Márcia não é torcedora do Internacional, então não é gaúcha nem é torcedora do Grêmio.",
+                                         "E) Se Márcia não é torcedora do Grêmio ou não é torcedora do Internacional, então não é gaúcha."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q41",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q41)",
+                    "enunciado":  "Considere as seguintes premissas:\n• Se Ramiro gosta de chimarrão ou de churrasco, então ele não gosta de alface;\n• Se Ramiro gosta de alface ou de chimarrão, então ele gosta de churrasco.\nCom base nessas premissas lógicas, é correto concluir que Ramiro",
+                    "alternativas":  [
+                                         "A) não gosta de alface.",
+                                         "B) gosta de churrasco.",
+                                         "C) gosta de chimarrão.",
+                                         "D) gosta de alface.",
+                                         "E) não gosta de chimarrão."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q46",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q46)",
+                    "enunciado":  "Considere como verdadeira a seguinte afirmação referente a pessoas brasileiras:\n\"Todo deputado conhece bem a língua portuguesa\".\nA partir dessa afirmação é correto concluir que",
+                    "alternativas":  [
+                                         "A) se uma pessoa conhece bem a língua portuguesa, então é deputado.",
+                                         "B) se uma pessoa não é um deputado, então não conhece bem a língua portuguesa.",
+                                         "C) se uma pessoa não conhece bem a língua portuguesa, então não é deputado.",
+                                         "D) existe um deputado que não conhece bem a língua portuguesa.",
+                                         "E) não existe pessoa que conheça bem a língua portuguesa e não seja deputado."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q48",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q48)",
+                    "enunciado":  "Um clube oferece treinamento em três esportes: futebol (F), voleibol (V) e natação (N). Dos 40 atletas inscritos:\n- Alguns praticam apenas um esporte;\n- Outros praticam dois dos esportes oferecidos;\n- Nenhum atleta pratica os três esportes.\nSabe-se que:\n- O número de atletas que praticam F e V é igual ao número dos que praticam V e N e também é igual ao número dos que praticam F e N;\n- Entre os atletas que praticam apenas um esporte, 8 praticam apenas F, 7 praticam apenas V e 4 praticam apenas N.\nNesse clube, o número de atletas que praticam natação é:",
+                    "alternativas":  [
+                                         "A) 18.",
+                                         "B) 19.",
+                                         "C) 20.",
+                                         "D) 21.",
+                                         "E) 22."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "fgv-tjrs-2025-tec-q49",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-RS 2025 (Técnico do Poder Judiciário - Área Administrativo-Judiciária) — FGV (Q49)",
+                    "enunciado":  "Uma empresa de comércio internacional possui 50 funcionários, dos quais 32 falam inglês. Sabe-se que, de todos os funcionários, 28 são homens; e que, das mulheres, 7 não falam inglês.\nCom base nessas informações, é correto afirmar que o número de funcionários homens que falam inglês é",
+                    "alternativas":  [
+                                         "A) 16.",
+                                         "B) 17.",
+                                         "C) 18.",
+                                         "D) 19.",
+                                         "E) 20."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
                 }
             ]
 }
