@@ -454,5 +454,125 @@
         "diploma":  "CLT",
         "artigo":  "Art. 897-A, caput — Embargos de Declaração na CLT",
         "texto":  "Caberão embargos de declaração da sentença ou acórdão, no prazo de cinco dias, devendo seu julgamento ocorrer na primeira audiência ou sessão subseqüente a sua apresentação, registrado na certidão, admitido efeito modificativo da decisão nos casos de omissão e contradição no julgado e manifesto equívoco no exame dos pressupostos extrínsecos do recurso."
+    },
+    {
+        "id":  "lei-cf-145-p1",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 145, § 1º — Capacidade Contributiva",
+        "texto":  "Sempre que possível, os impostos terão caráter pessoal e serão graduados segundo a capacidade econômica do contribuinte, facultado à administração tributária, especialmente para conferir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos e as atividades econômicas do contribuinte."
+    },
+    {
+        "id":  "lei-cf-145-p2",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 145, § 2º — Base de Cálculo das Taxas",
+        "texto":  "As taxas não poderão ter base de cálculo própria de impostos."
+    },
+    {
+        "id":  "lei-cf-146-iii",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 146, III — Normas Gerais em Matéria Tributária",
+        "texto":  "Cabe à lei complementar: III - estabelecer normas gerais em matéria de legislação tributária, especialmente sobre: a) definição de tributos e de suas espécies, bem como, em relação aos impostos discriminados nesta Constituição, a dos respectivos fatos geradores, bases de cálculo e contribuintes; b) obrigação, lançamento, crédito, prescrição e decadência tributários; c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas, inclusive em relação aos tributos previstos nos arts. 156-A e 195, V; d) definição de tratamento diferenciado e favorecido para as microempresas e para as empresas de pequeno porte, inclusive regimes especiais ou simplificados no caso dos impostos previstos nos arts. 155, II, e 156-A, das contribuições sociais previstas no art. 195, I e V, e § 12 e da contribuição a que se refere o art. 239."
+    },
+    {
+        "id":  "lei-cf-149-caput",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 149, caput — Contribuições Especiais da União",
+        "texto":  "Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo."
+    },
+    {
+        "id":  "lei-cf-150-i-iii",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 150, I e III — Legalidade, Irretroatividade e Anterioridades",
+        "texto":  "Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios: I - exigir ou aumentar tributo sem lei que o estabeleça; III - cobrar tributos: a) em relação a fatos geradores ocorridos antes do início da vigência da lei que os houver instituído ou aumentado; b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou; c) antes de decorridos noventa dias da data em que haja sido publicada a lei que os instituiu ou aumentou, observado o disposto na alínea b."
+    },
+    {
+        "id":  "lei-cf-150-iv",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 150, IV — Vedação ao Confisco",
+        "texto":  "Sem prejuízo de outras garantias asseguradas ao contribuinte, é vedado à União, aos Estados, ao Distrito Federal e aos Municípios: IV - utilizar tributo com efeito de confisco."
+    },
+    {
+        "id":  "lei-cf-155-i-iii",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 155, I a III — Impostos Estaduais (ITCMD, ICMS e IPVA)",
+        "texto":  "Compete aos Estados e ao Distrito Federal instituir impostos sobre: I - transmissão causa mortis e doação, de quaisquer bens ou direitos; II - operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior; III - propriedade de veículos automotores."
+    },
+    {
+        "id":  "lei-cf-156-i-iii",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 156, I a III — Impostos Municipais (IPTU, ITBI e ISS)",
+        "texto":  "Compete aos Municípios instituir impostos sobre: I - propriedade predial e territorial urbana; II - transmissão \"inter vivos\", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição; III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar."
+    },
+    {
+        "id":  "lei-cf-167-iv",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 167, IV — Princípio da Não Afetação dos Impostos",
+        "texto":  "São vedados: IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às operações de crédito por antecipação de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste artigo."
+    },
+    {
+        "id":  "lei-cf-170-caput",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 170, caput — Princípios Gerais da Ordem Econômica",
+        "texto":  "A ordem econômica, fundada na valorização do trabalho humano e na livre iniciativa, tem por fim assegurar a todos existência digna, conforme os ditames da justiça social, observados os seguintes princípios: I - soberania nacional; II - propriedade privada; III - função social da propriedade; IV - livre concorrência; V - defesa do consumidor; VI - defesa do meio ambiente, inclusive mediante tratamento diferenciado conforme o impacto ambiental dos produtos e serviços e de seus processos de elaboração e prestação; VII - redução das desigualdades regionais e sociais; VIII - busca do pleno emprego; IX - tratamento favorecido para as empresas de pequeno porte constituídas sob as leis brasileiras e que tenham sua sede e administração no País."
+    },
+    {
+        "id":  "lei-cf-173-caput",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 173, caput e § 2º — Exploração de Atividade Econômica pelo Estado",
+        "texto":  "Ressalvados os casos previstos nesta Constituição, a exploração direta de atividade econômica pelo Estado só será permitida quando necessária aos imperativos da segurança nacional ou a relevante interesse coletivo, conforme definidos em lei. § 2º As empresas públicas e as sociedades de economia mista não poderão gozar de privilégios fiscais não extensivos às do setor privado."
+    },
+    {
+        "id":  "lei-cf-225-p1-iv-p3",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 225, § 1º, IV e § 3º — EIA/RIMA e Tríplice Responsabilidade Ambiental",
+        "texto":  "§ 1º Para assegurar a efetividade desse direito, incumbe ao Poder Público: IV - exigir, na forma da lei, para instalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicidade. § 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados."
+    },
+    {
+        "id":  "lei-14133-105",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 105 — Duração dos Contratos Administrativos",
+        "texto":  "A duração dos contratos regidos por esta Lei será a prevista em edital, e deverão ser observadas, no momento da contratação e a cada exercício financeiro, a disponibilidade de créditos orçamentários, bem como a previsão no plano plurianual, quando ultrapassar 1 (um) exercício financeiro."
+    },
+    {
+        "id":  "lei-14133-106",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 106, caput — Contratos de Serviços e Fornecimentos Contínuos",
+        "texto":  "A Administração poderá celebrar contratos com prazo de até 5 (cinco) anos nas hipóteses de serviços e fornecimentos contínuos, observadas as seguintes diretrizes: I - a autoridade competente do órgão ou entidade contratante deverá atestar a maior vantagem econômica vislumbrada em razão da contratação plurianual; II - a Administração deverá atestar, no início da contratação e de cada exercício, a existência de créditos orçamentários vinculados à contratação e a vantagem em sua manutenção; III - a Administração terá a opção de extinguir o contrato, sem ônus, quando não dispuser de créditos orçamentários para sua continuidade ou quando entender que o contrato não mais lhe oferece vantagem."
+    },
+    {
+        "id":  "lei-14133-117",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 117, caput e § 1º — Fiscalização da Execução do Contrato",
+        "texto":  "A execução do contrato deverá ser acompanhada e fiscalizada por 1 (um) ou mais fiscais do contrato, representantes da Administração especialmente designados conforme requisitos estabelecidos no art. 7º desta Lei, ou pelos respectivos substitutos, permitida a contratação de terceiros para assisti-los e subsidiá-los com informações pertinentes a essa atribuição. § 1º O fiscal do contrato anotará em registro próprio todas as ocorrências relacionadas à execução do contrato, determinando o que for necessário para a regularização das faltas ou dos defeitos observados."
+    },
+    {
+        "id":  "lei-14133-121",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 121, caput e §§ 1º e 2º — Encargos Trabalhistas e Previdenciários",
+        "texto":  "Somente o contratado será responsável pelos encargos trabalhistas, previdenciários, fiscais e comerciais resultantes da execução do contrato. § 1º A inadimplência do contratado em relação aos encargos trabalhistas, fiscais e comerciais não transferirá à Administração a responsabilidade pelo seu pagamento e não poderá onerar o objeto do contrato nem restringir a regularização e o uso das obras e das edificações, inclusive perante o registro de imóveis, ressalvada a hipótese prevista no § 2º deste artigo. § 2º Exclusivamente nas contratações de serviços contínuos com regime de dedicação exclusiva de mão de obra, a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas se comprovada falha na fiscalização do cumprimento das obrigações do contratado."
+    },
+    {
+        "id":  "lei-14133-138",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 138, caput — Formas de Extinção do Contrato",
+        "texto":  "A extinção do contrato poderá ser: I - determinada por ato unilateral e escrito da Administração, exceto no caso de descumprimento decorrente de sua própria conduta; II - consensual, por acordo entre as partes, por conciliação, por mediação ou por comitê de resolução de disputas, desde que haja interesse da Administração; III - determinada por decisão arbitral, em decorrência de cláusula compromissória ou compromisso arbitral, ou por decisão judicial."
+    },
+    {
+        "id":  "lei-14133-155",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 155 — Infrações Administrativas",
+        "texto":  "O licitante ou o contratado será responsabilizado administrativamente pelas seguintes infrações: I - dar causa à inexecução parcial do contrato; II - dar causa à inexecução parcial do contrato que cause grave dano à Administração, ao funcionamento dos serviços públicos ou ao interesse coletivo; III - dar causa à inexecução total do contrato; IV - deixar de entregar a documentação exigida para o certame; V - não manter a proposta, salvo em decorrência de fato superveniente devidamente justificado; VI - não celebrar o contrato ou não entregar a documentação exigida para a contratação, quando convocado dentro do prazo de validade de sua proposta; VII - ensejar o retardamento da execução ou da entrega do objeto da licitação sem motivo justificado; VIII - apresentar declaração ou documentação falsa exigida para o certame ou prestar declaração falsa durante a licitação ou a execução do contrato; IX - fraudar a licitação ou praticar ato fraudulento na execução do contrato; X - comportar-se de modo inidôneo ou cometer fraude de qualquer natureza; XI - praticar atos ilícitos com vistas a frustrar os objetivos da licitação; XII - praticar ato lesivo previsto no art. 5º da Lei nº 12.846, de 1º de agosto de 2013."
+    },
+    {
+        "id":  "lei-14133-156-p4-p5",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 156, §§ 4º e 5º — Impedimento de Licitar e Inidoneidade",
+        "texto":  "§ 4º A sanção prevista no inciso III do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do art. 155 desta Lei, quando não se justificar a imposição de penalidade mais grave, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta do ente federativo que tiver aplicado a sanção, pelo prazo máximo de 3 (três) anos. § 5º A sanção prevista no inciso IV do caput deste artigo será aplicada ao responsável pelas infrações administrativas previstas nos incisos VIII, IX, X, XI e XII do caput do art. 155 desta Lei, bem como pelas infrações administrativas previstas nos incisos II, III, IV, V, VI e VII do caput do referido artigo que justifiquem a imposição de penalidade mais grave que a sanção referida no § 4º deste artigo, e impedirá o responsável de licitar ou contratar no âmbito da Administração Pública direta e indireta de todos os entes federativos, pelo prazo mínimo de 3 (três) anos e máximo de 6 (seis) anos."
+    },
+    {
+        "id":  "lei-14133-162",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 162 — Multa de Mora na Execução do Contrato",
+        "texto":  "O atraso injustificado na execução do contrato sujeitará o contratado a multa de mora, na forma prevista em edital ou em contrato. Parágrafo único. A aplicação de multa de mora não impedirá que a Administração a converta em compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de outras sanções previstas nesta Lei."
     }
 ]
