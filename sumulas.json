@@ -286,5 +286,95 @@
     "tribunal": "TST",
     "ref": "Súmula 390, II",
     "texto": "Ao empregado de empresa pública ou de sociedade de economia mista, ainda que admitido mediante aprovação em concurso público, não é garantida a estabilidade prevista no art. 41 da CF/1988."
+  },
+  {
+    "id": "sum-stf-sv8",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 8",
+    "texto": "São inconstitucionais o parágrafo único do artigo 5º do Decreto-Lei nº 1.569/1977 e os artigos 45 e 46 da Lei nº 8.212/1991, que tratam de prescrição e decadência de crédito tributário."
+  },
+  {
+    "id": "sum-stf-sv19",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 19",
+    "texto": "A taxa cobrada exclusivamente em razão dos serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou resíduos provenientes de imóveis, não viola o artigo 145, II, da Constituição Federal."
+  },
+  {
+    "id": "sum-stf-sv28",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 28",
+    "texto": "É inconstitucional a exigência de depósito prévio como requisito de admissibilidade de ação judicial na qual se pretenda discutir a exigibilidade de crédito tributário."
+  },
+  {
+    "id": "sum-stf-sv29",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 29",
+    "texto": "É constitucional a adoção, no cálculo do valor de taxa, de um ou mais elementos da base de cálculo própria de determinado imposto, desde que não haja integral identidade entre uma base e outra."
+  },
+  {
+    "id": "sum-stf-sv44",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 44",
+    "texto": "Só por lei se pode sujeitar a exame psicotécnico a habilitação de candidato a cargo público."
+  },
+  {
+    "id": "sum-stf-sv50",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 50",
+    "texto": "Norma legal que altera o prazo de recolhimento de obrigação tributária não se sujeita ao princípio da anterioridade."
+  },
+  {
+    "id": "sum-stf-sv52",
+    "tribunal": "STF",
+    "ref": "Súmula Vinculante 52",
+    "texto": "Ainda quando alugado a terceiros, permanece imune ao IPTU o imóvel pertencente a qualquer das entidades referidas pelo art. 150, VI, 'c', da Constituição Federal, desde que o valor dos aluguéis seja aplicado nas atividades para as quais tais entidades foram constituídas."
+  },
+  {
+    "id": "sum-stj-166",
+    "tribunal": "STJ",
+    "ref": "Súmula 166",
+    "texto": "Não constitui fato gerador do ICMS o simples deslocamento de mercadoria de um para outro estabelecimento do mesmo contribuinte."
+  },
+  {
+    "id": "sum-stj-392",
+    "tribunal": "STJ",
+    "ref": "Súmula 392",
+    "texto": "A Fazenda Pública pode substituir a certidão de dívida ativa (CDA) até a prolação da sentença de embargos, quando se tratar de correção de erro material ou formal, vedada a modificação do sujeito passivo da execução."
+  },
+  {
+    "id": "sum-stj-412",
+    "tribunal": "STJ",
+    "ref": "Súmula 412",
+    "texto": "A ação de repetição de indébito de tarifas de água e esgoto sujeita-se ao prazo prescricional estabelecido no Código Civil."
+  },
+  {
+    "id": "sum-stj-430",
+    "tribunal": "STJ",
+    "ref": "Súmula 430",
+    "texto": "O inadimplemento da obrigação tributária pela sociedade não gera, por si só, a responsabilidade solidária do sócio-gerente."
+  },
+  {
+    "id": "sum-stj-436",
+    "tribunal": "STJ",
+    "ref": "Súmula 436",
+    "texto": "A entrega de declaração pelo contribuinte reconhecendo débito fiscal constitui o crédito tributário, dispensada qualquer outra providência por parte do fisco."
+  },
+  {
+    "id": "sum-stj-446",
+    "tribunal": "STJ",
+    "ref": "Súmula 446",
+    "texto": "Declarado e não pago o débito tributário pelo contribuinte, é legítima a recusa de expedição de certidão negativa ou positiva com efeito de negativa."
+  },
+  {
+    "id": "sum-stj-558",
+    "tribunal": "STJ",
+    "ref": "Súmula 558",
+    "texto": "Em ações de execução fiscal, a petição inicial não pode ser indeferida sob o argumento da falta de indicação do CPF e/ou RG ou CNPJ da parte executada."
+  },
+  {
+    "id": "sum-stj-559",
+    "tribunal": "STJ",
+    "ref": "Súmula 559",
+    "texto": "Em ações de execução fiscal, é desnecessária a instrução da petição inicial com o demonstrativo de cálculo do débito, por tratar-se de requisito não previsto no art. 6º da Lei n. 6.830/1980."
   }
 ]
