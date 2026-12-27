@@ -574,5 +574,125 @@
         "diploma":  "Lei 14.133/2021",
         "artigo":  "Art. 162 — Multa de Mora na Execução do Contrato",
         "texto":  "O atraso injustificado na execução do contrato sujeitará o contratado a multa de mora, na forma prevista em edital ou em contrato. Parágrafo único. A aplicação de multa de mora não impedirá que a Administração a converta em compensatória e promova a extinção unilateral do contrato com a aplicação cumulada de outras sanções previstas nesta Lei."
+    },
+    {
+        "id":  "lei-cpc-523",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 523, caput e § 1º — Cumprimento Definitivo de Obrigação de Pagar",
+        "texto":  "No caso de condenação em quantia certa, ou já fixada em liquidação, e no caso de decisão sobre parcela incontroversa, o cumprimento definitivo da sentença far-se-á a requerimento do exequente, sendo o executado intimado para pagar o débito, no prazo de 15 (quinze) dias, acrescido de custas, se houver. § 1º Não ocorrendo pagamento voluntário no prazo do caput, o débito será acrescido de multa de dez por cento e, também, de honorários de advogado de dez por cento."
+    },
+    {
+        "id":  "lei-cpc-525",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 525, caput e § 1º — Impugnação ao Cumprimento de Sentença",
+        "texto":  "Transcorrido o prazo previsto no art. 523 sem o pagamento voluntário, inicia-se o prazo de 15 (quinze) dias para que o executado, independentemente de penhora ou nova intimação, apresente, nos próprios autos, sua impugnação. § 1º Na impugnação, o executado poderá alegar: I - falta ou nulidade da citação se, na fase de conhecimento, o processo correu à revelia; II - ilegitimidade de parte; III - inexequibilidade do título ou inexigibilidade da obrigação; IV - penhora incorreta ou avaliação errônea; V - excesso de execução ou cumulação indevida de execuções; VI - incompetência absoluta ou relativa do juízo da execução; VII - qualquer causa modificativa ou extintiva da obrigação, como pagamento, novação, compensação, transação ou prescrição, desde que supervenientes à sentença."
+    },
+    {
+        "id":  "lei-cpc-966",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 966, caput — Cabimento da Ação Rescisória",
+        "texto":  "A decisão de mérito, transitada em julgado, pode ser rescindida quando: I - se verificar que foi proferida por força de prevaricação, concussão ou corrupção do juiz; II - for proferida por juiz impedido ou por juízo absolutamente incompetente; III - resultar de dolo ou coação da parte vencedora em detrimento da parte vencida ou, ainda, de simulação ou colusão entre as partes, a fim de fraudar a lei; IV - ofender a coisa julgada; V - violar manifestamente norma jurídica; VI - for fundada em prova cuja falsidade tenha sido apurada em processo criminal ou venha a ser demonstrada na própria ação rescisória; VII - obtiver o autor, posteriormente ao trânsito em julgado, prova nova cuja existência ignorava ou de que não pôde fazer uso, capaz, por si só, de lhe assegurar pronunciamento favorável; VIII - for fundada em erro de fato verificável do exame dos autos."
+    },
+    {
+        "id":  "lei-cpc-975",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 975, caput e § 1º — Prazo Decadencial da Ação Rescisória",
+        "texto":  "O direito à rescisão se extingue em 2 (dois) anos contados do trânsito em julgado da última decisão proferida no processo. § 1º Prorroga-se até o primeiro dia útil imediatamente subsequente o prazo a que se refere o caput, quando expirar durante férias forenses, recesso, feriados ou em dia em que não houver expediente forense."
+    },
+    {
+        "id":  "lei-cpc-976",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 976, caput — Cabimento do IRDR",
+        "texto":  "É cabível a instauração do incidente de resolução de demandas repetitivas quando houver, simultaneamente: I - efetiva repetição de processos que contenham controvérsia sobre a mesma questão unicamente de direito; II - risco de ofensa à isonomia e à segurança jurídica."
+    },
+    {
+        "id":  "lei-cpc-985",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 985, caput e § 1º — Efeitos da Tese no IRDR",
+        "texto":  "Julgado o incidente, a tese jurídica será aplicada: I - a todos os processos individuais ou coletivos que versem sobre idêntica questão de direito e que tramitem na área de jurisdição do respectivo tribunal, inclusive àqueles que tramitem nos juizados especiais do respectivo Estado ou região; II - aos casos futuros que versem idêntica questão de direito e que venham a tramitar no território de competência do tribunal, salvo revisão na forma do art. 986. § 1º Não observada a tese adotada no incidente, caberá reclamação."
+    },
+    {
+        "id":  "lei-cpc-1029",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.029, caput — Requisitos do RE e do REsp",
+        "texto":  "O recurso extraordinário e o recurso especial, nos casos previstos na Constituição Federal, serão interpostos perante o presidente ou o vice-presidente do tribunal recorrido, em petições distintas que conterão: I - a exposição do fato e do direito; II - a demonstração do cabimento do recurso interposto; III - as razões do pedido de reforma ou de invalidação da decisão recorrida."
+    },
+    {
+        "id":  "lei-cpc-1035",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.035, caput e § 1º — Repercussão Geral no Recurso Extraordinário",
+        "texto":  "O Supremo Tribunal Federal, em decisão irrecorrível, não conhecerá do recurso extraordinário quando a questão constitucional nele versada não tiver repercussão geral, nos termos deste artigo. § 1º Para efeito de repercussão geral, será considerada a existência ou não de questões relevantes do ponto de vista econômico, político, social ou jurídico que ultrapassem os interesses subjetivos do processo."
+    },
+    {
+        "id":  "lei-cpc-1036",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.036, caput — Recursos Extraordinário e Especial Repetitivos",
+        "texto":  "Sempre que houver multiplicidade de recursos extraordinários ou especiais com fundamento em idêntica questão de direito, haverá afetação para julgamento de acordo com as disposições desta Subseção, observado o disposto no Regimento Interno do Supremo Tribunal Federal e no do Superior Tribunal de Justiça."
+    },
+    {
+        "id":  "lei-cpc-1042",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 1.042, caput — Agravo em Recurso Especial e Extraordinário",
+        "texto":  "Cabe agravo contra decisão do presidente ou do vice-presidente do tribunal recorrido que inadmitir recurso extraordinário ou recurso especial, salvo quando fundada na aplicação de entendimento firmado em regimes de repercussão geral, de relevância da questão de direito federal infraconstitucional ou de julgamento de recursos repetitivos."
+    },
+    {
+        "id":  "lei-ctn-3",
+        "diploma":  "CTN",
+        "artigo":  "Art. 3º — Conceito Legal de Tributo",
+        "texto":  "Tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada."
+    },
+    {
+        "id":  "lei-ctn-113",
+        "diploma":  "CTN",
+        "artigo":  "Art. 113 — Obrigação Tributária Principal e Acessória",
+        "texto":  "A obrigação tributária é principal ou acessória. § 1º A obrigação principal surge com a ocorrência do fato gerador, tem por objeto o pagamento de tributo ou penalidade pecuniária e extingue-se juntamente com o crédito dela decorrente. § 2º A obrigação acessória decorre da legislação tributária e tem por objeto as prestações, positivas ou negativas, nela previstas no interêsse da arrecadação ou da fiscalização dos tributos. § 3º A obrigação acessória, pelo simples fato da sua inobservância, converte-se em obrigação principal relativamente à penalidade pecuniária."
+    },
+    {
+        "id":  "lei-ctn-142",
+        "diploma":  "CTN",
+        "artigo":  "Art. 142, caput — Constituição do Crédito pelo Lançamento",
+        "texto":  "Compete privativamente à autoridade administrativa constituir o crédito tributário pelo lançamento, assim entendido o procedimento administrativo tendente a verificar a ocorrência do fato gerador da obrigação correspondente, determinar a matéria tributável, calcular o montante do tributo devido, identificar o sujeito passivo e, sendo caso, propor a aplicação da penalidade cabível."
+    },
+    {
+        "id":  "lei-ctn-151",
+        "diploma":  "CTN",
+        "artigo":  "Art. 151, caput — Suspensão da Exigibilidade do Crédito Tributário",
+        "texto":  "Suspendem a exigibilidade do crédito tributário: I - moratória; II - o depósito do seu montante integral; III – as impugnações, os recursos e a manifestação de inconformidade, nos termos das leis reguladoras do processo tributário administrativo; IV - a concessão de medida liminar em mandado de segurança. V – a concessão de medida liminar ou de tutela provisória, em outras espécies de ação judicial; VI – o parcelamento. VII – a instituição da arbitragem especial tributária e aduaneira, nos termos da legislação específica; VIII – a proposta de transação aceita pela administração, nos termos da legislação específica; IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos termos da legislação específica; X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro."
+    },
+    {
+        "id":  "lei-ctn-156",
+        "diploma":  "CTN",
+        "artigo":  "Art. 156, caput — Extinção do Crédito Tributário",
+        "texto":  "Extinguem o crédito tributário: I - o pagamento; II - a compensação; III - a transação; IV - remissão; V - a prescrição e a decadência; VI - a conversão de depósito em renda; VII - o pagamento antecipado e a homologação do lançamento nos termos do disposto no artigo 150 e seus §§ 1º e 4º; VIII - a consignação em pagamento, nos termos do disposto no § 2º do artigo 164; IX - a decisão administrativa irreformável, assim entendida a definitiva na órbita administrativa, que não mais possa ser objeto de ação anulatória; X - a decisão judicial passada em julgado. XI – a dação em pagamento em bens imóveis, na forma e condições estabelecidas em lei. XII – a sentença arbitral, proferida no âmbito da arbitragem especial tributária e aduaneira, favorável ao sujeito passivo transitada em julgado; XIII – o cumprimento do acordo de mediação."
+    },
+    {
+        "id":  "lei-6830-1",
+        "diploma":  "Lei 6.830/1980",
+        "artigo":  "Art. 1º — Execução Fiscal e Aplicação Subsidiária do CPC",
+        "texto":  "A execução judicial para cobrança da Dívida Ativa da União, dos Estados, do Distrito Federal, dos Municípios e respectivas autarquias será regida por esta Lei e, subsidiariamente, pelo Código de Processo Civil."
+    },
+    {
+        "id":  "lei-6830-3",
+        "diploma":  "Lei 6.830/1980",
+        "artigo":  "Art. 3º — Presunção de Certeza e Liquidez da Dívida Ativa",
+        "texto":  "A Dívida Ativa regularmente inscrita goza da presunção de certeza e liquidez. Parágrafo Único - A presunção a que se refere este artigo é relativa e pode ser ilidida por prova inequívoca, a cargo do executado ou de terceiro, a quem aproveite."
+    },
+    {
+        "id":  "lei-6830-8",
+        "diploma":  "Lei 6.830/1980",
+        "artigo":  "Art. 8º, caput — Citação na Execução Fiscal",
+        "texto":  "O executado será citado para, no prazo de 5 (cinco) dias, pagar a dívida com os juros e multa de mora e encargos indicados na Certidão de Dívida Ativa, ou garantir a execução, observadas as seguintes normas: I - a citação será feita pelo correio, com aviso de recepção, se a Fazenda Pública não a requerer por outra forma; II - a citação pelo correio considera-se feita na data da entrega da carta no endereço do executado, ou, se a data for omitida, no aviso de recepção, 10 (dez) dias após a entrega da carta à agência postal; III - se o aviso de recepção não retornar no prazo de 15 (quinze) dias da entrega da carta à agência postal, a citação será feita por Oficial de Justiça ou por edital; IV - o edital de citação será afixado na sede do Juízo, publicado uma só vez no órgão oficial, gratuitamente, como expediente judiciário, com o prazo de 30 (trinta) dias, e conterá, apenas, a indicação da exeqüente, o nome do devedor e dos co-responsáveis, a quantia devida, a natureza da dívida, a data e o número da inscrição no Registro da Dívida Ativa, o prazo e o endereço da sede do Juízo."
+    },
+    {
+        "id":  "lei-6830-9",
+        "diploma":  "Lei 6.830/1980",
+        "artigo":  "Art. 9º, caput — Garantia da Execução Fiscal",
+        "texto":  "Em garantia da execução, pelo valor da dívida, juros e multa de mora e encargos indicados na Certidão de Dívida Ativa, o executado poderá: I - efetuar depósito em dinheiro, à ordem do Juízo em estabelecimento oficial de crédito, que assegure atualização monetária; II - oferecer fiança bancária ou seguro garantia; III - nomear bens à penhora, observada a ordem do artigo 11; ou IV - indicar à penhora bens oferecidos por terceiros e aceitos pela Fazenda Pública."
+    },
+    {
+        "id":  "lei-6830-16",
+        "diploma":  "Lei 6.830/1980",
+        "artigo":  "Art. 16, caput e § 1º — Embargos à Execução Fiscal",
+        "texto":  "O executado oferecerá embargos, no prazo de 30 (trinta) dias, contados: I - do depósito; II - da juntada da prova da fiança bancária ou do seguro garantia; III - da intimação da penhora. § 1º - Não são admissíveis embargos do executado antes de garantida a execução."
     }
 ]
