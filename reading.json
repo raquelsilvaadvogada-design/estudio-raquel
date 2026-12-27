@@ -112,5 +112,29 @@
     "categoria": "Sherlock Holmes (Domínio Público)",
     "titulo": "The Adventure of the Noble Bachelor — Opening",
     "texto": "The Lord St. Simon marriage, and its curious termination, have long ceased to be a subject of interest in those exalted circles in which the unfortunate bridegroom moves. Fresh scandals have eclipsed it, and their more piquant details have drawn the gossips away from this four-year-old drama. As I have reason to believe, however, that the full facts have never been revealed to the general public, and as my friend Sherlock Holmes had a considerable share in clearing the matter up, I feel that no memoir of him would be complete without some little sketch of this remarkable episode."
+  },
+  {
+    "id": "read-psalm-91",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Psalm 91:1–4",
+    "texto": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.\nI will say of the LORD, He is my refuge and my fortress: my God; in him will I trust.\nSurely he shall deliver thee from the snare of the fowler, and from the noisome pestilence.\nHe shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."
+  },
+  {
+    "id": "read-prov-2",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Proverbs 2:1–6",
+    "texto": "My son, if thou wilt receive my words, and hide my commandments with thee;\nSo that thou incline thine ear unto wisdom, and apply thine heart to understanding;\nYea, if thou criest after knowledge, and liftest up thy voice for understanding;\nIf thou seekest her as silver, and searchest for her as for hid treasures;\nThen shalt thou understand the fear of the LORD, and find the knowledge of God.\nFor the LORD giveth wisdom: out of his mouth cometh knowledge and understanding."
+  },
+  {
+    "id": "read-holmes-11",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Adventure of the Blue Carbuncle — Opening",
+    "texto": "I had called upon my friend Sherlock Holmes upon the second morning after Christmas, with the intention of wishing him the compliments of the season. He was lounging upon the sofa in a purple dressing-gown, a pipe-rack within his reach upon the right, and a pile of crumpled morning papers, evidently newly studied, near at hand. Beside the couch was a wooden chair, and on the angle of the back hung a very seedy and disreputable hard-felt hat, much the worse for wear, and cracked in several places. A lens and a forceps lying upon the seat of the chair suggested that the hat had been suspended in this manner for the purpose of examination."
+  },
+  {
+    "id": "read-holmes-12",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Adventure of the Copper Beeches — Opening",
+    "texto": "\"To the man who loves art for its own sake,\" remarked Sherlock Holmes, tossing aside the advertisement sheet of The Daily Telegraph, \"it is frequently in its least important and lowliest manifestations that the keenest pleasure is to be derived. It is pleasant to me to observe, Watson, that you have so far grasped this truth that in these little records of our cases which you have been good enough to draw up, and, I am bound to say, occasionally to embellish, you have given prominence not so much to the many causes célèbres and sensational trials in which I have figured but rather to those incidents which may have been trivial in themselves, but which have given room for those faculties of deduction and of logical synthesis which I have made my special province.\""
   }
 ]
