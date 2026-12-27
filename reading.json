@@ -136,5 +136,29 @@
     "categoria": "Sherlock Holmes (Domínio Público)",
     "titulo": "The Adventure of the Copper Beeches — Opening",
     "texto": "\"To the man who loves art for its own sake,\" remarked Sherlock Holmes, tossing aside the advertisement sheet of The Daily Telegraph, \"it is frequently in its least important and lowliest manifestations that the keenest pleasure is to be derived. It is pleasant to me to observe, Watson, that you have so far grasped this truth that in these little records of our cases which you have been good enough to draw up, and, I am bound to say, occasionally to embellish, you have given prominence not so much to the many causes célèbres and sensational trials in which I have figured but rather to those incidents which may have been trivial in themselves, but which have given room for those faculties of deduction and of logical synthesis which I have made my special province.\""
+  },
+  {
+    "id": "read-psalm-19",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Psalm 19:1–4",
+    "texto": "The heavens declare the glory of God; and the firmament sheweth his handywork.\nDay unto day uttereth speech, and night unto night sheweth knowledge.\nThere is no speech nor language, where their voice is not heard.\nTheir line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,"
+  },
+  {
+    "id": "read-prov-16",
+    "categoria": "Bíblia (KJV)",
+    "titulo": "Proverbs 16:1–3",
+    "texto": "The preparations of the heart in man, and the answer of the tongue, is from the LORD.\nAll the ways of a man are clean in his own eyes; but the LORD weigheth the spirits.\nCommit thy works unto the LORD, and thy thoughts shall be established."
+  },
+  {
+    "id": "read-holmes-13",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Man with the Twisted Lip — Opening",
+    "texto": "Isa Whitney, brother of the late Elias Whitney, D.D., Principal of the Theological College of St. George's, was much addicted to opium. The habit grew upon him, as I understand, from some foolish freak when he was at college; for having read De Quincey's description of his dreams and sensations, he had drenched his tobacco with laudanum in an attempt to produce the same effects. He found, as so many more have done, that the practice is easier to attain than to get rid of, and for many years he continued to be a slave to the drug, an object of mingled horror and pity to his friends and relatives. I can see him now, with yellow, pasty face, drooping lids, and pin-point pupils, all huddled in a chair, the wreck and ruin of a noble man."
+  },
+  {
+    "id": "read-holmes-14",
+    "categoria": "Sherlock Holmes (Domínio Público)",
+    "titulo": "The Adventure of the Beryl Coronet — Opening",
+    "texto": "\"Holmes,\" said I as I stood one morning in our bow-window looking down the street, \"here is a madman coming along. It seems rather sad that his relatives should allow him to come out alone.\" My friend rose lazily from his armchair and stood with his hands in the pockets of his dressing-gown, looking over my shoulder. It was a bright, crisp February morning, and the snow of the day before still lay deep upon the ground, shimmering brightly in the wintry sun."
   }
 ]
