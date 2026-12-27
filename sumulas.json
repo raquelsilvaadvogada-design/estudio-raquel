@@ -376,5 +376,95 @@
     "tribunal": "STJ",
     "ref": "Súmula 559",
     "texto": "Em ações de execução fiscal, é desnecessária a instrução da petição inicial com o demonstrativo de cálculo do débito, por tratar-se de requisito não previsto no art. 6º da Lei n. 6.830/1980."
+  },
+  {
+    "id": "sum-stj-54",
+    "tribunal": "STJ",
+    "ref": "Súmula 54",
+    "texto": "Os juros moratórios fluem a partir do evento danoso, em caso de responsabilidade extracontratual."
+  },
+  {
+    "id": "sum-stj-85",
+    "tribunal": "STJ",
+    "ref": "Súmula 85",
+    "texto": "Nas relações jurídicas de trato sucessivo em que a Fazenda Pública figure como devedora, quando não tiver sido negado o próprio direito reclamado, a prescrição atinge apenas as prestações vencidas antes do quinquênio anterior a propositura da ação."
+  },
+  {
+    "id": "sum-stj-150",
+    "tribunal": "STJ",
+    "ref": "Súmula 150",
+    "texto": "Compete à Justiça Federal decidir sobre a existência de interesse jurídico que justifique a presença, no processo, da União, suas autarquias ou empresas públicas."
+  },
+  {
+    "id": "sum-stj-224",
+    "tribunal": "STJ",
+    "ref": "Súmula 224",
+    "texto": "Excluído do feito o ente federal, cuja presença levara o Juiz Estadual a declinar da competência, deve o Juiz Federal restituir os autos e não suscitar conflito."
+  },
+  {
+    "id": "sum-stj-254",
+    "tribunal": "STJ",
+    "ref": "Súmula 254",
+    "texto": "A decisão do Juízo Federal que exclui da relação processual ente federal não pode ser reexaminada no Juízo Estadual."
+  },
+  {
+    "id": "sum-stj-311",
+    "tribunal": "STJ",
+    "ref": "Súmula 311",
+    "texto": "Os atos do presidente do tribunal que disponham sobre processamento e pagamento de precatório não têm caráter jurisdicional."
+  },
+  {
+    "id": "sum-stj-326",
+    "tribunal": "STJ",
+    "ref": "Súmula 326",
+    "texto": "Na ação de indenização por dano moral, a condenação em montante inferior ao postulado na inicial não implica sucumbência recíproca."
+  },
+  {
+    "id": "sum-stj-362",
+    "tribunal": "STJ",
+    "ref": "Súmula 362",
+    "texto": "A correção monetária do valor da indenização do dano moral incide desde a data do arbitramento."
+  },
+  {
+    "id": "sum-stj-407",
+    "tribunal": "STJ",
+    "ref": "Súmula 407",
+    "texto": "É legítima a cobrança da tarifa de água, fixada de acordo com as categorias de usuários e as faixas de consumo."
+  },
+  {
+    "id": "sum-stj-490",
+    "tribunal": "STJ",
+    "ref": "Súmula 490",
+    "texto": "A dispensa de reexame necessário, quando o valor da condenação ou do direito controvertido for inferior a sessenta salários mínimos, não se aplica a sentenças ilíquidas."
+  },
+  {
+    "id": "sum-tst-126",
+    "tribunal": "TST",
+    "ref": "Súmula 126",
+    "texto": "Incabível o recurso de revista ou de embargos (arts. 896 e 894, 'b', da CLT) para reexame de fatos e provas."
+  },
+  {
+    "id": "sum-tst-294",
+    "tribunal": "TST",
+    "ref": "Súmula 294",
+    "texto": "Tratando-se de ação que envolva pedido de prestações sucessivas decorrente de alteração do pactuado, a prescrição é total, exceto quando o direito à parcela esteja também assegurado por preceito de lei."
+  },
+  {
+    "id": "sum-tst-303-ii",
+    "tribunal": "TST",
+    "ref": "Súmula 303, II",
+    "texto": "Também não se sujeita ao duplo grau de jurisdição a decisão fundada em: a) súmula ou orientação jurisprudencial do Tribunal Superior do Trabalho; b) acórdão proferido pelo Supremo Tribunal Federal ou pelo Tribunal Superior do Trabalho em julgamento de recursos repetitivos; c) entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; d) entendimento coincidente com orientação vinculante firmada no âmbito administrativo do próprio ente público, consolidada em manifestação, parecer ou súmula administrativa."
+  },
+  {
+    "id": "sum-tst-443",
+    "tribunal": "TST",
+    "ref": "Súmula 443",
+    "texto": "Presume-se discriminatória a despedida de empregado portador do vírus HIV ou de outra doença grave que suscite estigma ou preconceito. Inválido o ato, o empregado tem direito à reintegração no emprego."
+  },
+  {
+    "id": "sum-tst-463-i",
+    "tribunal": "TST",
+    "ref": "Súmula 463, I",
+    "texto": "A partir de 26.06.2017, para a concessão da assistência judiciária gratuita à pessoa natural, basta a declaração de hipossuficiência econômica firmada pela parte ou por seu advogado, desde que munido de procuração com poderes específicos para esse fim (art. 105 do CPC de 2015);"
   }
 ]
