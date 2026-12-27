@@ -7653,6 +7653,156 @@
                                            ],
                           "correta":  0,
                           "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q01",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q01)",
+                          "enunciado":  "Texto CG1A1-I:\nNem mais como tema literário serve ainda esse assunto de seca. Já cansou quem escreve, cansou quem lê e cansou principalmente quem o sofre. Parece mesmo que cansou o próprio Deus Nosso Senhor, pois que afinal, repetindo um gesto sucedido há exatamente um século (o último diz a tradição que foi em 1851), contra todos os cálculos, contra todas as experiências, ultrapassando os otimismos mais alucinados, fez começar um inverno no Nordeste durante a primeira quinzena de abril.\nEu estava lá. Assisti mais uma vez à mágica transformação do deserto em jardim do paraíso. E vendo o céu escurecer bonito, depois de tantos meses de desesperança, os compadres diziam que eu lhes levara o inverno nas malas. O fato é que, durante a viagem de ida, enquanto o \"Constellation\" da Panair voava por cima do colchão compacto de nuvens carregadas de água, me dava uma vontade desesperada de rebocá-las todas, lá para onde tanta falta faziam, levá-las como rebanho de golfinhos prisioneiros e despejá-las em cheio sobre os serrotes do Quixadá.\nPois choveu. Encheram-se os açudes, as várzeas deram nado, os rios subiram de barreira a barreira.\nMas ninguém espere muito de um inverno assim tardio. Já se agradece de joelhos o pasto aparentemente garantido, o gado salvo. Mas não se espera que haja milho. Talvez feijão, desse precoce que dá em dois meses. E o algodão aguenta, provavelmente. Nada mais.\n(Rachel de Queiroz. Choveu! com adaptações)\n\nCom base nas ideias do texto CG1A1-I, conclui-se que a afirmação inicial de que \"Nem mais como tema literário serve ainda esse assunto de seca\" justifica-se pelo fato de que",
+                          "alternativas":  [
+                                               "A) Deus finalmente fez chover no Nordeste.",
+                                               "B) a seca no Nordeste tornou-se assunto banal.",
+                                               "C) o inverno começou no Nordeste.",
+                                               "D) a seca no Nordeste acabou.",
+                                               "E) as lavouras no Nordeste finalmente prosperaram."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q02",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q02)",
+                          "enunciado":  "Trecho do 1.º parágrafo do texto CG1A1-I (Rachel de Queiroz, Choveu!):\n\"Nem mais como tema literário serve ainda esse assunto de seca. Já cansou quem escreve, cansou quem lê e cansou principalmente quem o sofre.\"\n\nNo primeiro parágrafo do texto CG1A1-I, o vocábulo \"o\", em \"quem o sofre\", faz referência a",
+                          "alternativas":  [
+                                               "A) \"esse assunto de seca\".",
+                                               "B) \"quem lê\".",
+                                               "C) \"Deus Nosso Senhor\".",
+                                               "D) \"tema literário\".",
+                                               "E) \"quem escreve\"."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q03",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q03)",
+                          "enunciado":  "Trecho do 2.º parágrafo do texto CG1A1-I (Rachel de Queiroz, Choveu!):\n\"Eu estava lá. Assisti mais uma vez à mágica transformação do deserto em jardim do paraíso. E vendo o céu escurecer bonito, depois de tantos meses de desesperança, os compadres diziam que eu lhes levara o inverno nas malas.\"\n\nNo terceiro período do segundo parágrafo do texto CG1A1-I, a forma verbal \"levara\" está flexionada no",
+                          "alternativas":  [
+                                               "A) tempo pretérito perfeito do modo indicativo, expressando que a ação de levar acontecia com frequência no passado.",
+                                               "B) tempo futuro do modo indicativo, expressando que a ação de levar ainda acontecerá.",
+                                               "C) tempo futuro do modo subjuntivo, expressando que há grande probabilidade de que a ação de levar aconteça.",
+                                               "D) tempo presente do modo indicativo, expressando que a ação de levar acontece naquele momento.",
+                                               "E) tempo pretérito mais-que-perfeito do modo indicativo, expressando que a ação de levar aconteceu anteriormente ao momento em que os compadres viam \"o céu escurecer bonito\"."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q04",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q04)",
+                          "enunciado":  "Trecho do 3.º parágrafo do texto CG1A1-I (Rachel de Queiroz, Choveu!):\n\"Pois choveu. Encheram-se os açudes, as várzeas deram nado, os rios subiram de barreira a barreira.\"\n\nNo terceiro parágrafo do texto CG1A1-I, a expressão \"barreira a barreira\" tem o mesmo sentido de",
+                          "alternativas":  [
+                                               "A) leito a leito.",
+                                               "B) foz a foz.",
+                                               "C) margem a margem.",
+                                               "D) dia a dia.",
+                                               "E) passo a passo."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q05",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q05)",
+                          "enunciado":  "Texto CG1A1-I (Rachel de Queiroz, Choveu!, com adaptações):\n\"(...) repetindo um gesto sucedido há exatamente um século (...) E vendo o céu escurecer bonito, depois de tantos meses de desesperança, os compadres diziam que eu lhes levara o inverno nas malas. (...) Mas ninguém espere muito de um inverno assim tardio. (...) Talvez feijão, desse precoce que dá em dois meses.\"\n\nAssinale a opção em que o segmento apresentado exerce a função sintática de adjunto adverbial de tempo no texto CG1A1-I.",
+                          "alternativas":  [
+                                               "A) \"precoce\" (último parágrafo)",
+                                               "B) \"o inverno nas malas\" (segundo parágrafo)",
+                                               "C) \"depois de tantos meses de desesperança\" (segundo parágrafo)",
+                                               "D) \"um século\" (primeiro parágrafo)",
+                                               "E) \"tardio\" (último parágrafo)"
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q06",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q06)",
+                          "enunciado":  "Texto CG1A1-I (Rachel de Queiroz, Choveu!, com adaptações):\n1.º parágrafo: \"(...) contra todos os cálculos, contra todas as experiências, ultrapassando os otimismos mais alucinados, fez começar um inverno no Nordeste durante a primeira quinzena de abril.\"\n2.º parágrafo: \"(...) depois de tantos meses de desesperança, os compadres diziam que eu lhes levara o inverno nas malas.\"\n4.º parágrafo: \"Já se agradece de joelhos o pasto aparentemente garantido, o gado salvo. (...) E o algodão aguenta, provavelmente.\"\n\nSem prejuízo da correção gramatical do texto CG1A1-I, poderia ser eliminada a vírgula que aparece imediatamente após",
+                          "alternativas":  [
+                                               "A) \"experiências\" (primeiro parágrafo).",
+                                               "B) \"aguenta\" (último parágrafo).",
+                                               "C) \"alucinados\" (primeiro parágrafo).",
+                                               "D) \"desesperança\" (segundo parágrafo).",
+                                               "E) \"garantido\" (último parágrafo)."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q07",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q07)",
+                          "enunciado":  "Assinale a opção que apresenta uma proposta de reescrita que preserva a correção gramatical e o sentido do seguinte trecho do primeiro parágrafo do texto CG1A1-I: \"(o último diz a tradição que foi em 1851)\".",
+                          "alternativas":  [
+                                               "A) (a tradição diz que, foi em 1851, o último gesto)",
+                                               "B) (o último século, a tradição diz, foi em 1851)",
+                                               "C) (o último gesto diz que a tradição foi em 1851)",
+                                               "D) (segundo a tradição, o último gesto foi em 1851)",
+                                               "E) (em 1851 foi quando a tradição disse o último gesto)"
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q08",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q08)",
+                          "enunciado":  "Trecho do 2.º parágrafo do texto CG1A1-I (Rachel de Queiroz, Choveu!):\n\"Eu estava lá. Assisti mais uma vez à mágica transformação do deserto em jardim do paraíso.\"\n\nNo segundo período do segundo parágrafo do texto CG1A1-I, a palavra \"mágica\" está empregada como um",
+                          "alternativas":  [
+                                               "A) adjetivo.",
+                                               "B) advérbio de modo.",
+                                               "C) pronome.",
+                                               "D) substantivo.",
+                                               "E) verbo."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q09",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q09)",
+                          "enunciado":  "Penúltimo parágrafo do texto CG1A1-I (Rachel de Queiroz, Choveu!):\n\"Pois choveu. Encheram-se os açudes, as várzeas deram nado, os rios subiram de barreira a barreira.\"\n\nEntende-se do penúltimo parágrafo do texto CG1A1-I que o segundo período expressa, em relação ao primeiro, uma ideia de",
+                          "alternativas":  [
+                                               "A) finalidade.",
+                                               "B) causa.",
+                                               "C) consequência.",
+                                               "D) conclusão.",
+                                               "E) explicação."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "cebraspe-tjce-2023-tj-q10",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q10)",
+                          "enunciado":  "Último parágrafo do texto CG1A1-I (Rachel de Queiroz, Choveu!):\n\"Mas ninguém espere muito de um inverno assim tardio. Já se agradece de joelhos o pasto aparentemente garantido, o gado salvo. Mas não se espera que haja milho. Talvez feijão, desse precoce que dá em dois meses.\"\n\nSem alteração da coerência das ideias do texto CG1A1-I, a expressão de tempo e de modo verbal da oração \"haja milho\" (terceiro período do último parágrafo) seria preservada caso a forma verbal \"haja\" fosse substituída por",
+                          "alternativas":  [
+                                               "A) ocorrerá.",
+                                               "B) terá.",
+                                               "C) existira.",
+                                               "D) apareça.",
+                                               "E) surge."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
                       }
                   ],
     "informatica":  [
@@ -8283,6 +8433,156 @@
                                              ],
                             "correta":  2,
                             "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "cebraspe-tjce-2023-tj-q11",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q11)",
+                            "enunciado":  "Se um usuário ligar um computador com Windows e realizar o login, a primeira tela apresentada ao usuário será",
+                            "alternativas":  [
+                                                 "A) o Internet Explorer.",
+                                                 "B) o Painel de Controle.",
+                                                 "C) a área de transferência.",
+                                                 "D) a Área de Trabalho.",
+                                                 "E) o Explorador de arquivos."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "cebraspe-tjce-2023-tj-q12",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q12)",
+                            "enunciado":  "Assinale a opção em que estão apresentados apenas aplicativos do pacote Office 365.",
+                            "alternativas":  [
+                                                 "A) Excel, Word, Windows Explorer",
+                                                 "B) Outlook, PowerPoint, Excel, Word",
+                                                 "C) PowerPoint, Excel, Paint, Word Pad",
+                                                 "D) Word Pad, PowerPoint, Excel",
+                                                 "E) Word, PowerPoint, Calculadora"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "cebraspe-tjce-2023-tj-q13",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q13)",
+                            "enunciado":  "Caso se queira fazer uma busca na Internet, um usuário deverá digitar na barra de endereços de um navegador Web",
+                            "alternativas":  [
+                                                 "A) o endereço do site de uma ferramenta de busca.",
+                                                 "B) o endereço de IP de uma rede sem fio.",
+                                                 "C) o endereço de email do usuário.",
+                                                 "D) o endereço de um provedor de Internet.",
+                                                 "E) os dados de usuário e senha do computador."
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "cebraspe-tjce-2023-tj-q14",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q14)",
+                            "enunciado":  "Assinale a opção que apresenta, respectivamente, a ferramenta do Windows utilizada para acesso a pastas no computador e a ferramenta da Microsoft utilizada para armazenamento de arquivos na nuvem.",
+                            "alternativas":  [
+                                                 "A) Facebook, LinkedIn",
+                                                 "B) Documentos, Downloads",
+                                                 "C) Explorador de Arquivos, OneDrive",
+                                                 "D) Office 365, Bing",
+                                                 "E) Google Drive, Dropbox"
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "cebraspe-tjce-2023-tj-q15",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q15)",
+                            "enunciado":  "O tipo de programa de computador malicioso que se propaga por meio de cópias de si mesmo e infecta computadores, tornando-os lentos ou indisponíveis, é chamado de",
+                            "alternativas":  [
+                                                 "A) hardware.",
+                                                 "B) malware.",
+                                                 "C) firewall.",
+                                                 "D) software.",
+                                                 "E) BackDoor."
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "cebraspe-sefazrj-2025-aud-q31",
+                            "disciplina":  "Informática",
+                            "origem":  "SEFAZ-RJ 2025 (Auditor Fiscal da Receita Estadual) — CEBRASPE (Q31)",
+                            "enunciado":  "Considerando o gerenciamento de workloads em um ambiente de nuvem, assinale a opção correta.",
+                            "alternativas":  [
+                                                 "A) Os workloads em nuvem prescindem de monitoramento constante.",
+                                                 "B) A utilização de instâncias de computação preemptivas é sempre adequada para qualquer workload.",
+                                                 "C) O auto-scaling ajusta a capacidade computacional conforme a necessidade, com possível aumento dos custos na falta de controle adequado.",
+                                                 "D) As instâncias reservadas são apropriadas para todos os tipos de workloads.",
+                                                 "E) A utilização de uma única zona de disponibilidade para todos os workloads não afeta o downtime."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "cebraspe-sefazrj-2025-aud-q39",
+                            "disciplina":  "Informática",
+                            "origem":  "SEFAZ-RJ 2025 (Auditor Fiscal da Receita Estadual) — CEBRASPE (Q39)",
+                            "enunciado":  "O WAF (web application firewalls)",
+                            "alternativas":  [
+                                                 "A) elimina a necessidade de desenvolvimento de código seguro nas aplicações web.",
+                                                 "B) protege as aplicações web contra todos os tipos de ataques cibernéticos conhecidos.",
+                                                 "C) funciona exclusivamente no nível de rede (camada 3 do modelo OSI) para proteger aplicações web.",
+                                                 "D) substitui outras práticas de segurança, como o uso de SSL/TLS e a implementação de políticas de segurança de rede.",
+                                                 "E) pode ser implementado em modo de detecção (passivo) ou em modo de prevenção (ativo)."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "cebraspe-sefazrj-2025-aud-q45",
+                            "disciplina":  "Informática",
+                            "origem":  "SEFAZ-RJ 2025 (Auditor Fiscal da Receita Estadual) — CEBRASPE (Q45)",
+                            "enunciado":  "A característica da arquitetura zero trust definida como a divisão dos perímetros de segurança das redes em pequenas zonas para manter os acessos compartimentados, impedir o movimento lateral de ameaças e reduzir a superfície de ataque em casos de violações de segurança é denominada",
+                            "alternativas":  [
+                                                 "A) controle dos dispositivos.",
+                                                 "B) autenticação multifator.",
+                                                 "C) privilégio mínimo.",
+                                                 "D) monitoramento constante.",
+                                                 "E) microssegmentação."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "cebraspe-sefazrj-2025-aud-q48",
+                            "disciplina":  "Informática",
+                            "origem":  "SEFAZ-RJ 2025 (Auditor Fiscal da Receita Estadual) — CEBRASPE (Q48)",
+                            "enunciado":  "Assinale a opção em que é apresentada recomendação de segurança em norma padrão a usuários de dispositivos endpoint corporativos.",
+                            "alternativas":  [
+                                                 "A) encerramento de sessões ativas e finalização de serviços quando não forem mais necessários",
+                                                 "B) utilização de dispositivos corporativos em propósitos pessoais somente quando conectados a redes externas à organização",
+                                                 "C) não realização de backup dos dados armazenados no dispositivo quando conectados a redes sem fio",
+                                                 "D) bloqueio da limpeza remota de dados nos dispositivos corporativos para evitar a perda de dados sensíveis armazenados",
+                                                 "E) armazenamento em nuvem privada dos artefatos privados desenvolvidos nos equipamentos corporativos"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "cebraspe-sefazrj-2025-aud-q49",
+                            "disciplina":  "Informática",
+                            "origem":  "SEFAZ-RJ 2025 (Auditor Fiscal da Receita Estadual) — CEBRASPE (Q49)",
+                            "enunciado":  "Os certificados digitais autoassinados são utilizados com baixo ou nenhum risco de segurança para as organizações",
+                            "alternativas":  [
+                                                 "A) para criptografia de conteúdo de email pela Internet.",
+                                                 "B) no acesso de usuários externos a redes corporativas por meio de VPN.",
+                                                 "C) na proteção de tráfego entre servidores web e navegadores e de comunicações.",
+                                                 "D) em ambiente de desenvolvimento de software para testagem da comunicação segura pela rede.",
+                                                 "E) para assinatura digital de códigos de software em ambientes de produção."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
                         }
                     ],
     "rlm":  [
@@ -8913,6 +9213,156 @@
                                      ],
                     "correta":  1,
                     "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "cebraspe-tjce-2023-tj-q16",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q16)",
+                    "enunciado":  "Após uma infecção viral ter atingido os servidores de determinado órgão público, uma junta médica fez um levantamento dos casos de infecção, tendo concluído que os servidores técnicos e analistas se encaixavam em uma, e somente uma, das seguintes categorias: não infectado, infectado com sintomas e infectado sem sintomas. Na tabela a seguir, é mostrada a proporção de servidores distribuídos em cada uma dessas categorias.\n\n| Categoria | Técnico | Analista |\n|---|---|---|\n| não infectado | 20% | 15% |\n| infectado com sintomas | 25% | 60% |\n| infectado sem sintomas | 55% | 25% |\n\nNesse órgão público, o número de servidores é distribuído por cargo e sexo de acordo com a tabela que se segue.\n\n| Cargo | Masculino | Feminino |\n|---|---|---|\n| técnico | 100 | 120 |\n| analista | 80 | 100 |\n\nCom base nessas informações e considerando que a proporção de indivíduos do sexo feminino e do sexo masculino se mantenha nas referidas categorias, é correto afirmar que o número de indivíduos do sexo feminino infectados sem sintomas é igual a",
+                    "alternativas":  [
+                                         "A) 91.",
+                                         "B) 32.",
+                                         "C) 39.",
+                                         "D) 73.",
+                                         "E) 90."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "cebraspe-tjce-2023-tj-q17",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q17)",
+                    "enunciado":  "Considerando-se que, em uma estante, há 3 livros de direito constitucional, 2 livros de direito tributário e 3 livros de direito trabalhista, é correto afirmar que o número de maneiras distintas de se organizarem os livros na estante de modo que os livros de direito constitucional fiquem sempre juntos é igual a",
+                    "alternativas":  [
+                                         "A) 18.",
+                                         "B) 72.",
+                                         "C) 720.",
+                                         "D) 40.320.",
+                                         "E) 4.320."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "cebraspe-tjce-2023-tj-q18",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q18)",
+                    "enunciado":  "Supondo que P represente a afirmação \"Há 250 artigos na constituição brasileira\" e que Q seja a afirmação \"No Brasil existem mais de 34 mil leis\", assinale a opção em que é apresentada a simbolização correta para a afirmação \"Não há 250 artigos na constituição brasileira e no Brasil não existem mais de 34 mil leis\".",
+                    "alternativas":  [
+                                         "A) ~(P ˅ Q)",
+                                         "B) ~(P → Q)",
+                                         "C) ~(P ˄ Q)",
+                                         "D) ~P ˄ Q",
+                                         "E) ~P ˅ ~Q"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "cebraspe-tjce-2023-tj-q19",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q19)",
+                    "enunciado":  "Considere-se que um grupo de 50 servidores de um tribunal tenha sido selecionado para realizar cursos de aperfeiçoamento e que cada pessoa desse grupo faça pelo menos um dos seguintes dois cursos: gestão de projetos e ciência de dados. Nessa situação hipotética, se 29 pessoas fizerem ambos os cursos e 37 pessoas fizerem pelo menos o curso de gestão de projetos, o número exato de pessoas que farão apenas o curso de ciência de dados é igual a",
+                    "alternativas":  [
+                                         "A) 8.",
+                                         "B) 13.",
+                                         "C) 42.",
+                                         "D) 21.",
+                                         "E) 33."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "cebraspe-tjce-2023-tj-q20",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-CE 2023 (Técnico Judiciário) — CEBRASPE (Q20)",
+                    "enunciado":  "Sendo P e Q duas proposições lógicas, é correto afirmar que a proposição composta [(P → Q) ˄ P] → Q é uma",
+                    "alternativas":  [
+                                         "A) analogia.",
+                                         "B) contradição.",
+                                         "C) tautologia.",
+                                         "D) falácia.",
+                                         "E) contingência."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "cebraspe-sefazrj-2025-afp-q45",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "SEFAZ-RJ 2025 (Analista em Finanças Públicas) — CEBRASPE (Q45)",
+                    "enunciado":  "Texto CG1A8:\nEm concorrência a uma vaga de emprego, foi realizada uma avaliação com dez candidatos, cujas notas variaram entre 0 e 10, tendo dois ficado com nota 4, sete obtido nota 6 e um conquistado nota 9.\n\nCom base no texto CG1A8, é correto afirmar, quanto às medidas de posição obtidas a partir do conjunto de dados decorrente da referida avaliação, que",
+                    "alternativas":  [
+                                         "A) a moda é inferior à média e à mediana.",
+                                         "B) a moda é superior à média e à mediana.",
+                                         "C) a moda é igual à mediana e superior à média.",
+                                         "D) a mediana é inferior à média e igual à moda.",
+                                         "E) a mediana é inferior à média e à moda."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "cebraspe-sefazrj-2025-afp-q46",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "SEFAZ-RJ 2025 (Analista em Finanças Públicas) — CEBRASPE (Q46)",
+                    "enunciado":  "Texto CG1A8:\nEm concorrência a uma vaga de emprego, foi realizada uma avaliação com dez candidatos, cujas notas variaram entre 0 e 10, tendo dois ficado com nota 4, sete obtido nota 6 e um conquistado nota 9.\n\nA variância das notas finais dos candidatos mencionados no texto CG1A8 é",
+                    "alternativas":  [
+                                         "A) inferior a 1,3.",
+                                         "B) superior a 1,3 e inferior a 1,4.",
+                                         "C) superior a 1,4 e inferior a 1,5.",
+                                         "D) superior a 1,5 e inferior a 1,6.",
+                                         "E) superior a 1,6."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "cebraspe-sefazrj-2025-afp-q47",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "SEFAZ-RJ 2025 (Analista em Finanças Públicas) — CEBRASPE (Q47)",
+                    "enunciado":  "Se, de um grupo formado por 5 homens e 15 mulheres, duas pessoas são escolhidas aleatoriamente, a probabilidade de pelo menos uma das pessoas escolhidas ser mulher é",
+                    "alternativas":  [
+                                         "A) inferior a 80%.",
+                                         "B) superior a 80% e inferior a 85%.",
+                                         "C) superior a 85% e inferior a 90%.",
+                                         "D) superior a 90% e inferior a 95%.",
+                                         "E) superior a 95%."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "cebraspe-sefazrj-2025-afp-q49",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "SEFAZ-RJ 2025 (Analista em Finanças Públicas) — CEBRASPE (Q49)",
+                    "enunciado":  "Texto CG1A9:\nJoão foi jantar na casa de amigos e, ao perceber que seria servido bife, proferiu a seguinte afirmação: \"Só como bife cozido ou bem passado.\".\n\nCom base no texto CG1A9, assinale a opção que apresenta o número de linhas da tabela-verdade associada à proposição expressa por João.",
+                    "alternativas":  [
+                                         "A) 2",
+                                         "B) 4",
+                                         "C) 8",
+                                         "D) 16",
+                                         "E) 32"
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "cebraspe-sefazrj-2025-afp-q50",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "SEFAZ-RJ 2025 (Analista em Finanças Públicas) — CEBRASPE (Q50)",
+                    "enunciado":  "Texto CG1A9:\nJoão foi jantar na casa de amigos e, ao perceber que seria servido bife, proferiu a seguinte afirmação: \"Só como bife cozido ou bem passado.\".\n\nA partir do texto CG1A9, assinale a opção que apresenta, corretamente, a negação da proposição expressa por João.",
+                    "alternativas":  [
+                                         "A) Como bife cozido e bem passado.",
+                                         "B) Só não como bife cozido ou bem passado.",
+                                         "C) Não como bife nem cozido nem bem passado.",
+                                         "D) O bife não estava cozido, nem estava bem passado, mas o comi.",
+                                         "E) Como bife cozido ou bem passado."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
                 }
             ]
 }
