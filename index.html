@@ -390,6 +390,41 @@
       white-space: pre-line;
       margin: 10px 0 12px;
     }
+    .reading-round-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 14px; margin-bottom: 16px; border-radius: 12px;
+      background: var(--surface-solid); border: 1px solid var(--surface-border);
+    }
+    .reading-counter-pill {
+      font-size: 0.84rem; font-weight: 800; color: var(--coffee);
+    }
+    .item-card.reading-heard {
+      border-left: 5px solid var(--success);
+      background: rgba(45, 138, 104, 0.06);
+    }
+    .item-card.reading-heard .reading-passage {
+      opacity: 0.8;
+    }
+    .item-card.reading-focus-flash {
+      box-shadow: 0 0 0 3px var(--teal);
+      transition: box-shadow 0.3s ease;
+    }
+    .reading-check-label {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 5px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; border: 1px solid var(--surface-border);
+      background: var(--surface-solid); color: var(--coffee);
+      transition: all 0.15s ease; user-select: none;
+    }
+    .reading-check-label:hover { border-color: var(--teal); }
+    .reading-check-label.checked {
+      background: rgba(45, 138, 104, 0.14);
+      border-color: var(--success);
+      color: var(--success);
+    }
+    .reading-check-label input[type="checkbox"] {
+      width: auto; margin: 0; accent-color: var(--success); cursor: pointer;
+    }
 
     .video-frame { position: relative; width: 100%; padding-bottom: 56.25%; border-radius: 16px; overflow: hidden; background: #000; margin-top: 12px; }
     .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
@@ -685,7 +720,15 @@
     <section id="ingles" class="tab-panel">
       <div class="card">
         <h2>Inglês — 4 Habilidades (Speaking, Listening, Reading &amp; Writing)</h2>
-        <p class="subtitle">Repertório completo para 6 meses com frases práticas, áudio em velocidade ajustável (1.0x / 0.75x) e textos curtos de domínio público.</p>
+        <p class="subtitle">Repertório completo para 6 meses com frases práticas, áudio em velocidade ajustável (1.0x / 0.75x / 0.55x) e leitura guiada.</p>
+
+        <div class="reading-round-bar" id="readingRoundBar">
+          <span class="reading-counter-pill" id="readingRoundCounter">0 / 0 ouvidos nesta rodada</span>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <button class="icon-btn blue" type="button" onclick="goToNextUnreadReading()">⏭ Próximo não ouvido</button>
+            <button class="icon-btn coffee" type="button" onclick="resetReadingRound()">🔄 Nova rodada</button>
+          </div>
+        </div>
 
         <div class="grid-2">
           <div class="item-card">
@@ -694,8 +737,9 @@
             <p id="engPhrase" style="font-size: 1.05rem; font-weight: 800; color: var(--coffee); margin: 10px 0;"></p>
             <p id="engTrans" class="subtitle" style="margin-bottom: 12px;"></p>
             <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
-              <button class="btn btn-primary" onclick="speakEnglish(1)">🔊 Ouvir (1.0x)</button>
-              <button class="btn btn-secondary" onclick="speakEnglish(0.75)">🐢 Ouvir Lento (0.75x)</button>
+              <button class="btn btn-primary" onclick="speakEnglish(1.0)">🔊 Normal (1.0x)</button>
+              <button class="btn btn-secondary" onclick="speakEnglish(0.75)">🎧 Moderado (0.75x)</button>
+              <button class="btn btn-coffee" onclick="speakEnglish(0.55)">🐢 Lento (0.55x)</button>
               <button class="btn btn-outline" onclick="nextEngPhrase()">↻ Próxima frase</button>
             </div>
             <div style="margin-top: 10px;">
@@ -718,9 +762,6 @@
         </div>
 
         <h3 style="margin-top: 22px;">📖 Reading — Textos Curtos do Seu Interesse</h3>
-        <div class="notice-box" style="margin-bottom: 12px;">
-          Os trechos da <strong>Bíblia (KJV)</strong> e de <strong>Sherlock Holmes</strong> abaixo são de domínio público. Como as obras de <strong>J. R. R. Tolkien</strong> e <strong>Elisabeth Elliot</strong> ainda têm direitos autorais, você pode colar seus próprios trechos favoritos no formulário abaixo para ler e ouvir aqui.
-        </div>
 
         <div id="readingCardsContainer"></div>
 
@@ -1133,17 +1174,111 @@
       saveState(); renderLeiSeca();
     }
 
-    // ==================== READING ====================
+    // ==================== READING & ÁUDIO EM INGLÊS ====================
+    const INGLES_LIDOS_KEY = "ingles_lidos_rodada";
+    function loadInglesLidosRodada() {
+      try {
+        const raw = localStorage.getItem(INGLES_LIDOS_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+      } catch (e) {
+        return {};
+      }
+    }
+    function saveInglesLidosRodada(map) {
+      try { localStorage.setItem(INGLES_LIDOS_KEY, JSON.stringify(map || {})); } catch (e) {}
+    }
+    function speakEnglishText(text, rate) {
+      if (!text || !("speechSynthesis" in window)) return alert("Navegador sem suporte a voz.");
+      const targetRate = Math.max(0.1, Math.min(2.0, Number(rate) || 1.0));
+      window.speechSynthesis.cancel();
+      setTimeout(() => {
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = "en-US";
+        const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        const preferredVoice =
+          voices.find((v) => v.lang === "en-US" && v.localService) ||
+          voices.find((v) => v.lang === "en-US") ||
+          voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("en"));
+        if (preferredVoice) u.voice = preferredVoice;
+        u.rate = targetRate;
+        window.speechSynthesis.speak(u);
+      }, 40);
+    }
     function getAllReadings() { return mergeUniqueById(defaultReadings, state.customReadings); }
+    function formatReadingCategory(cat) {
+      return String(cat || "").replace(/\s*\(Domínio Público\)/gi, "").trim() || "Reading";
+    }
     function renderReadings() {
-      const c = document.getElementById("readingCardsContainer"); if (!c) return;
-      c.innerHTML = getAllReadings().map((r, idx) => `<div class="item-card" id="reading-${r.id}"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;"><div><span class="tag">${r.categoria}</span><h3 style="margin:6px 0 0;">${r.titulo}</h3></div><div style="display:flex; gap:6px;"><button class="icon-btn" onclick="speakTextByIndex(${idx}, 1)">🔊 1.0x</button><button class="icon-btn blue" onclick="speakTextByIndex(${idx}, 0.75)">🐢 0.75x</button></div></div><p class="reading-passage">${r.texto}</p></div>`).join("");
+      const c = document.getElementById("readingCardsContainer");
+      const counter = document.getElementById("readingRoundCounter");
+      const all = getAllReadings();
+      const lidos = loadInglesLidosRodada();
+      const heardCount = all.filter((r) => Boolean(lidos[r.id])).length;
+      if (counter) counter.textContent = `${heardCount} / ${all.length} ouvidos nesta rodada`;
+      if (!c) return;
+      const ordered = [
+        ...all.filter((r) => !lidos[r.id]),
+        ...all.filter((r) => Boolean(lidos[r.id]))
+      ];
+      c.innerHTML = ordered.map((r) => {
+        const isHeard = Boolean(lidos[r.id]);
+        const safeId = String(r.id).replace(/'/g, "\\'");
+        return `<div class="item-card${isHeard ? " reading-heard" : ""}" id="reading-${r.id}">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;">
+            <div>
+              <span class="tag">${formatReadingCategory(r.categoria)}</span>
+              <h3 style="margin:6px 0 0;">${r.titulo}</h3>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
+              <button class="icon-btn" type="button" onclick="speakReadingById('${safeId}', 1.0)">🔊 Normal (1.0x)</button>
+              <button class="icon-btn blue" type="button" onclick="speakReadingById('${safeId}', 0.75)">🎧 Moderado (0.75x)</button>
+              <button class="icon-btn coffee" type="button" onclick="speakReadingById('${safeId}', 0.55)">🐢 Lento (0.55x)</button>
+              <label class="reading-check-label${isHeard ? " checked" : ""}">
+                <input type="checkbox" ${isHeard ? "checked" : ""} onchange="toggleReadingHeard('${safeId}')" />
+                <span>${isHeard ? "✓ Ouvido nesta rodada" : "Marcar como ouvido"}</span>
+              </label>
+            </div>
+          </div>
+          <p class="reading-passage">${r.texto}</p>
+        </div>`;
+      }).join("");
+    }
+    function speakReadingById(id, rate) {
+      const item = getAllReadings().find((r) => r.id === id);
+      if (!item) return;
+      speakEnglishText(item.texto, rate);
     }
     function speakTextByIndex(idx, rate) {
       const item = getAllReadings()[idx];
-      if (!item || !("speechSynthesis" in window)) return alert("Navegador sem suporte a voz.");
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(item.texto); u.lang = "en-US"; u.rate = rate; window.speechSynthesis.speak(u);
+      if (!item) return;
+      speakEnglishText(item.texto, rate);
+    }
+    function toggleReadingHeard(id) {
+      const lidos = loadInglesLidosRodada();
+      if (lidos[id]) delete lidos[id];
+      else lidos[id] = true;
+      saveInglesLidosRodada(lidos);
+      renderReadings();
+    }
+    function resetReadingRound() {
+      saveInglesLidosRodada({});
+      renderReadings();
+    }
+    function goToNextUnreadReading() {
+      const all = getAllReadings();
+      const lidos = loadInglesLidosRodada();
+      const nextItem = all.find((r) => !lidos[r.id]);
+      if (!nextItem) {
+        alert("Todos os trechos desta rodada já foram ouvidos! Clique em \"Nova rodada\" para recomeçar.");
+        return;
+      }
+      const el = document.getElementById(`reading-${nextItem.id}`);
+      if (el) {
+        el.scrollIntoView({ behavior: "smooth", block: "center" });
+        el.classList.add("reading-focus-flash");
+        setTimeout(() => el.classList.remove("reading-focus-flash"), 1400);
+      }
     }
     function addCustomReading() {
       const titulo = document.getElementById("customReadTitle").value.trim();
@@ -1247,9 +1382,7 @@
     function nextEngPhrase() { engIdx = (engIdx + 1) % engPhrases.length; renderEngPhrase(); document.getElementById("speechResult").textContent = ""; }
     function nextWritingPrompt() { promptIdx = (promptIdx + 1) % writingPrompts.length; document.getElementById("writingPromptText").textContent = writingPrompts[promptIdx]; }
     function speakEnglish(rate) {
-      if (!("speechSynthesis" in window)) return alert("Navegador sem suporte a voz.");
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(engPhrases[engIdx].en); u.lang = "en-US"; u.rate = rate; window.speechSynthesis.speak(u);
+      speakEnglishText(engPhrases[engIdx].en, rate);
     }
     function startSpeaking() {
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
