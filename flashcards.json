@@ -880,5 +880,125 @@
         "deck":  "Inglês",
         "front":  "Leave all results (vocabulário devocional — Elisabeth Elliot)",
         "back":  "Entregar / deixar todos os resultados (nas mãos de Deus). (Ênfase de Elliot na obediência fiel sem controlar o desfecho.)"
+    },
+    {
+        "id":  "fc-148",
+        "deck":  "Inglês",
+        "front":  "Downsitting and uprising (Bíblia KJV — Psalm 139:2)",
+        "back":  "Meu assentar e meu levantar. (Expressão poética da KJV para todas as ações cotidianas sob o olhar de Deus.)"
+    },
+    {
+        "id":  "fc-149",
+        "deck":  "Inglês",
+        "front":  "Thou compassest my path (Bíblia KJV — Psalm 139:3)",
+        "back":  "Tu cercas / esquadrinhas o meu caminho. (Do verbo arcaico 'compass', no sentido de cercar, observar por todos os lados.)"
+    },
+    {
+        "id":  "fc-150",
+        "deck":  "Inglês",
+        "front":  "Beset behind and before (Bíblia KJV — Psalm 139:5)",
+        "back":  "Cercado por trás e por diante. ('Beset' aqui significa envolver ou guardar completamente.)"
+    },
+    {
+        "id":  "fc-151",
+        "deck":  "Inglês",
+        "front":  "A good name is rather to be chosen than great riches (Bíblia KJV — Proverbs 22:1)",
+        "back":  "Mais vale o bom nome do que as muitas riquezas. ('Rather to be chosen' significa preferível / digno de ser escolhido antes.)"
+    },
+    {
+        "id":  "fc-152",
+        "deck":  "Inglês",
+        "front":  "A prudent man foreseeth the evil (Bíblia KJV — Proverbs 22:3)",
+        "back":  "O prudente prevê o mal. ('Foreseeth' é a forma arcaica de 'foresees' — enxerga de antemão.)"
+    },
+    {
+        "id":  "fc-153",
+        "deck":  "Inglês",
+        "front":  "Chemical vessel (Sherlock Holmes — The Adventure of the Dancing Men)",
+        "back":  "Recipiente / frasco químico. (Contexto: Holmes curvado sobre seus experimentos químicos em Baker Street.)"
+    },
+    {
+        "id":  "fc-154",
+        "deck":  "Inglês",
+        "front":  "A particularly malodorous product (Sherlock Holmes — The Adventure of the Dancing Men)",
+        "back":  "Uma substância particularmente malcheirosa. ('Malodorous' = fétido, de odor desagradável.)"
+    },
+    {
+        "id":  "fc-155",
+        "deck":  "Inglês",
+        "front":  "Lank (Sherlock Holmes — The Adventure of the Dancing Men)",
+        "back":  "Magro, esguio, desengonçado. (Usado por Watson para comparar Holmes a uma ave alta e cinzenta.)"
+    },
+    {
+        "id":  "fc-156",
+        "deck":  "Inglês",
+        "front":  "Singularly uninteresting (Sherlock Holmes — The Adventure of the Norwood Builder)",
+        "back":  "Singularmente desinteressante / sem graça. (Advérbio típico da prosa de Conan Doyle para enfatizar algo notável.)"
+    },
+    {
+        "id":  "fc-157",
+        "deck":  "Inglês",
+        "front":  "The late lamented (Sherlock Holmes — The Adventure of the Norwood Builder)",
+        "back":  "O falecido e pranteado / saudoso. (Expressão formal — aqui usada com ironia por Holmes ao se referir a Moriarty.)"
+    },
+    {
+        "id":  "fc-158",
+        "deck":  "Inglês",
+        "front":  "I do not love the bright sword for its sharpness, nor the arrow for its swiftness, nor the warrior for his glory. I love only that which they defend. (J. R. R. Tolkien — The Two Towers)",
+        "back":  "Não amo a espada brilhante pela sua agudeza, nem a flecha pela sua rapidez, nem o guerreiro pela sua glória. Amo apenas aquilo que eles defendem. (Fala de Faramir sobre a defesa justa, não pela guerra em si.)"
+    },
+    {
+        "id":  "fc-159",
+        "deck":  "Inglês",
+        "front":  "Faithless is he that says farewell when the road darkens. (J. R. R. Tolkien — The Fellowship of the Ring)",
+        "back":  "Infiel é aquele que diz adeus quando o caminho escurece. (Fala de Gimli no Conselho de Elrond, sobre lealdade na adversidade.)"
+    },
+    {
+        "id":  "fc-160",
+        "deck":  "Inglês",
+        "front":  "Let him not vow to walk in the dark, who has not seen the nightfall. (J. R. R. Tolkien — The Fellowship of the Ring)",
+        "back":  "Não jure andar na escuridão quem ainda não viu o cair da noite. (Resposta de Elrond a Gimli, advertindo contra promessas apressadas sem conhecer a provação.)"
+    },
+    {
+        "id":  "fc-161",
+        "deck":  "Inglês",
+        "front":  "I wish it need not have happened in my time. (J. R. R. Tolkien — The Fellowship of the Ring)",
+        "back":  "Gostaria que isso não tivesse acontecido no meu tempo. (Lamento de Frodo diante da crise do Anel, respondido por Gandalf.)"
+    },
+    {
+        "id":  "fc-162",
+        "deck":  "Inglês",
+        "front":  "Small hands do them because they must, while the eyes of the great are elsewhere. (J. R. R. Tolkien — The Fellowship of the Ring)",
+        "back":  "Mãos pequenas os realizam porque precisam, enquanto os olhos dos grandes estão em outro lugar. (Fala de Elrond sobre grandes feitos realizados pelos humildes.)"
+    },
+    {
+        "id":  "fc-163",
+        "deck":  "Inglês",
+        "front":  "God never withholds from His child that which His love and wisdom call good. (Elisabeth Elliot)",
+        "back":  "Deus nunca retém de Seu filho aquilo que Seu amor e Sua sabedoria chamam de bom. (Reflexão de Elliot sobre a bondade e soberania divina nas recusas.)"
+    },
+    {
+        "id":  "fc-164",
+        "deck":  "Inglês",
+        "front":  "God never denies us our hearts' desire except to give us something better. (Elisabeth Elliot)",
+        "back":  "Deus nunca nos nega o desejo do coração, senão para nos dar algo melhor. (Continuação da mesma reflexão sobre confiança nas decisões de Deus.)"
+    },
+    {
+        "id":  "fc-165",
+        "deck":  "Inglês",
+        "front":  "The fact that I am a woman does not make me a different kind of Christian, but the fact that I am a Christian does make me a different kind of woman. (Elisabeth Elliot — Let Me Be a Woman)",
+        "back":  "O fato de eu ser mulher não faz de mim um tipo diferente de cristã, mas o fato de eu ser cristã faz de mim um tipo diferente de mulher. (Frase clássica do livro 'Let Me Be a Woman', de 1976.)"
+    },
+    {
+        "id":  "fc-166",
+        "deck":  "Inglês",
+        "front":  "Fear arises when we imagine that everything depends on us. (Elisabeth Elliot)",
+        "back":  "O medo surge quando imaginamos que tudo depende de nós. (Citação de Elliot sobre ansiedade versus confiança em Deus.)"
+    },
+    {
+        "id":  "fc-167",
+        "deck":  "Inglês",
+        "front":  "Suffering is never for nothing. (Elisabeth Elliot)",
+        "back":  "O sofrimento nunca é em vão / para nada. (Tema central e título de livro/palestras de Elisabeth Elliot sobre propósito redentor na dor.)"
     }
 ]

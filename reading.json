@@ -184,5 +184,29 @@
         "categoria":  "Sherlock Holmes (Domínio Público)",
         "titulo":  "The Adventure of the Empty House — Opening",
         "texto":  "It was in the spring of the year 1894 that all London was interested, and the fashionable world dismayed, by the murder of the Honourable Ronald Adair under most unusual and inexplicable circumstances. The public has already learned those particulars of the crime which came out in the police investigation; but a good deal was suppressed upon that occasion, since the case for the prosecution was so overwhelmingly strong that it was not necessary to bring forward all the facts."
+    },
+    {
+        "id":  "read-psalm-139",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 139:1–5",
+        "texto":  "O LORD, thou hast searched me, and known me.\nThou knowest my downsitting and mine uprising, thou understandest my thought afar off.\nThou compassest my path and my lying down, and art acquainted with all my ways.\nFor there is not a word in my tongue, but, lo, O LORD, thou knowest it altogether.\nThou hast beset me behind and before, and laid thine hand upon me."
+    },
+    {
+        "id":  "read-prov-22",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Proverbs 22:1–4",
+        "texto":  "A good name is rather to be chosen than great riches, and loving favour rather than silver and gold.\nThe rich and poor meet together: the LORD is the maker of them all.\nA prudent man foreseeth the evil, and hideth himself: but the simple pass on, and are punished.\nBy humility and the fear of the LORD are riches, and honour, and life."
+    },
+    {
+        "id":  "read-holmes-17",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Dancing Men — Opening",
+        "texto":  "Holmes had been seated for some hours in silence with his long, thin back curved over a chemical vessel in which he was brewing a particularly malodorous product. His head was sunk upon his breast, and he looked from my point of view like a strange, lank bird, with dull grey plumage and a black top-knot."
+    },
+    {
+        "id":  "read-holmes-18",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Norwood Builder — Opening",
+        "texto":  "\"From the point of view of the criminal expert,\" said Mr. Sherlock Holmes, \"London has become a singularly uninteresting city since the death of the late lamented Professor Moriarty.\""
     }
 ]
