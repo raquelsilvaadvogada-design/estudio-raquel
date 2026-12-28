@@ -1,164 +1,188 @@
 [
-  {
-    "id": "read-psalm-23",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Psalm 23 (Complete)",
-    "texto": "The LORD is my shepherd; I shall not want.\nHe maketh me to lie down in green pastures: he leadeth me beside the still waters.\nHe restoreth my soul: he leadeth me in the paths of righteousness for his name's sake.\nYea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\nThou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.\nSurely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."
-  },
-  {
-    "id": "read-1cor-13",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "1 Corinthians 13:4–7",
-    "texto": "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,\nDoth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;\nRejoiceth not in iniquity, but rejoiceth in the truth;\nBeareth all things, believeth all things, hopeth all things, endureth all things."
-  },
-  {
-    "id": "read-prov-3",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Proverbs 3:5–6",
-    "texto": "Trust in the LORD with all thine heart; and lean not unto thine own understanding.\nIn all thy ways acknowledge him, and he shall direct thy paths."
-  },
-  {
-    "id": "read-holmes-1",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "A Scandal in Bohemia — Arthur Conan Doyle (Opening)",
-    "texto": "To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind."
-  },
-  {
-    "id": "read-holmes-2",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Hound of the Baskervilles — Opening Reflection",
-    "texto": "Mr. Sherlock Holmes, who was usually very late in the mornings, save upon those not infrequent occasions when he was up all night, was seated at the breakfast table. I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before."
-  },
-  {
-    "id": "read-psalm-121",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Psalm 121 (Complete)",
-    "texto": "I will lift up mine eyes unto the hills, from whence cometh my help.\nMy help cometh from the LORD, which made heaven and earth.\nHe will not suffer thy foot to be moved: he that keepeth thee will not slumber.\nBehold, he that keepeth Israel shall neither slumber nor sleep.\nThe LORD is thy keeper: the LORD is thy shade upon thy right hand.\nThe sun shall not smite thee by day, nor the moon by night.\nThe LORD shall preserve thee from all evil: he shall preserve thy soul.\nThe LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."
-  },
-  {
-    "id": "read-psalm-1",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Psalm 1:1–3",
-    "texto": "Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.\nBut his delight is in the law of the LORD; and in his law doth he meditate day and night.\nAnd he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper."
-  },
-  {
-    "id": "read-holmes-3",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Red-Headed League — Opening",
-    "texto": "I had called upon my friend, Mr. Sherlock Holmes, one day in the autumn of last year, and found him in deep conversation with a very stout, florid-faced, elderly gentleman, with fiery red hair. With an apology for my intrusion, I was about to withdraw, when Holmes pulled me abruptly into the room and closed the door behind me."
-  },
-  {
-    "id": "read-holmes-4",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "A Case of Identity — Opening Reflection",
-    "texto": "\"My dear fellow,\" said Sherlock Holmes as we sat on either side of the fire in his lodgings at Baker Street, \"life is infinitely stranger than anything which the mind of man could invent. We would not dare to conceive the things which are really mere commonplaces of existence. If we could fly out of that window hand in hand, hover over this great city, gently remove the roofs, and peep in at the queer things which are going on, the strange coincidences, the plannings, the cross-purposes, the wonderful chains of events, working through generations, and leading to the most outré results, it would make all fiction with its conventionalities and foreseen conclusions most stale and unprofitable.\""
-  },
-  {
-    "id": "read-holmes-5",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Adventure of the Speckled Band — Opening",
-    "texto": "It was early in April in the year '83 that I woke one morning to find Sherlock Holmes standing, fully dressed, by the side of my bed. He was a late riser, as a rule, and as the clock on the mantelpiece showed me that it was only a quarter-past seven, I blinked up at him in some surprise, and perhaps just a little resentment, for I was myself regular in my habits."
-  },
-  {
-    "id": "read-holmes-6",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Boscombe Valley Mystery — Opening",
-    "texto": "We were seated at breakfast one morning, my wife and I, when the maid brought in a telegram. It was from Sherlock Holmes and ran in this way: \"Have you a couple of days to spare? Have just been wired for from the west of England in connection with Boscombe Valley tragedy. Shall be glad if you will come with me. Air and scenery perfect. Leave Paddington by the 11:15.\""
-  },
-  {
-    "id": "read-psalm-46",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Psalm 46:1–3",
-    "texto": "God is our refuge and strength, a very present help in trouble.\nTherefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;\nThough the waters thereof roar and be troubled, though the mountains shake with the swelling thereof. Selah."
-  },
-  {
-    "id": "read-prov-4",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Proverbs 4:23–26",
-    "texto": "Keep thy heart with all diligence; for out of it are the issues of life.\nPut away from thee a froward mouth, and perverse lips put far from thee.\nLet thine eyes look right on, and let thine eyelids look straight before thee.\nPonder the path of thy feet, and let all thy ways be established."
-  },
-  {
-    "id": "read-holmes-7",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Five Orange Pips — Opening",
-    "texto": "When I glance over my notes and records of the Sherlock Holmes cases between the years '82 and '90, I am faced by so many which present strange and interesting features that it is no easy matter to know which to choose and which to leave. Some, however, have already gained publicity through the papers, and others have not offered a field for those peculiar qualities which my friend possessed in so high a degree, and which it is the object of these papers to illustrate. Some, too, have baffled his analytical skill, and would be, as narratives, beginnings without an ending, while others have been but partially cleared up, and have their explanations founded rather upon conjecture and surmise than on that absolute logical proof which was so dear to him. There is, however, one of these last which was so remarkable in its details and so startling in its results that I am tempted to give some account of it in spite of the fact that there are points in connection with it which never have been, and probably never will be, entirely cleared up."
-  },
-  {
-    "id": "read-holmes-8",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Final Problem — Opening",
-    "texto": "It is with a heavy heart that I take up my pen to write these the last words in which I shall ever record the singular gifts by which my friend Mr. Sherlock Holmes was distinguished. In an incoherent and, as I deeply feel, an entirely inadequate fashion, I have endeavored to give some account of my strange experiences in his company from the chance which first brought us together at the period of the 'Study in Scarlet,' up to the time of his interference in the matter of the 'Naval Treaty'—an interference which had the unquestionable effect of preventing a serious international complication. It was my intention to have stopped there, and to have said nothing of that event which has created a void in my life which the lapse of two years has done little to fill. My hand has been forced, however, by the recent letters in which Colonel James Moriarty defends the memory of his brother, and I have no choice but to lay the facts before the public exactly as they occurred. I alone know the absolute truth of the matter, and I am satisfied that the time has come when no good purpose is to be served by its suppression. As far as I know, there have been only three accounts in the public press: that in the Journal de Geneve on May 6th, 1891, the Reuter's despatch in the English papers on May 7th, and finally the recent letter to which I have alluded. Of these the first and second were extremely condensed, while the last is, as I shall now show, an absolute perversion of the facts. It lies with me to tell for the first time what really took place between Professor Moriarty and Mr. Sherlock Holmes."
-  },
-  {
-    "id": "read-psalm-100",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Psalm 100 (Complete)",
-    "texto": "Make a joyful noise unto the LORD, all ye lands.\nServe the LORD with gladness: come before his presence with singing.\nKnow ye that the LORD he is God: it is he that hath made us, and not we ourselves; we are his people, and the sheep of his pasture.\nEnter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.\nFor the LORD is good; his mercy is everlasting; and his truth endureth to all generations."
-  },
-  {
-    "id": "read-isaiah-40",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Isaiah 40:28–31",
-    "texto": "Hast thou not known? hast thou not heard, that the everlasting God, the LORD, the Creator of the ends of the earth, fainteth not, neither is weary? there is no searching of his understanding.\nHe giveth power to the faint; and to them that have no might he increaseth strength.\nEven the youths shall faint and be weary, and the young men shall utterly fall:\nBut they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
-  },
-  {
-    "id": "read-holmes-9",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Adventure of the Engineer's Thumb — Opening",
-    "texto": "Of all the problems which have been submitted to my friend, Mr. Sherlock Holmes, for solution during the years of our intimacy, there were only two which I was the means of introducing to his notice—that of Mr. Hatherley's thumb, and that of Colonel Warburton's madness."
-  },
-  {
-    "id": "read-holmes-10",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Adventure of the Noble Bachelor — Opening",
-    "texto": "The Lord St. Simon marriage, and its curious termination, have long ceased to be a subject of interest in those exalted circles in which the unfortunate bridegroom moves. Fresh scandals have eclipsed it, and their more piquant details have drawn the gossips away from this four-year-old drama. As I have reason to believe, however, that the full facts have never been revealed to the general public, and as my friend Sherlock Holmes had a considerable share in clearing the matter up, I feel that no memoir of him would be complete without some little sketch of this remarkable episode."
-  },
-  {
-    "id": "read-psalm-91",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Psalm 91:1–4",
-    "texto": "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.\nI will say of the LORD, He is my refuge and my fortress: my God; in him will I trust.\nSurely he shall deliver thee from the snare of the fowler, and from the noisome pestilence.\nHe shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."
-  },
-  {
-    "id": "read-prov-2",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Proverbs 2:1–6",
-    "texto": "My son, if thou wilt receive my words, and hide my commandments with thee;\nSo that thou incline thine ear unto wisdom, and apply thine heart to understanding;\nYea, if thou criest after knowledge, and liftest up thy voice for understanding;\nIf thou seekest her as silver, and searchest for her as for hid treasures;\nThen shalt thou understand the fear of the LORD, and find the knowledge of God.\nFor the LORD giveth wisdom: out of his mouth cometh knowledge and understanding."
-  },
-  {
-    "id": "read-holmes-11",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Adventure of the Blue Carbuncle — Opening",
-    "texto": "I had called upon my friend Sherlock Holmes upon the second morning after Christmas, with the intention of wishing him the compliments of the season. He was lounging upon the sofa in a purple dressing-gown, a pipe-rack within his reach upon the right, and a pile of crumpled morning papers, evidently newly studied, near at hand. Beside the couch was a wooden chair, and on the angle of the back hung a very seedy and disreputable hard-felt hat, much the worse for wear, and cracked in several places. A lens and a forceps lying upon the seat of the chair suggested that the hat had been suspended in this manner for the purpose of examination."
-  },
-  {
-    "id": "read-holmes-12",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Adventure of the Copper Beeches — Opening",
-    "texto": "\"To the man who loves art for its own sake,\" remarked Sherlock Holmes, tossing aside the advertisement sheet of The Daily Telegraph, \"it is frequently in its least important and lowliest manifestations that the keenest pleasure is to be derived. It is pleasant to me to observe, Watson, that you have so far grasped this truth that in these little records of our cases which you have been good enough to draw up, and, I am bound to say, occasionally to embellish, you have given prominence not so much to the many causes célèbres and sensational trials in which I have figured but rather to those incidents which may have been trivial in themselves, but which have given room for those faculties of deduction and of logical synthesis which I have made my special province.\""
-  },
-  {
-    "id": "read-psalm-19",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Psalm 19:1–4",
-    "texto": "The heavens declare the glory of God; and the firmament sheweth his handywork.\nDay unto day uttereth speech, and night unto night sheweth knowledge.\nThere is no speech nor language, where their voice is not heard.\nTheir line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,"
-  },
-  {
-    "id": "read-prov-16",
-    "categoria": "Bíblia (KJV)",
-    "titulo": "Proverbs 16:1–3",
-    "texto": "The preparations of the heart in man, and the answer of the tongue, is from the LORD.\nAll the ways of a man are clean in his own eyes; but the LORD weigheth the spirits.\nCommit thy works unto the LORD, and thy thoughts shall be established."
-  },
-  {
-    "id": "read-holmes-13",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Man with the Twisted Lip — Opening",
-    "texto": "Isa Whitney, brother of the late Elias Whitney, D.D., Principal of the Theological College of St. George's, was much addicted to opium. The habit grew upon him, as I understand, from some foolish freak when he was at college; for having read De Quincey's description of his dreams and sensations, he had drenched his tobacco with laudanum in an attempt to produce the same effects. He found, as so many more have done, that the practice is easier to attain than to get rid of, and for many years he continued to be a slave to the drug, an object of mingled horror and pity to his friends and relatives. I can see him now, with yellow, pasty face, drooping lids, and pin-point pupils, all huddled in a chair, the wreck and ruin of a noble man."
-  },
-  {
-    "id": "read-holmes-14",
-    "categoria": "Sherlock Holmes (Domínio Público)",
-    "titulo": "The Adventure of the Beryl Coronet — Opening",
-    "texto": "\"Holmes,\" said I as I stood one morning in our bow-window looking down the street, \"here is a madman coming along. It seems rather sad that his relatives should allow him to come out alone.\" My friend rose lazily from his armchair and stood with his hands in the pockets of his dressing-gown, looking over my shoulder. It was a bright, crisp February morning, and the snow of the day before still lay deep upon the ground, shimmering brightly in the wintry sun."
-  }
+    {
+        "id":  "read-psalm-23",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 23 (Complete)",
+        "texto":  "The LORD is my shepherd; I shall not want.\nHe maketh me to lie down in green pastures: he leadeth me beside the still waters.\nHe restoreth my soul: he leadeth me in the paths of righteousness for his name\u0027s sake.\nYea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\nThou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.\nSurely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."
+    },
+    {
+        "id":  "read-1cor-13",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "1 Corinthians 13:4–7",
+        "texto":  "Charity suffereth long, and is kind; charity envieth not; charity vaunteth not itself, is not puffed up,\nDoth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil;\nRejoiceth not in iniquity, but rejoiceth in the truth;\nBeareth all things, believeth all things, hopeth all things, endureth all things."
+    },
+    {
+        "id":  "read-prov-3",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Proverbs 3:5–6",
+        "texto":  "Trust in the LORD with all thine heart; and lean not unto thine own understanding.\nIn all thy ways acknowledge him, and he shall direct thy paths."
+    },
+    {
+        "id":  "read-holmes-1",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "A Scandal in Bohemia — Arthur Conan Doyle (Opening)",
+        "texto":  "To Sherlock Holmes she is always the woman. I have seldom heard him mention her under any other name. In his eyes she eclipses and predominates the whole of her sex. It was not that he felt any emotion akin to love for Irene Adler. All emotions, and that one particularly, were abhorrent to his cold, precise but admirably balanced mind."
+    },
+    {
+        "id":  "read-holmes-2",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Hound of the Baskervilles — Opening Reflection",
+        "texto":  "Mr. Sherlock Holmes, who was usually very late in the mornings, save upon those not infrequent occasions when he was up all night, was seated at the breakfast table. I stood upon the hearth-rug and picked up the stick which our visitor had left behind him the night before."
+    },
+    {
+        "id":  "read-psalm-121",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 121 (Complete)",
+        "texto":  "I will lift up mine eyes unto the hills, from whence cometh my help.\nMy help cometh from the LORD, which made heaven and earth.\nHe will not suffer thy foot to be moved: he that keepeth thee will not slumber.\nBehold, he that keepeth Israel shall neither slumber nor sleep.\nThe LORD is thy keeper: the LORD is thy shade upon thy right hand.\nThe sun shall not smite thee by day, nor the moon by night.\nThe LORD shall preserve thee from all evil: he shall preserve thy soul.\nThe LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore."
+    },
+    {
+        "id":  "read-psalm-1",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 1:1–3",
+        "texto":  "Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.\nBut his delight is in the law of the LORD; and in his law doth he meditate day and night.\nAnd he shall be like a tree planted by the rivers of water, that bringeth forth his fruit in his season; his leaf also shall not wither; and whatsoever he doeth shall prosper."
+    },
+    {
+        "id":  "read-holmes-3",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Red-Headed League — Opening",
+        "texto":  "I had called upon my friend, Mr. Sherlock Holmes, one day in the autumn of last year, and found him in deep conversation with a very stout, florid-faced, elderly gentleman, with fiery red hair. With an apology for my intrusion, I was about to withdraw, when Holmes pulled me abruptly into the room and closed the door behind me."
+    },
+    {
+        "id":  "read-holmes-4",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "A Case of Identity — Opening Reflection",
+        "texto":  "\"My dear fellow,\" said Sherlock Holmes as we sat on either side of the fire in his lodgings at Baker Street, \"life is infinitely stranger than anything which the mind of man could invent. We would not dare to conceive the things which are really mere commonplaces of existence. If we could fly out of that window hand in hand, hover over this great city, gently remove the roofs, and peep in at the queer things which are going on, the strange coincidences, the plannings, the cross-purposes, the wonderful chains of events, working through generations, and leading to the most outré results, it would make all fiction with its conventionalities and foreseen conclusions most stale and unprofitable.\""
+    },
+    {
+        "id":  "read-holmes-5",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Speckled Band — Opening",
+        "texto":  "It was early in April in the year \u002783 that I woke one morning to find Sherlock Holmes standing, fully dressed, by the side of my bed. He was a late riser, as a rule, and as the clock on the mantelpiece showed me that it was only a quarter-past seven, I blinked up at him in some surprise, and perhaps just a little resentment, for I was myself regular in my habits."
+    },
+    {
+        "id":  "read-holmes-6",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Boscombe Valley Mystery — Opening",
+        "texto":  "We were seated at breakfast one morning, my wife and I, when the maid brought in a telegram. It was from Sherlock Holmes and ran in this way: \"Have you a couple of days to spare? Have just been wired for from the west of England in connection with Boscombe Valley tragedy. Shall be glad if you will come with me. Air and scenery perfect. Leave Paddington by the 11:15.\""
+    },
+    {
+        "id":  "read-psalm-46",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 46:1–3",
+        "texto":  "God is our refuge and strength, a very present help in trouble.\nTherefore will not we fear, though the earth be removed, and though the mountains be carried into the midst of the sea;\nThough the waters thereof roar and be troubled, though the mountains shake with the swelling thereof. Selah."
+    },
+    {
+        "id":  "read-prov-4",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Proverbs 4:23–26",
+        "texto":  "Keep thy heart with all diligence; for out of it are the issues of life.\nPut away from thee a froward mouth, and perverse lips put far from thee.\nLet thine eyes look right on, and let thine eyelids look straight before thee.\nPonder the path of thy feet, and let all thy ways be established."
+    },
+    {
+        "id":  "read-holmes-7",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Five Orange Pips — Opening",
+        "texto":  "When I glance over my notes and records of the Sherlock Holmes cases between the years \u002782 and \u002790, I am faced by so many which present strange and interesting features that it is no easy matter to know which to choose and which to leave. Some, however, have already gained publicity through the papers, and others have not offered a field for those peculiar qualities which my friend possessed in so high a degree, and which it is the object of these papers to illustrate. Some, too, have baffled his analytical skill, and would be, as narratives, beginnings without an ending, while others have been but partially cleared up, and have their explanations founded rather upon conjecture and surmise than on that absolute logical proof which was so dear to him. There is, however, one of these last which was so remarkable in its details and so startling in its results that I am tempted to give some account of it in spite of the fact that there are points in connection with it which never have been, and probably never will be, entirely cleared up."
+    },
+    {
+        "id":  "read-holmes-8",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Final Problem — Opening",
+        "texto":  "It is with a heavy heart that I take up my pen to write these the last words in which I shall ever record the singular gifts by which my friend Mr. Sherlock Holmes was distinguished. In an incoherent and, as I deeply feel, an entirely inadequate fashion, I have endeavored to give some account of my strange experiences in his company from the chance which first brought us together at the period of the \u0027Study in Scarlet,\u0027 up to the time of his interference in the matter of the \u0027Naval Treaty\u0027—an interference which had the unquestionable effect of preventing a serious international complication. It was my intention to have stopped there, and to have said nothing of that event which has created a void in my life which the lapse of two years has done little to fill. My hand has been forced, however, by the recent letters in which Colonel James Moriarty defends the memory of his brother, and I have no choice but to lay the facts before the public exactly as they occurred. I alone know the absolute truth of the matter, and I am satisfied that the time has come when no good purpose is to be served by its suppression. As far as I know, there have been only three accounts in the public press: that in the Journal de Geneve on May 6th, 1891, the Reuter\u0027s despatch in the English papers on May 7th, and finally the recent letter to which I have alluded. Of these the first and second were extremely condensed, while the last is, as I shall now show, an absolute perversion of the facts. It lies with me to tell for the first time what really took place between Professor Moriarty and Mr. Sherlock Holmes."
+    },
+    {
+        "id":  "read-psalm-100",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 100 (Complete)",
+        "texto":  "Make a joyful noise unto the LORD, all ye lands.\nServe the LORD with gladness: come before his presence with singing.\nKnow ye that the LORD he is God: it is he that hath made us, and not we ourselves; we are his people, and the sheep of his pasture.\nEnter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.\nFor the LORD is good; his mercy is everlasting; and his truth endureth to all generations."
+    },
+    {
+        "id":  "read-isaiah-40",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Isaiah 40:28–31",
+        "texto":  "Hast thou not known? hast thou not heard, that the everlasting God, the LORD, the Creator of the ends of the earth, fainteth not, neither is weary? there is no searching of his understanding.\nHe giveth power to the faint; and to them that have no might he increaseth strength.\nEven the youths shall faint and be weary, and the young men shall utterly fall:\nBut they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint."
+    },
+    {
+        "id":  "read-holmes-9",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Engineer\u0027s Thumb — Opening",
+        "texto":  "Of all the problems which have been submitted to my friend, Mr. Sherlock Holmes, for solution during the years of our intimacy, there were only two which I was the means of introducing to his notice—that of Mr. Hatherley\u0027s thumb, and that of Colonel Warburton\u0027s madness."
+    },
+    {
+        "id":  "read-holmes-10",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Noble Bachelor — Opening",
+        "texto":  "The Lord St. Simon marriage, and its curious termination, have long ceased to be a subject of interest in those exalted circles in which the unfortunate bridegroom moves. Fresh scandals have eclipsed it, and their more piquant details have drawn the gossips away from this four-year-old drama. As I have reason to believe, however, that the full facts have never been revealed to the general public, and as my friend Sherlock Holmes had a considerable share in clearing the matter up, I feel that no memoir of him would be complete without some little sketch of this remarkable episode."
+    },
+    {
+        "id":  "read-psalm-91",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 91:1–4",
+        "texto":  "He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.\nI will say of the LORD, He is my refuge and my fortress: my God; in him will I trust.\nSurely he shall deliver thee from the snare of the fowler, and from the noisome pestilence.\nHe shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler."
+    },
+    {
+        "id":  "read-prov-2",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Proverbs 2:1–6",
+        "texto":  "My son, if thou wilt receive my words, and hide my commandments with thee;\nSo that thou incline thine ear unto wisdom, and apply thine heart to understanding;\nYea, if thou criest after knowledge, and liftest up thy voice for understanding;\nIf thou seekest her as silver, and searchest for her as for hid treasures;\nThen shalt thou understand the fear of the LORD, and find the knowledge of God.\nFor the LORD giveth wisdom: out of his mouth cometh knowledge and understanding."
+    },
+    {
+        "id":  "read-holmes-11",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Blue Carbuncle — Opening",
+        "texto":  "I had called upon my friend Sherlock Holmes upon the second morning after Christmas, with the intention of wishing him the compliments of the season. He was lounging upon the sofa in a purple dressing-gown, a pipe-rack within his reach upon the right, and a pile of crumpled morning papers, evidently newly studied, near at hand. Beside the couch was a wooden chair, and on the angle of the back hung a very seedy and disreputable hard-felt hat, much the worse for wear, and cracked in several places. A lens and a forceps lying upon the seat of the chair suggested that the hat had been suspended in this manner for the purpose of examination."
+    },
+    {
+        "id":  "read-holmes-12",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Copper Beeches — Opening",
+        "texto":  "\"To the man who loves art for its own sake,\" remarked Sherlock Holmes, tossing aside the advertisement sheet of The Daily Telegraph, \"it is frequently in its least important and lowliest manifestations that the keenest pleasure is to be derived. It is pleasant to me to observe, Watson, that you have so far grasped this truth that in these little records of our cases which you have been good enough to draw up, and, I am bound to say, occasionally to embellish, you have given prominence not so much to the many causes célèbres and sensational trials in which I have figured but rather to those incidents which may have been trivial in themselves, but which have given room for those faculties of deduction and of logical synthesis which I have made my special province.\""
+    },
+    {
+        "id":  "read-psalm-19",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 19:1–4",
+        "texto":  "The heavens declare the glory of God; and the firmament sheweth his handywork.\nDay unto day uttereth speech, and night unto night sheweth knowledge.\nThere is no speech nor language, where their voice is not heard.\nTheir line is gone out through all the earth, and their words to the end of the world. In them hath he set a tabernacle for the sun,"
+    },
+    {
+        "id":  "read-prov-16",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Proverbs 16:1–3",
+        "texto":  "The preparations of the heart in man, and the answer of the tongue, is from the LORD.\nAll the ways of a man are clean in his own eyes; but the LORD weigheth the spirits.\nCommit thy works unto the LORD, and thy thoughts shall be established."
+    },
+    {
+        "id":  "read-holmes-13",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Man with the Twisted Lip — Opening",
+        "texto":  "Isa Whitney, brother of the late Elias Whitney, D.D., Principal of the Theological College of St. George\u0027s, was much addicted to opium. The habit grew upon him, as I understand, from some foolish freak when he was at college; for having read De Quincey\u0027s description of his dreams and sensations, he had drenched his tobacco with laudanum in an attempt to produce the same effects. He found, as so many more have done, that the practice is easier to attain than to get rid of, and for many years he continued to be a slave to the drug, an object of mingled horror and pity to his friends and relatives. I can see him now, with yellow, pasty face, drooping lids, and pin-point pupils, all huddled in a chair, the wreck and ruin of a noble man."
+    },
+    {
+        "id":  "read-holmes-14",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Beryl Coronet — Opening",
+        "texto":  "\"Holmes,\" said I as I stood one morning in our bow-window looking down the street, \"here is a madman coming along. It seems rather sad that his relatives should allow him to come out alone.\" My friend rose lazily from his armchair and stood with his hands in the pockets of his dressing-gown, looking over my shoulder. It was a bright, crisp February morning, and the snow of the day before still lay deep upon the ground, shimmering brightly in the wintry sun."
+    },
+    {
+        "id":  "read-psalm-27",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Psalm 27:1–4",
+        "texto":  "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?\nWhen the wicked, even mine enemies and my foes, came upon me to eat up my flesh, they stumbled and fell.\nThough an host should encamp against me, my heart shall not fear: though war should rise against me, in this will I be confident.\nOne thing have I desired of the LORD, that will I seek after; that I may dwell in the house of the LORD all the days of my life, to behold the beauty of the LORD, and to enquire in his temple."
+    },
+    {
+        "id":  "read-prov-15",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Proverbs 15:1–4",
+        "texto":  "A soft answer turneth away wrath: but grievous words stir up anger.\nThe tongue of the wise useth knowledge aright: but the mouth of fools poureth out foolishness.\nThe eyes of the LORD are in every place, beholding the evil and the good.\nA wholesome tongue is a tree of life: but perverseness therein is a breach in the spirit."
+    },
+    {
+        "id":  "read-holmes-15",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "Silver Blaze — Opening",
+        "texto":  "\"I am afraid, Watson, that I shall have to go,\" said Holmes, as we sat down together to our breakfast one morning.\n\"Go! Where to?\"\n\"To Dartmoor; to King\u0027s Pyland.\"\nI was not surprised. Indeed, my only wonder was that he had not already been mixed up in this extraordinary case, which was the one topic of conversation through the length and breadth of England."
+    },
+    {
+        "id":  "read-holmes-16",
+        "categoria":  "Sherlock Holmes (Domínio Público)",
+        "titulo":  "The Adventure of the Empty House — Opening",
+        "texto":  "It was in the spring of the year 1894 that all London was interested, and the fashionable world dismayed, by the murder of the Honourable Ronald Adair under most unusual and inexplicable circumstances. The public has already learned those particulars of the crime which came out in the police investigation; but a good deal was suppressed upon that occasion, since the case for the prosecution was so overwhelmingly strong that it was not necessary to bring forward all the facts."
+    }
 ]

@@ -1,764 +1,884 @@
 [
-  {
-    "id": "fc-1",
-    "deck": "Procuradorias",
-    "front": "Qual é o prazo da Fazenda Pública para suas manifestações no CPC/2015?",
-    "back": "Prazo em dobro, contado da intimação pessoal (art. 183 do CPC)."
-  },
-  {
-    "id": "fc-2",
-    "deck": "Procuradorias",
-    "front": "Bens públicos podem ser adquiridos por usucapião?",
-    "back": "Não! Art. 102 do Código Civil e CF/88."
-  },
-  {
-    "id": "fc-3",
-    "deck": "Procuradorias",
-    "front": "Quais são as 5 modalidades de licitação da Lei 14.133/2021?",
-    "back": "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28)."
-  },
-  {
-    "id": "fc-4",
-    "deck": "Procuradorias",
-    "front": "O que diz a Súmula 613 do STJ?",
-    "back": "Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental."
-  },
-  {
-    "id": "fc-5",
-    "deck": "Procuradorias",
-    "front": "Qual o teor da Súmula Vinculante 37 (STF)?",
-    "back": "Não cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob o fundamento de isonomia."
-  },
-  {
-    "id": "fc-6",
-    "deck": "Procuradorias",
-    "front": "A responsabilidade civil por dano ambiental depende de culpa?",
-    "back": "Não. É objetiva (art. 14, §1º, Lei 6.938/1981)."
-  },
-  {
-    "id": "fc-7",
-    "deck": "Inglês",
-    "front": "What does 'statute of limitations' mean?",
-    "back": "Prazo prescricional / prescrição."
-  },
-  {
-    "id": "fc-8",
-    "deck": "Inglês",
-    "front": "What does 'breach of contract' mean?",
-    "back": "Descumprimento / quebra de contrato."
-  },
-  {
-    "id": "fc-9",
-    "deck": "Inglês",
-    "front": "What does 'due process of law' mean?",
-    "back": "Devido processo legal."
-  },
-  {
-    "id": "fc-10",
-    "deck": "Inglês",
-    "front": "What does 'to file a lawsuit' mean?",
-    "back": "Ajuizar uma ação judicial."
-  },
-  {
-    "id": "fc-11",
-    "deck": "Português",
-    "front": "Valor semântico do conectivo 'CONQUANTO'",
-    "back": "Concessão (equivale a 'embora', 'ainda que')."
-  },
-  {
-    "id": "fc-12",
-    "deck": "Português",
-    "front": "Valor semântico do conectivo 'DESTARTE'",
-    "back": "Conclusão (equivale a 'portanto', 'logo')."
-  },
-  {
-    "id": "fc-13",
-    "deck": "Português",
-    "front": "Pode usar vírgula entre sujeito e verbo?",
-    "back": "Não! É erro clássico de pontuação em concursos."
-  },
-  {
-    "id": "fc-14",
-    "deck": "Informática",
-    "front": "Qual malware criptografa dados e pede resgate?",
-    "back": "Ransomware."
-  },
-  {
-    "id": "fc-15",
-    "deck": "Informática",
-    "front": "Qual atalho abre uma aba anônima no Google Chrome?",
-    "back": "Ctrl + Shift + N."
-  },
-  {
-    "id": "fc-16",
-    "deck": "RLM",
-    "front": "Como negar a condicional 'Se P, então Q'?",
-    "back": "Mantém a primeira E nega a segunda (P ∧ ¬Q) — regra do MANÉ."
-  },
-  {
-    "id": "fc-17",
-    "deck": "RLM",
-    "front": "Qual é a equivalência contrapositiva de 'P → Q'?",
-    "back": "¬Q → ¬P (inverte e nega ambas)."
-  },
-  {
-    "id": "fc-18",
-    "deck": "Inglês",
-    "front": "\"I shall not want\" (Psalm 23:1, KJV)",
-    "back": "Nada me faltará / não terei falta. (No inglês clássico da KJV, 'want' significa falta ou carência, não apenas 'querer'.)"
-  },
-  {
-    "id": "fc-19",
-    "deck": "Inglês",
-    "front": "\"He restoreth my soul\" (Psalm 23:3, KJV)",
-    "back": "Ele restaura a minha alma. (A terminação '-eth' é a forma arcaica da 3ª pessoa do singular no presente em inglês, equivalente a 'restores'.)"
-  },
-  {
-    "id": "fc-20",
-    "deck": "Inglês",
-    "front": "\"From whence cometh my help\" (Psalm 121:1, KJV)",
-    "back": "De onde vem o meu socorro. ('Whence' significa 'de onde'; 'cometh' é a forma arcaica de 'comes'.)"
-  },
-  {
-    "id": "fc-21",
-    "deck": "Inglês",
-    "front": "\"Neither slumber nor sleep\" (Psalm 121:4, KJV)",
-    "back": "Nem tosquenejará nem dormirá. ('Slumber' indica sono leve ou cochilo; 'neither... nor...' equivale a 'nem... nem...'.)"
-  },
-  {
-    "id": "fc-22",
-    "deck": "Inglês",
-    "front": "\"Lean not unto thine own understanding\" (Proverbs 3:5, KJV)",
-    "back": "Não te apoies no teu próprio entendimento. ('Lean unto' = apoiar-se em; 'thine' = teu/tua antes de vogal ou 'h' mudo.)"
-  },
-  {
-    "id": "fc-23",
-    "deck": "Inglês",
-    "front": "\"Charity suffereth long\" (1 Corinthians 13:4, KJV)",
-    "back": "O amor é paciente / longânimo. (Na KJV, 'charity' traduz o amor cristão, e 'suffer long' significa suportar com paciência.)"
-  },
-  {
-    "id": "fc-24",
-    "deck": "Inglês",
-    "front": "\"His leaf also shall not wither\" (Psalm 1:3, KJV)",
-    "back": "A sua folha também não murchará. ('To wither' significa murchar ou secar; verbo comum em textos literários e bíblicos.)"
-  },
-  {
-    "id": "fc-25",
-    "deck": "Inglês",
-    "front": "\"Keep thy heart with all diligence\" (Proverbs 4:23, KJV)",
-    "back": "Guarda o teu coração com toda a diligência. ('Thy' = teu/tua; 'diligence' = cuidado atento, zelo constante.)"
-  },
-  {
-    "id": "fc-26",
-    "deck": "Inglês",
-    "front": "\"To call upon someone\" (The Red-Headed League)",
-    "back": "Fazer uma visita a alguém. (Expressão clássica e formal em inglês britânico para visitar alguém em casa ou no escritório.)"
-  },
-  {
-    "id": "fc-27",
-    "deck": "Inglês",
-    "front": "\"An apology for my intrusion\" (The Red-Headed League)",
-    "back": "Um pedido de desculpas pela minha intromissão. ('Intrusion' descreve entrar ou interromper sem convite; comum em registros formais.)"
-  },
-  {
-    "id": "fc-28",
-    "deck": "Inglês",
-    "front": "\"Akin to\" (A Scandal in Bohemia)",
-    "back": "Semelhante a / aparentado com. (Ex.: 'emotion akin to love' — sentimento semelhante ao amor; comum em textos literários e acadêmicos.)"
-  },
-  {
-    "id": "fc-29",
-    "deck": "Inglês",
-    "front": "\"Abhorrent to\" (A Scandal in Bohemia)",
-    "back": "Repugnante / avesso a. (Ex.: 'abhorrent to his balanced mind' — algo que causa aversão ou contraria um princípio.)"
-  },
-  {
-    "id": "fc-30",
-    "deck": "Inglês",
-    "front": "\"Commonplaces of existence\" (A Case of Identity)",
-    "back": "Coisas corriqueiras / banalidades da existência. ('Commonplace' indica algo cotidiano, comum ou previsível.)"
-  },
-  {
-    "id": "fc-31",
-    "deck": "Inglês",
-    "front": "\"Stale and unprofitable\" (A Case of Identity)",
-    "back": "Sem graça, gasto e sem proveito. ('Stale' significa velho, sem frescor ou batido; bom adjetivo para ideias repetitivas.)"
-  },
-  {
-    "id": "fc-32",
-    "deck": "Inglês",
-    "front": "\"A late riser\" (The Adventure of the Speckled Band)",
-    "back": "Alguém que acorda tarde. (Oposto de 'early riser'; expressão natural do dia a dia para hábitos de sono.)"
-  },
-  {
-    "id": "fc-33",
-    "deck": "Inglês",
-    "front": "\"Have you a couple of days to spare?\" (The Boscombe Valley Mystery)",
-    "back": "Você tem alguns dias livres / disponíveis? ('To have time to spare' significa ter tempo sobrando ou disponível.)"
-  },
-  {
-    "id": "fc-34",
-    "deck": "Inglês",
-    "front": "\"Not all those who wander are lost\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "Nem todos os que vagueiam estão perdidos. ('To wander' = caminhar sem rumo fixo, explorar; não confundir com 'wonder' = perguntar-se.)"
-  },
-  {
-    "id": "fc-35",
-    "deck": "Inglês",
-    "front": "\"All we have to decide is what to do with the time that is given us\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "Tudo o que temos de decidir é o que fazer com o tempo que nos é dado. (Estrutura útil com 'what to do with...' após 'decide'.)"
-  },
-  {
-    "id": "fc-36",
-    "deck": "Inglês",
-    "front": "\"In a hole in the ground there lived a hobbit\" (J. R. R. Tolkien, The Hobbit)",
-    "back": "Numa toca no chão vivia um hobbit. (Exemplo clássico de inversão literária: expressão de lugar + 'there lived' + sujeito.)"
-  },
-  {
-    "id": "fc-37",
-    "deck": "Inglês",
-    "front": "\"The old that is strong does not wither\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "O que é antigo e forte não murcha. (Uso de 'the' + adjetivo para expressar uma ideia abstrata ou coletiva.)"
-  },
-  {
-    "id": "fc-38",
-    "deck": "Inglês",
-    "front": "Fellowship (tema de The Fellowship of the Ring)",
-    "back": "Comunhão, irmandade, companhia leal. (Substantivo usado tanto em literatura quanto em contextos cristãos e acadêmicos.)"
-  },
-  {
-    "id": "fc-39",
-    "deck": "Inglês",
-    "front": "Stewardship (tema de O Senhor dos Anéis)",
-    "back": "Mordomia, gestão responsável, cuidado fiel. (Descreve administrar com responsabilidade algo confiado a alguém, sem ser dono absoluto.)"
-  },
-  {
-    "id": "fc-40",
-    "deck": "Inglês",
-    "front": "Undertaking (tema de O Hobbit)",
-    "back": "Empreendimento, missão, tarefa desafiadora. (Substantivo formal para um projeto ou jornada que exige coragem e preparo.)"
-  },
-  {
-    "id": "fc-41",
-    "deck": "Inglês",
-    "front": "\"The secret is Christ in me, not me in a different set of circumstances\" (Elisabeth Elliot, Keep a Quiet Heart)",
-    "back": "O segredo é Cristo em mim, e não eu em um conjunto diferente de circunstâncias. ('Set of circumstances' = conjunto de circunstâncias da vida.)"
-  },
-  {
-    "id": "fc-42",
-    "deck": "Inglês",
-    "front": "\"Leave it all in the Hands that were wounded for you\" (Elisabeth Elliot, Keep a Quiet Heart)",
-    "back": "Deixe tudo nas Mãos que foram feridas por você. ('To leave it in someone's hands' = confiar algo inteiramente aos cuidados de alguém.)"
-  },
-  {
-    "id": "fc-43",
-    "deck": "Inglês",
-    "front": "\"Does it make sense to pray for guidance about the future if we are not obeying in the thing that lies before us today?\" (Elisabeth Elliot, Quest for Love)",
-    "back": "Faz sentido orar por direção quanto ao futuro se não estamos obedecendo no que está diante de nós hoje? ('Make sense' = fazer sentido; 'lies before us' = está diante de nós.)"
-  },
-  {
-    "id": "fc-44",
-    "deck": "Inglês",
-    "front": "Quietness of heart (vocabulário devocional — Keep a Quiet Heart)",
-    "back": "Quietude / serenidade de coração. (Expressão reflexiva para descrever paz interior e confiança serena diante de incertezas.)"
-  },
-  {
-    "id": "fc-45",
-    "deck": "Inglês",
-    "front": "Obedience in the ordinary (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Obediência no cotidiano / nas coisas comuns. ('The ordinary' designa a rotina simples do dia a dia.)"
-  },
-  {
-    "id": "fc-46",
-    "deck": "Inglês",
-    "front": "Steadfastness (vocabulário devocional/reflexivo)",
-    "back": "Firmeza, constância, perseverança inabalável. (Muito usado em textos devocionais e na tradição bíblica inglesa para fidelidade contínua.)"
-  },
-  {
-    "id": "fc-47",
-    "deck": "Inglês",
-    "front": "Surrender (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Entrega, rendição confiante. (Em contexto espiritual, significa entregar o controle da própria vontade, não apenas render-se em conflito.)"
-  },
-  {
-    "id": "fc-48",
-    "deck": "Inglês",
-    "front": "refuge and strength (Psalm 46:1)",
-    "back": "Refúgio e fortaleza / força. ('God is our refuge and strength' — Deus é o nosso refúgio e fortaleza.)"
-  },
-  {
-    "id": "fc-49",
-    "deck": "Inglês",
-    "front": "a very present help in trouble (Psalm 46:1)",
-    "back": "Socorro bem presente na angústia / na tribulação. ('Very present' no inglês bíblico reforça proximidade imediata.)"
-  },
-  {
-    "id": "fc-50",
-    "deck": "Inglês",
-    "front": "be removed (Psalm 46:2)",
-    "back": "Ser abalada, mudada ou removida do lugar. ('Though the earth be removed' — ainda que a terra se abale / mude.)"
-  },
-  {
-    "id": "fc-51",
-    "deck": "Inglês",
-    "front": "in the midst of (Psalm 46:2)",
-    "back": "No meio de, no centro de. ('Into the midst of the sea' — para o meio do mar.)"
-  },
-  {
-    "id": "fc-52",
-    "deck": "Inglês",
-    "front": "swelling (Psalm 46:3)",
-    "back": "Inchaço, agitação, braveza (das águas ou do mar). ('Shake with the swelling thereof' — tremam com a sua braveza.)"
-  },
-  {
-    "id": "fc-53",
-    "deck": "Inglês",
-    "front": "with all diligence (Proverbs 4:23)",
-    "back": "Com toda a diligência, com todo o cuidado / zelo. ('Keep thy heart with all diligence' — guarda o teu coração com toda a diligência.)"
-  },
-  {
-    "id": "fc-54",
-    "deck": "Inglês",
-    "front": "issues of life (Proverbs 4:23)",
-    "back": "Fontes / saídas / mananciais da vida. ('For out of it are the issues of life' — porque dele procedem as fontes da vida.)"
-  },
-  {
-    "id": "fc-55",
-    "deck": "Inglês",
-    "front": "froward mouth (Proverbs 4:24)",
-    "back": "Boca perversa, rebelde ou tortuosa. ('Put away from thee a froward mouth' — termo arcaico da KJV para fala perversa/desviada.)"
-  },
-  {
-    "id": "fc-56",
-    "deck": "Inglês",
-    "front": "ponder (Proverbs 4:26)",
-    "back": "Ponderar, refletir com cuidado, examinar atentamente. ('Ponder the path of thy feet' — pondera a vereda de teus pés.)"
-  },
-  {
-    "id": "fc-57",
-    "deck": "Inglês",
-    "front": "be established (Proverbs 4:26)",
-    "back": "Ser firmado, estabilizado, consolidado. ('Let all thy ways be established' — todos os teus caminhos sejam firmados.)"
-  },
-  {
-    "id": "fc-58",
-    "deck": "Inglês",
-    "front": "glance over (The Five Orange Pips)",
-    "back": "Dar uma olhada rápida, passar os olhos por. ('When I glance over my notes and records' — ao relancear minhas anotações.)"
-  },
-  {
-    "id": "fc-59",
-    "deck": "Inglês",
-    "front": "baffle (The Five Orange Pips)",
-    "back": "Desconcertar, frustrar, deixar perplexo. ('Have baffled his analytical skill' — desafiaram/frustraram sua habilidade analítica.)"
-  },
-  {
-    "id": "fc-60",
-    "deck": "Inglês",
-    "front": "conjecture and surmise (The Five Orange Pips)",
-    "back": "Conjectura e suposição (indício sem prova cabal). (Usado em contraste com 'absolute logical proof' — prova lógica absoluta.)"
-  },
-  {
-    "id": "fc-61",
-    "deck": "Inglês",
-    "front": "startling (The Five Orange Pips)",
-    "back": "Surpreendente, assustador, chocante. ('So startling in its results' — tão surpreendente/chocante em seus resultados.)"
-  },
-  {
-    "id": "fc-62",
-    "deck": "Inglês",
-    "front": "in spite of the fact that (The Five Orange Pips)",
-    "back": "Apesar do fato de que, não obstante. (Locução conjuntiva formal para introduzir contraste ou ressalva.)"
-  },
-  {
-    "id": "fc-63",
-    "deck": "Inglês",
-    "front": "with a heavy heart (The Final Problem)",
-    "back": "Com o coração pesado, com tristeza / pesar. ('It is with a heavy heart that I take up my pen' — expressão idiomática clássica.)"
-  },
-  {
-    "id": "fc-64",
-    "deck": "Inglês",
-    "front": "singular gifts (The Final Problem)",
-    "back": "Dons singulares / talentos raros e notáveis. ('The singular gifts by which my friend... was distinguished'.)"
-  },
-  {
-    "id": "fc-65",
-    "deck": "Inglês",
-    "front": "create a void (The Final Problem)",
-    "back": "Criar um vazio, deixar uma lacuna profunda. ('That event which has created a void in my life'.)"
-  },
-  {
-    "id": "fc-66",
-    "deck": "Inglês",
-    "front": "my hand has been forced (The Final Problem)",
-    "back": "Fui forçado a agir, não tive outra escolha. (Expressão idiomática para quando circunstâncias externas obrigam alguém a tomar uma atitude.)"
-  },
-  {
-    "id": "fc-67",
-    "deck": "Inglês",
-    "front": "an absolute perversion of the facts (The Final Problem)",
-    "back": "Uma distorção / deturpação completa dos fatos. (Expressão formal frequente em contextos jurídicos e investigativos.)"
-  },
-  {
-    "id": "fc-68",
-    "deck": "Inglês",
-    "front": "\"Faithless is he that says farewell when the road darkens.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "Infiel é aquele que diz adeus quando o caminho escurece. (Fala de Gimli em A Sociedade do Anel sobre lealdade nas horas difíceis.)"
-  },
-  {
-    "id": "fc-69",
-    "deck": "Inglês",
-    "front": "\"Such is oft the course of deeds that move the wheels of the world: small hands do them because they must, while the eyes of the great are elsewhere.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "Tal é frequentemente o curso dos feitos que movem as rodas do mundo: mãos pequenas os realizam porque precisam, enquanto os olhos dos grandes estão em outro lugar. (Fala de Elrond no Conselho de Elrond.)"
-  },
-  {
-    "id": "fc-70",
-    "deck": "Inglês",
-    "front": "\"I do not love the bright sword for its sharpness, nor the arrow for its swiftness, nor the warrior for his glory. I love only that which they defend.\" (J. R. R. Tolkien, The Two Towers)",
-    "back": "Não amo a espada brilhante por sua lâmina afiada, nem a flecha por sua rapidez, nem o guerreiro por sua glória. Amo apenas aquilo que eles defendem. (Fala de Faramir em As Duas Torres.)"
-  },
-  {
-    "id": "fc-71",
-    "deck": "Inglês",
-    "front": "\"If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.\" (J. R. R. Tolkien, The Hobbit)",
-    "back": "Se mais de nós valorizássemos comida, alegria e canção acima do ouro acumulado, o mundo seria mais alegre. (Fala de Thorin Escudo de Carvalho a Bilbo em O Hobbit.)"
-  },
-  {
-    "id": "fc-72",
-    "deck": "Inglês",
-    "front": "Hoarded gold (vocabulário literário — The Hobbit)",
-    "back": "Ouro entesourado / acumulado. ('Hoard' = acumular, guardar gananciosamente em reserva.)"
-  },
-  {
-    "id": "fc-73",
-    "deck": "Inglês",
-    "front": "Mercy and pity (vocabulário temático — J. R. R. Tolkien)",
-    "back": "Misericórdia e compaixão. (Tema central em O Senhor dos Anéis, especialmente na atitude de Bilbo e Frodo para com Gollum.)"
-  },
-  {
-    "id": "fc-74",
-    "deck": "Inglês",
-    "front": "Eucatastrophe (termo cunhado por J. R. R. Tolkien)",
-    "back": "Eucatástrofe: a reviravolta repentina e alegre que traz livramento quando a derrota parecia certa. (Conceito-chave do ensaio On Fairy-Stories.)"
-  },
-  {
-    "id": "fc-75",
-    "deck": "Inglês",
-    "front": "Sub-creation (vocabulário crítico — J. R. R. Tolkien)",
-    "back": "Subcriação: a arte humana de criar mundos secundários como reflexo da criação divina. (Termo central da poética tolkieniana.)"
-  },
-  {
-    "id": "fc-76",
-    "deck": "Inglês",
-    "front": "Perilous realm (vocabulário literário — J. R. R. Tolkien)",
-    "back": "Reino perigoso / terra de provação e encantamento. (Expressão usada por Tolkien para descrever o universo das histórias de fadas.)"
-  },
-  {
-    "id": "fc-77",
-    "deck": "Inglês",
-    "front": "Long-expected (vocabulário literário — The Fellowship of the Ring)",
-    "back": "Há muito esperado, longamente aguardado. (Presente no título do primeiro capítulo: 'A Long-expected Party'.)"
-  },
-  {
-    "id": "fc-78",
-    "deck": "Inglês",
-    "front": "\"God never withholds from His child that which His love and wisdom call good.\" (Elisabeth Elliot)",
-    "back": "Deus nunca retém de Seu filho aquilo que o Seu amor e a Sua sabedoria chamam de bom. (Reflexão de Elisabeth Elliot sobre a bondade e soberania de Deus nas recusas.)"
-  },
-  {
-    "id": "fc-79",
-    "deck": "Inglês",
-    "front": "\"Suffering is never for nothing.\" (Elisabeth Elliot, Suffering Is Never for Nothing)",
-    "back": "O sofrimento nunca é em vão / para nada. (Título e tese central de uma das obras mais conhecidas de Elisabeth Elliot.)"
-  },
-  {
-    "id": "fc-80",
-    "deck": "Inglês",
-    "front": "\"Fear arises when we imagine that everything depends on us.\" (Elisabeth Elliot)",
-    "back": "O medo surge quando imaginamos que tudo depende de nós. (Reflexão sobre ansiedade, controle e confiança.)"
-  },
-  {
-    "id": "fc-81",
-    "deck": "Inglês",
-    "front": "\"Do the next thing.\" (lema popularizado por Elisabeth Elliot)",
-    "back": "Faça a próxima coisa (cumpra o dever imediato que está diante de você). (Refrão de um antigo poema inglês que Elliot citava contra a paralisia diante das provações.)"
-  },
-  {
-    "id": "fc-82",
-    "deck": "Inglês",
-    "front": "Severe mercy (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Misericórdia severa / dura misericórdia. (Expressão usada por Elliot — e por Sheldon Vanauken — para descrever provações dolorosas usadas por Deus para o bem.)"
-  },
-  {
-    "id": "fc-83",
-    "deck": "Inglês",
-    "front": "Unshakable assurance (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Certeza inabalável / convicção firme. (Combinação comum em textos reflexivos para confiança que resiste às circunstâncias.)"
-  },
-  {
-    "id": "fc-84",
-    "deck": "Inglês",
-    "front": "Withhold (vocabulário reflexivo — Elisabeth Elliot)",
-    "back": "Reter, negar, deixar de conceder. ('God never withholds...' — verbo formal frequente em textos bíblicos e devocionais.)"
-  },
-  {
-    "id": "fc-85",
-    "deck": "Inglês",
-    "front": "Loneliness and solitude (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Solidão (carência/isolamento) e solitude (recolhimento fecundo). (Distinção recorrente nos escritos de Elliot sobre viuvez e vida interior.)"
-  },
-  {
-    "id": "fc-86",
-    "deck": "Inglês",
-    "front": "To lay down one's life (vocabulário devocional — Through Gates of Splendor)",
-    "back": "Dar / entregar a própria vida. (Expressão bíblica central na narrativa de Elliot sobre o chamado missionário.)"
-  },
-  {
-    "id": "fc-87",
-    "deck": "Inglês",
-    "front": "Trust and obey (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Confiar e obedecer. (Binômio essencial na espiritualidade prática ensinada por Elisabeth Elliot.)"
-  },
-  {
-    "id": "fc-88",
-    "deck": "Inglês",
-    "front": "To dwell / dwelleth (Psalm 91:1)",
-    "back": "Habitar, morar, permanecer. ('He that dwelleth in the secret place...' — forma arcaica de 'dwells', muito comum na KJV.)"
-  },
-  {
-    "id": "fc-89",
-    "deck": "Inglês",
-    "front": "To abide (Psalm 91:1)",
-    "back": "Permanecer, habitar, repousar. ('...shall abide under the shadow of the Almighty.' — permanecer seguro ou fixo.)"
-  },
-  {
-    "id": "fc-90",
-    "deck": "Inglês",
-    "front": "Fortress (Psalm 91:2)",
-    "back": "Fortaleza, baluarte. ('He is my refuge and my fortress' — metáfora bíblica de proteção inabalável.)"
-  },
-  {
-    "id": "fc-91",
-    "deck": "Inglês",
-    "front": "Snare of the fowler (Psalm 91:3)",
-    "back": "Laço / armadilha do passarinheiro (caçador de aves). ('...deliver thee from the snare of the fowler' — imagem de perigo oculto.)"
-  },
-  {
-    "id": "fc-92",
-    "deck": "Inglês",
-    "front": "Shield and buckler (Psalm 91:4)",
-    "back": "Escudo e broquel (escudo pequeno/defesa). ('his truth shall be thy shield and buckler' — dupla imagem de proteção em batalha.)"
-  },
-  {
-    "id": "fc-93",
-    "deck": "Inglês",
-    "front": "Incline thine ear (Proverbs 2:2)",
-    "back": "Inclinar o ouvido, dar atenção cuidadosa. ('So that thou incline thine ear unto wisdom' — expressão clássica para escutar com disposição.)"
-  },
-  {
-    "id": "fc-94",
-    "deck": "Inglês",
-    "front": "Understanding (Proverbs 2:2–3)",
-    "back": "Entendimento, discernimento, compreensão. ('apply thine heart to understanding' — capacidade prática de discernir.)"
-  },
-  {
-    "id": "fc-95",
-    "deck": "Inglês",
-    "front": "To seek as silver (Proverbs 2:4)",
-    "back": "Buscar como quem procura prata. ('If thou seekest her as silver' — comparação de busca diligente e valiosa.)"
-  },
-  {
-    "id": "fc-96",
-    "deck": "Inglês",
-    "front": "Hid treasures (Proverbs 2:4)",
-    "back": "Tesouros escondidos / ocultos. ('and searchest for her as for hid treasures' — forma arcaica de 'hidden'.)"
-  },
-  {
-    "id": "fc-97",
-    "deck": "Inglês",
-    "front": "The fear of the LORD (Proverbs 2:5)",
-    "back": "O temor do Senhor (reverência e respeito profundo). ('Then shalt thou understand the fear of the LORD' — princípio bíblico da sabedoria.)"
-  },
-  {
-    "id": "fc-98",
-    "deck": "Inglês",
-    "front": "To call upon someone (Blue Carbuncle)",
-    "back": "Visitar alguém, passar na casa de alguém. ('I had called upon my friend Sherlock Holmes' — phrasal verb formal de visita.)"
-  },
-  {
-    "id": "fc-99",
-    "deck": "Inglês",
-    "front": "To lounge upon the sofa (Blue Carbuncle)",
-    "back": "Recostar-se / relaxar preguiçosamente no sofá. ('He was lounging upon the sofa in a purple dressing-gown.')"
-  },
-  {
-    "id": "fc-100",
-    "deck": "Inglês",
-    "front": "Crumpled morning papers (Blue Carbuncle)",
-    "back": "Jornais matinais amassados. ('a pile of crumpled morning papers, evidently newly studied')"
-  },
-  {
-    "id": "fc-101",
-    "deck": "Inglês",
-    "front": "Seedy and disreputable (Blue Carbuncle)",
-    "back": "Gasto, surrado e de má aparência / suspeito. ('a very seedy and disreputable hard-felt hat')"
-  },
-  {
-    "id": "fc-102",
-    "deck": "Inglês",
-    "front": "Much the worse for wear (Blue Carbuncle)",
-    "back": "Bastante desgastado pelo uso, em mau estado. (Expressão idiomática para objetos ou roupas muito usados: '...hard-felt hat, much the worse for wear.')"
-  },
-  {
-    "id": "fc-103",
-    "deck": "Inglês",
-    "front": "For its own sake (Copper Beeches)",
-    "back": "Por si só, pelo próprio valor / amor à coisa em si. ('To the man who loves art for its own sake...')"
-  },
-  {
-    "id": "fc-104",
-    "deck": "Inglês",
-    "front": "To toss aside (Copper Beeches)",
-    "back": "Jogar de lado, deixar de lado com descaso. ('tossing aside the advertisement sheet of The Daily Telegraph')"
-  },
-  {
-    "id": "fc-105",
-    "deck": "Inglês",
-    "front": "Keenest pleasure (Copper Beeches)",
-    "back": "O prazer mais agudo / mais intenso. ('...that the keenest pleasure is to be derived')"
-  },
-  {
-    "id": "fc-106",
-    "deck": "Inglês",
-    "front": "To draw up (records) (Copper Beeches)",
-    "back": "Redigir, elaborar, compilar (registros/relatos). ('in these little records of our cases which you have been good enough to draw up')"
-  },
-  {
-    "id": "fc-107",
-    "deck": "Inglês",
-    "front": "To embellish (Copper Beeches)",
-    "back": "Embelezar, ornamentar, florear um relato. ('and, I am bound to say, occasionally to embellish')"
-  },
-  {
-    "id": "fc-108",
-    "deck": "Inglês",
-    "front": "\"It's a dangerous business, Frodo, going out of your door.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "É um negócio perigoso, Frodo, sair pela sua porta. (Conselho famoso de Bilbo sobre os riscos e surpresas de se colocar na Estrada.)"
-  },
-  {
-    "id": "fc-109",
-    "deck": "Inglês",
-    "front": "\"There is no knowing where you might be swept off to.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "Não há como saber para onde você pode acabar sendo levado. (Continuação da fala de Bilbo sobre o imprevisto da aventura; 'sweep off' = arrebatar / levar embora.)"
-  },
-  {
-    "id": "fc-110",
-    "deck": "Inglês",
-    "front": "\"Many that live deserve death. And some that die deserve life. Can you give it to them?\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "Muitos que vivem merecem a morte. E alguns que morrem merecem a vida. Você pode dá-la a eles? (Fala de Gandalf sobre os limites do juízo humano e o valor da misericórdia.)"
-  },
-  {
-    "id": "fc-111",
-    "deck": "Inglês",
-    "front": "\"For even the very wise cannot see all ends.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
-    "back": "Pois mesmo os muito sábios não conseguem enxergar todos os desfechos. (Gandalf explicando por que não se deve apressar a condenar — a providência opera além da visão humana.)"
-  },
-  {
-    "id": "fc-112",
-    "deck": "Inglês",
-    "front": "\"The Road goes ever on and on, down from the door where it began.\" (J. R. R. Tolkien, The Hobbit / LOTR)",
-    "back": "A Estrada segue sempre adiante, descendo desde a porta onde começou. (Verso inicial do poema de caminhada composto por Bilbo Bolseiro.)"
-  },
-  {
-    "id": "fc-113",
-    "deck": "Inglês",
-    "front": "Pursuing it with eager feet (vocabulário poético — J. R. R. Tolkien)",
-    "back": "Seguindo-a com pés ávidos / passos ansiosos. (Verso de 'The Road Goes Ever On', expressando entusiasmo diante da jornada.)"
-  },
-  {
-    "id": "fc-114",
-    "deck": "Inglês",
-    "front": "And whither then? (vocabulário arcaico — J. R. R. Tolkien)",
-    "back": "E para onde então? ('Whither' = para onde; advérbio arcaico comum no estilo elevado de Tolkien.)"
-  },
-  {
-    "id": "fc-115",
-    "deck": "Inglês",
-    "front": "To deal out (judgement) (vocabulário literário — J. R. R. Tolkien)",
-    "back": "Distribuir, aplicar, proferir (julgamento/sentença). ('do not be too eager to deal out death in judgement.')"
-  },
-  {
-    "id": "fc-116",
-    "deck": "Inglês",
-    "front": "Steadfastness (vocabulário temático — J. R. R. Tolkien)",
-    "back": "Firmeza, constância, lealdade inabalável. (Virtude central de personagens como Samwise Gamgee diante da adversidade.)"
-  },
-  {
-    "id": "fc-117",
-    "deck": "Inglês",
-    "front": "Fellowship (vocabulário temático — J. R. R. Tolkien)",
-    "back": "Comunhão, irmandade, companhia solidária. (Mais que 'amizade', indica aliança de propósito compartilhado na jornada.)"
-  },
-  {
-    "id": "fc-118",
-    "deck": "Inglês",
-    "front": "\"The will of God is never exactly what you expect it to be.\" (Elisabeth Elliot)",
-    "back": "A vontade de Deus nunca é exatamente aquilo que você espera que seja. (Reflexão de Elliot sobre como os planos divinos superam nossas expectativas limitadas.)"
-  },
-  {
-    "id": "fc-119",
-    "deck": "Inglês",
-    "front": "\"God is God. Because He is God, He is worthy of my trust.\" (Elisabeth Elliot)",
-    "back": "Deus é Deus. Porque Ele é Deus, Ele é digno da minha confiança. (Princípio central de Elliot: a confiança repousa no caráter de Deus, não nas explicações que recebemos.)"
-  },
-  {
-    "id": "fc-120",
-    "deck": "Inglês",
-    "front": "\"He is no fool who gives what he cannot keep to gain what he cannot lose.\" (Jim Elliot, citado por Elisabeth Elliot)",
-    "back": "Não é tolo quem dá o que não pode reter para ganhar o que não pode perder. (Célebre anotação do diário de Jim Elliot em 1949, preservada e difundida por Elisabeth Elliot.)"
-  },
-  {
-    "id": "fc-121",
-    "deck": "Inglês",
-    "front": "\"Let not our longing slay the appetite of our living.\" (Jim Elliot, citado por Elisabeth Elliot em Passion and Purity)",
-    "back": "Não deixemos que o nosso anseio mate o apetite do nosso viver. (Conselho contra deixar a espera ou a saudade paralisarem a vida presente.)"
-  },
-  {
-    "id": "fc-122",
-    "deck": "Inglês",
-    "front": "Quietness of heart (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Quietude / serenidade do coração. (Tema de 'Keep a Quiet Heart': paz interior sustentada pela confiança em Deus.)"
-  },
-  {
-    "id": "fc-123",
-    "deck": "Inglês",
-    "front": "Surrender of the will (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Rendição da vontade. (Expressão recorrente nos escritos de Elliot sobre entregar o controle pessoal a Deus.)"
-  },
-  {
-    "id": "fc-124",
-    "deck": "Inglês",
-    "front": "Wounded hands (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Mãos feridas / transpassadas. (Alusão às mãos de Cristo em 'Leave it all in the Hands that were wounded for you'.)"
-  },
-  {
-    "id": "fc-125",
-    "deck": "Inglês",
-    "front": "To be faithful in the little things (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Ser fiel nas pequenas coisas. (Ênfase prática na fidelidade cotidiana antes de grandes chamados.)"
-  },
-  {
-    "id": "fc-126",
-    "deck": "Inglês",
-    "front": "Grief and comfort (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Luto / pesar e consolo. (Par conceitual frequente nas obras de Elliot sobre atravessar perdas profundas.)"
-  },
-  {
-    "id": "fc-127",
-    "deck": "Inglês",
-    "front": "Gladness of obedience (vocabulário devocional — Elisabeth Elliot)",
-    "back": "Alegria da obediência. (Ideia central em Elliot de que a obediência livre gera paz e alegria, não apenas dever rígido.)"
-  }
+    {
+        "id":  "fc-1",
+        "deck":  "Procuradorias",
+        "front":  "Qual é o prazo da Fazenda Pública para suas manifestações no CPC/2015?",
+        "back":  "Prazo em dobro, contado da intimação pessoal (art. 183 do CPC)."
+    },
+    {
+        "id":  "fc-2",
+        "deck":  "Procuradorias",
+        "front":  "Bens públicos podem ser adquiridos por usucapião?",
+        "back":  "Não! Art. 102 do Código Civil e CF/88."
+    },
+    {
+        "id":  "fc-3",
+        "deck":  "Procuradorias",
+        "front":  "Quais são as 5 modalidades de licitação da Lei 14.133/2021?",
+        "back":  "Pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28)."
+    },
+    {
+        "id":  "fc-4",
+        "deck":  "Procuradorias",
+        "front":  "O que diz a Súmula 613 do STJ?",
+        "back":  "Não se admite a aplicação da teoria do fato consumado em tema de Direito Ambiental."
+    },
+    {
+        "id":  "fc-5",
+        "deck":  "Procuradorias",
+        "front":  "Qual o teor da Súmula Vinculante 37 (STF)?",
+        "back":  "Não cabe ao Poder Judiciário aumentar vencimentos de servidores públicos sob o fundamento de isonomia."
+    },
+    {
+        "id":  "fc-6",
+        "deck":  "Procuradorias",
+        "front":  "A responsabilidade civil por dano ambiental depende de culpa?",
+        "back":  "Não. É objetiva (art. 14, §1º, Lei 6.938/1981)."
+    },
+    {
+        "id":  "fc-7",
+        "deck":  "Inglês",
+        "front":  "What does \u0027statute of limitations\u0027 mean?",
+        "back":  "Prazo prescricional / prescrição."
+    },
+    {
+        "id":  "fc-8",
+        "deck":  "Inglês",
+        "front":  "What does \u0027breach of contract\u0027 mean?",
+        "back":  "Descumprimento / quebra de contrato."
+    },
+    {
+        "id":  "fc-9",
+        "deck":  "Inglês",
+        "front":  "What does \u0027due process of law\u0027 mean?",
+        "back":  "Devido processo legal."
+    },
+    {
+        "id":  "fc-10",
+        "deck":  "Inglês",
+        "front":  "What does \u0027to file a lawsuit\u0027 mean?",
+        "back":  "Ajuizar uma ação judicial."
+    },
+    {
+        "id":  "fc-11",
+        "deck":  "Português",
+        "front":  "Valor semântico do conectivo \u0027CONQUANTO\u0027",
+        "back":  "Concessão (equivale a \u0027embora\u0027, \u0027ainda que\u0027)."
+    },
+    {
+        "id":  "fc-12",
+        "deck":  "Português",
+        "front":  "Valor semântico do conectivo \u0027DESTARTE\u0027",
+        "back":  "Conclusão (equivale a \u0027portanto\u0027, \u0027logo\u0027)."
+    },
+    {
+        "id":  "fc-13",
+        "deck":  "Português",
+        "front":  "Pode usar vírgula entre sujeito e verbo?",
+        "back":  "Não! É erro clássico de pontuação em concursos."
+    },
+    {
+        "id":  "fc-14",
+        "deck":  "Informática",
+        "front":  "Qual malware criptografa dados e pede resgate?",
+        "back":  "Ransomware."
+    },
+    {
+        "id":  "fc-15",
+        "deck":  "Informática",
+        "front":  "Qual atalho abre uma aba anônima no Google Chrome?",
+        "back":  "Ctrl + Shift + N."
+    },
+    {
+        "id":  "fc-16",
+        "deck":  "RLM",
+        "front":  "Como negar a condicional \u0027Se P, então Q\u0027?",
+        "back":  "Mantém a primeira E nega a segunda (P ∧ ¬Q) — regra do MANÉ."
+    },
+    {
+        "id":  "fc-17",
+        "deck":  "RLM",
+        "front":  "Qual é a equivalência contrapositiva de \u0027P → Q\u0027?",
+        "back":  "¬Q → ¬P (inverte e nega ambas)."
+    },
+    {
+        "id":  "fc-18",
+        "deck":  "Inglês",
+        "front":  "\"I shall not want\" (Psalm 23:1, KJV)",
+        "back":  "Nada me faltará / não terei falta. (No inglês clássico da KJV, \u0027want\u0027 significa falta ou carência, não apenas \u0027querer\u0027.)"
+    },
+    {
+        "id":  "fc-19",
+        "deck":  "Inglês",
+        "front":  "\"He restoreth my soul\" (Psalm 23:3, KJV)",
+        "back":  "Ele restaura a minha alma. (A terminação \u0027-eth\u0027 é a forma arcaica da 3ª pessoa do singular no presente em inglês, equivalente a \u0027restores\u0027.)"
+    },
+    {
+        "id":  "fc-20",
+        "deck":  "Inglês",
+        "front":  "\"From whence cometh my help\" (Psalm 121:1, KJV)",
+        "back":  "De onde vem o meu socorro. (\u0027Whence\u0027 significa \u0027de onde\u0027; \u0027cometh\u0027 é a forma arcaica de \u0027comes\u0027.)"
+    },
+    {
+        "id":  "fc-21",
+        "deck":  "Inglês",
+        "front":  "\"Neither slumber nor sleep\" (Psalm 121:4, KJV)",
+        "back":  "Nem tosquenejará nem dormirá. (\u0027Slumber\u0027 indica sono leve ou cochilo; \u0027neither... nor...\u0027 equivale a \u0027nem... nem...\u0027.)"
+    },
+    {
+        "id":  "fc-22",
+        "deck":  "Inglês",
+        "front":  "\"Lean not unto thine own understanding\" (Proverbs 3:5, KJV)",
+        "back":  "Não te apoies no teu próprio entendimento. (\u0027Lean unto\u0027 = apoiar-se em; \u0027thine\u0027 = teu/tua antes de vogal ou \u0027h\u0027 mudo.)"
+    },
+    {
+        "id":  "fc-23",
+        "deck":  "Inglês",
+        "front":  "\"Charity suffereth long\" (1 Corinthians 13:4, KJV)",
+        "back":  "O amor é paciente / longânimo. (Na KJV, \u0027charity\u0027 traduz o amor cristão, e \u0027suffer long\u0027 significa suportar com paciência.)"
+    },
+    {
+        "id":  "fc-24",
+        "deck":  "Inglês",
+        "front":  "\"His leaf also shall not wither\" (Psalm 1:3, KJV)",
+        "back":  "A sua folha também não murchará. (\u0027To wither\u0027 significa murchar ou secar; verbo comum em textos literários e bíblicos.)"
+    },
+    {
+        "id":  "fc-25",
+        "deck":  "Inglês",
+        "front":  "\"Keep thy heart with all diligence\" (Proverbs 4:23, KJV)",
+        "back":  "Guarda o teu coração com toda a diligência. (\u0027Thy\u0027 = teu/tua; \u0027diligence\u0027 = cuidado atento, zelo constante.)"
+    },
+    {
+        "id":  "fc-26",
+        "deck":  "Inglês",
+        "front":  "\"To call upon someone\" (The Red-Headed League)",
+        "back":  "Fazer uma visita a alguém. (Expressão clássica e formal em inglês britânico para visitar alguém em casa ou no escritório.)"
+    },
+    {
+        "id":  "fc-27",
+        "deck":  "Inglês",
+        "front":  "\"An apology for my intrusion\" (The Red-Headed League)",
+        "back":  "Um pedido de desculpas pela minha intromissão. (\u0027Intrusion\u0027 descreve entrar ou interromper sem convite; comum em registros formais.)"
+    },
+    {
+        "id":  "fc-28",
+        "deck":  "Inglês",
+        "front":  "\"Akin to\" (A Scandal in Bohemia)",
+        "back":  "Semelhante a / aparentado com. (Ex.: \u0027emotion akin to love\u0027 — sentimento semelhante ao amor; comum em textos literários e acadêmicos.)"
+    },
+    {
+        "id":  "fc-29",
+        "deck":  "Inglês",
+        "front":  "\"Abhorrent to\" (A Scandal in Bohemia)",
+        "back":  "Repugnante / avesso a. (Ex.: \u0027abhorrent to his balanced mind\u0027 — algo que causa aversão ou contraria um princípio.)"
+    },
+    {
+        "id":  "fc-30",
+        "deck":  "Inglês",
+        "front":  "\"Commonplaces of existence\" (A Case of Identity)",
+        "back":  "Coisas corriqueiras / banalidades da existência. (\u0027Commonplace\u0027 indica algo cotidiano, comum ou previsível.)"
+    },
+    {
+        "id":  "fc-31",
+        "deck":  "Inglês",
+        "front":  "\"Stale and unprofitable\" (A Case of Identity)",
+        "back":  "Sem graça, gasto e sem proveito. (\u0027Stale\u0027 significa velho, sem frescor ou batido; bom adjetivo para ideias repetitivas.)"
+    },
+    {
+        "id":  "fc-32",
+        "deck":  "Inglês",
+        "front":  "\"A late riser\" (The Adventure of the Speckled Band)",
+        "back":  "Alguém que acorda tarde. (Oposto de \u0027early riser\u0027; expressão natural do dia a dia para hábitos de sono.)"
+    },
+    {
+        "id":  "fc-33",
+        "deck":  "Inglês",
+        "front":  "\"Have you a couple of days to spare?\" (The Boscombe Valley Mystery)",
+        "back":  "Você tem alguns dias livres / disponíveis? (\u0027To have time to spare\u0027 significa ter tempo sobrando ou disponível.)"
+    },
+    {
+        "id":  "fc-34",
+        "deck":  "Inglês",
+        "front":  "\"Not all those who wander are lost\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "Nem todos os que vagueiam estão perdidos. (\u0027To wander\u0027 = caminhar sem rumo fixo, explorar; não confundir com \u0027wonder\u0027 = perguntar-se.)"
+    },
+    {
+        "id":  "fc-35",
+        "deck":  "Inglês",
+        "front":  "\"All we have to decide is what to do with the time that is given us\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "Tudo o que temos de decidir é o que fazer com o tempo que nos é dado. (Estrutura útil com \u0027what to do with...\u0027 após \u0027decide\u0027.)"
+    },
+    {
+        "id":  "fc-36",
+        "deck":  "Inglês",
+        "front":  "\"In a hole in the ground there lived a hobbit\" (J. R. R. Tolkien, The Hobbit)",
+        "back":  "Numa toca no chão vivia um hobbit. (Exemplo clássico de inversão literária: expressão de lugar + \u0027there lived\u0027 + sujeito.)"
+    },
+    {
+        "id":  "fc-37",
+        "deck":  "Inglês",
+        "front":  "\"The old that is strong does not wither\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "O que é antigo e forte não murcha. (Uso de \u0027the\u0027 + adjetivo para expressar uma ideia abstrata ou coletiva.)"
+    },
+    {
+        "id":  "fc-38",
+        "deck":  "Inglês",
+        "front":  "Fellowship (tema de The Fellowship of the Ring)",
+        "back":  "Comunhão, irmandade, companhia leal. (Substantivo usado tanto em literatura quanto em contextos cristãos e acadêmicos.)"
+    },
+    {
+        "id":  "fc-39",
+        "deck":  "Inglês",
+        "front":  "Stewardship (tema de O Senhor dos Anéis)",
+        "back":  "Mordomia, gestão responsável, cuidado fiel. (Descreve administrar com responsabilidade algo confiado a alguém, sem ser dono absoluto.)"
+    },
+    {
+        "id":  "fc-40",
+        "deck":  "Inglês",
+        "front":  "Undertaking (tema de O Hobbit)",
+        "back":  "Empreendimento, missão, tarefa desafiadora. (Substantivo formal para um projeto ou jornada que exige coragem e preparo.)"
+    },
+    {
+        "id":  "fc-41",
+        "deck":  "Inglês",
+        "front":  "\"The secret is Christ in me, not me in a different set of circumstances\" (Elisabeth Elliot, Keep a Quiet Heart)",
+        "back":  "O segredo é Cristo em mim, e não eu em um conjunto diferente de circunstâncias. (\u0027Set of circumstances\u0027 = conjunto de circunstâncias da vida.)"
+    },
+    {
+        "id":  "fc-42",
+        "deck":  "Inglês",
+        "front":  "\"Leave it all in the Hands that were wounded for you\" (Elisabeth Elliot, Keep a Quiet Heart)",
+        "back":  "Deixe tudo nas Mãos que foram feridas por você. (\u0027To leave it in someone\u0027s hands\u0027 = confiar algo inteiramente aos cuidados de alguém.)"
+    },
+    {
+        "id":  "fc-43",
+        "deck":  "Inglês",
+        "front":  "\"Does it make sense to pray for guidance about the future if we are not obeying in the thing that lies before us today?\" (Elisabeth Elliot, Quest for Love)",
+        "back":  "Faz sentido orar por direção quanto ao futuro se não estamos obedecendo no que está diante de nós hoje? (\u0027Make sense\u0027 = fazer sentido; \u0027lies before us\u0027 = está diante de nós.)"
+    },
+    {
+        "id":  "fc-44",
+        "deck":  "Inglês",
+        "front":  "Quietness of heart (vocabulário devocional — Keep a Quiet Heart)",
+        "back":  "Quietude / serenidade de coração. (Expressão reflexiva para descrever paz interior e confiança serena diante de incertezas.)"
+    },
+    {
+        "id":  "fc-45",
+        "deck":  "Inglês",
+        "front":  "Obedience in the ordinary (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Obediência no cotidiano / nas coisas comuns. (\u0027The ordinary\u0027 designa a rotina simples do dia a dia.)"
+    },
+    {
+        "id":  "fc-46",
+        "deck":  "Inglês",
+        "front":  "Steadfastness (vocabulário devocional/reflexivo)",
+        "back":  "Firmeza, constância, perseverança inabalável. (Muito usado em textos devocionais e na tradição bíblica inglesa para fidelidade contínua.)"
+    },
+    {
+        "id":  "fc-47",
+        "deck":  "Inglês",
+        "front":  "Surrender (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Entrega, rendição confiante. (Em contexto espiritual, significa entregar o controle da própria vontade, não apenas render-se em conflito.)"
+    },
+    {
+        "id":  "fc-48",
+        "deck":  "Inglês",
+        "front":  "refuge and strength (Psalm 46:1)",
+        "back":  "Refúgio e fortaleza / força. (\u0027God is our refuge and strength\u0027 — Deus é o nosso refúgio e fortaleza.)"
+    },
+    {
+        "id":  "fc-49",
+        "deck":  "Inglês",
+        "front":  "a very present help in trouble (Psalm 46:1)",
+        "back":  "Socorro bem presente na angústia / na tribulação. (\u0027Very present\u0027 no inglês bíblico reforça proximidade imediata.)"
+    },
+    {
+        "id":  "fc-50",
+        "deck":  "Inglês",
+        "front":  "be removed (Psalm 46:2)",
+        "back":  "Ser abalada, mudada ou removida do lugar. (\u0027Though the earth be removed\u0027 — ainda que a terra se abale / mude.)"
+    },
+    {
+        "id":  "fc-51",
+        "deck":  "Inglês",
+        "front":  "in the midst of (Psalm 46:2)",
+        "back":  "No meio de, no centro de. (\u0027Into the midst of the sea\u0027 — para o meio do mar.)"
+    },
+    {
+        "id":  "fc-52",
+        "deck":  "Inglês",
+        "front":  "swelling (Psalm 46:3)",
+        "back":  "Inchaço, agitação, braveza (das águas ou do mar). (\u0027Shake with the swelling thereof\u0027 — tremam com a sua braveza.)"
+    },
+    {
+        "id":  "fc-53",
+        "deck":  "Inglês",
+        "front":  "with all diligence (Proverbs 4:23)",
+        "back":  "Com toda a diligência, com todo o cuidado / zelo. (\u0027Keep thy heart with all diligence\u0027 — guarda o teu coração com toda a diligência.)"
+    },
+    {
+        "id":  "fc-54",
+        "deck":  "Inglês",
+        "front":  "issues of life (Proverbs 4:23)",
+        "back":  "Fontes / saídas / mananciais da vida. (\u0027For out of it are the issues of life\u0027 — porque dele procedem as fontes da vida.)"
+    },
+    {
+        "id":  "fc-55",
+        "deck":  "Inglês",
+        "front":  "froward mouth (Proverbs 4:24)",
+        "back":  "Boca perversa, rebelde ou tortuosa. (\u0027Put away from thee a froward mouth\u0027 — termo arcaico da KJV para fala perversa/desviada.)"
+    },
+    {
+        "id":  "fc-56",
+        "deck":  "Inglês",
+        "front":  "ponder (Proverbs 4:26)",
+        "back":  "Ponderar, refletir com cuidado, examinar atentamente. (\u0027Ponder the path of thy feet\u0027 — pondera a vereda de teus pés.)"
+    },
+    {
+        "id":  "fc-57",
+        "deck":  "Inglês",
+        "front":  "be established (Proverbs 4:26)",
+        "back":  "Ser firmado, estabilizado, consolidado. (\u0027Let all thy ways be established\u0027 — todos os teus caminhos sejam firmados.)"
+    },
+    {
+        "id":  "fc-58",
+        "deck":  "Inglês",
+        "front":  "glance over (The Five Orange Pips)",
+        "back":  "Dar uma olhada rápida, passar os olhos por. (\u0027When I glance over my notes and records\u0027 — ao relancear minhas anotações.)"
+    },
+    {
+        "id":  "fc-59",
+        "deck":  "Inglês",
+        "front":  "baffle (The Five Orange Pips)",
+        "back":  "Desconcertar, frustrar, deixar perplexo. (\u0027Have baffled his analytical skill\u0027 — desafiaram/frustraram sua habilidade analítica.)"
+    },
+    {
+        "id":  "fc-60",
+        "deck":  "Inglês",
+        "front":  "conjecture and surmise (The Five Orange Pips)",
+        "back":  "Conjectura e suposição (indício sem prova cabal). (Usado em contraste com \u0027absolute logical proof\u0027 — prova lógica absoluta.)"
+    },
+    {
+        "id":  "fc-61",
+        "deck":  "Inglês",
+        "front":  "startling (The Five Orange Pips)",
+        "back":  "Surpreendente, assustador, chocante. (\u0027So startling in its results\u0027 — tão surpreendente/chocante em seus resultados.)"
+    },
+    {
+        "id":  "fc-62",
+        "deck":  "Inglês",
+        "front":  "in spite of the fact that (The Five Orange Pips)",
+        "back":  "Apesar do fato de que, não obstante. (Locução conjuntiva formal para introduzir contraste ou ressalva.)"
+    },
+    {
+        "id":  "fc-63",
+        "deck":  "Inglês",
+        "front":  "with a heavy heart (The Final Problem)",
+        "back":  "Com o coração pesado, com tristeza / pesar. (\u0027It is with a heavy heart that I take up my pen\u0027 — expressão idiomática clássica.)"
+    },
+    {
+        "id":  "fc-64",
+        "deck":  "Inglês",
+        "front":  "singular gifts (The Final Problem)",
+        "back":  "Dons singulares / talentos raros e notáveis. (\u0027The singular gifts by which my friend... was distinguished\u0027.)"
+    },
+    {
+        "id":  "fc-65",
+        "deck":  "Inglês",
+        "front":  "create a void (The Final Problem)",
+        "back":  "Criar um vazio, deixar uma lacuna profunda. (\u0027That event which has created a void in my life\u0027.)"
+    },
+    {
+        "id":  "fc-66",
+        "deck":  "Inglês",
+        "front":  "my hand has been forced (The Final Problem)",
+        "back":  "Fui forçado a agir, não tive outra escolha. (Expressão idiomática para quando circunstâncias externas obrigam alguém a tomar uma atitude.)"
+    },
+    {
+        "id":  "fc-67",
+        "deck":  "Inglês",
+        "front":  "an absolute perversion of the facts (The Final Problem)",
+        "back":  "Uma distorção / deturpação completa dos fatos. (Expressão formal frequente em contextos jurídicos e investigativos.)"
+    },
+    {
+        "id":  "fc-68",
+        "deck":  "Inglês",
+        "front":  "\"Faithless is he that says farewell when the road darkens.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "Infiel é aquele que diz adeus quando o caminho escurece. (Fala de Gimli em A Sociedade do Anel sobre lealdade nas horas difíceis.)"
+    },
+    {
+        "id":  "fc-69",
+        "deck":  "Inglês",
+        "front":  "\"Such is oft the course of deeds that move the wheels of the world: small hands do them because they must, while the eyes of the great are elsewhere.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "Tal é frequentemente o curso dos feitos que movem as rodas do mundo: mãos pequenas os realizam porque precisam, enquanto os olhos dos grandes estão em outro lugar. (Fala de Elrond no Conselho de Elrond.)"
+    },
+    {
+        "id":  "fc-70",
+        "deck":  "Inglês",
+        "front":  "\"I do not love the bright sword for its sharpness, nor the arrow for its swiftness, nor the warrior for his glory. I love only that which they defend.\" (J. R. R. Tolkien, The Two Towers)",
+        "back":  "Não amo a espada brilhante por sua lâmina afiada, nem a flecha por sua rapidez, nem o guerreiro por sua glória. Amo apenas aquilo que eles defendem. (Fala de Faramir em As Duas Torres.)"
+    },
+    {
+        "id":  "fc-71",
+        "deck":  "Inglês",
+        "front":  "\"If more of us valued food and cheer and song above hoarded gold, it would be a merrier world.\" (J. R. R. Tolkien, The Hobbit)",
+        "back":  "Se mais de nós valorizássemos comida, alegria e canção acima do ouro acumulado, o mundo seria mais alegre. (Fala de Thorin Escudo de Carvalho a Bilbo em O Hobbit.)"
+    },
+    {
+        "id":  "fc-72",
+        "deck":  "Inglês",
+        "front":  "Hoarded gold (vocabulário literário — The Hobbit)",
+        "back":  "Ouro entesourado / acumulado. (\u0027Hoard\u0027 = acumular, guardar gananciosamente em reserva.)"
+    },
+    {
+        "id":  "fc-73",
+        "deck":  "Inglês",
+        "front":  "Mercy and pity (vocabulário temático — J. R. R. Tolkien)",
+        "back":  "Misericórdia e compaixão. (Tema central em O Senhor dos Anéis, especialmente na atitude de Bilbo e Frodo para com Gollum.)"
+    },
+    {
+        "id":  "fc-74",
+        "deck":  "Inglês",
+        "front":  "Eucatastrophe (termo cunhado por J. R. R. Tolkien)",
+        "back":  "Eucatástrofe: a reviravolta repentina e alegre que traz livramento quando a derrota parecia certa. (Conceito-chave do ensaio On Fairy-Stories.)"
+    },
+    {
+        "id":  "fc-75",
+        "deck":  "Inglês",
+        "front":  "Sub-creation (vocabulário crítico — J. R. R. Tolkien)",
+        "back":  "Subcriação: a arte humana de criar mundos secundários como reflexo da criação divina. (Termo central da poética tolkieniana.)"
+    },
+    {
+        "id":  "fc-76",
+        "deck":  "Inglês",
+        "front":  "Perilous realm (vocabulário literário — J. R. R. Tolkien)",
+        "back":  "Reino perigoso / terra de provação e encantamento. (Expressão usada por Tolkien para descrever o universo das histórias de fadas.)"
+    },
+    {
+        "id":  "fc-77",
+        "deck":  "Inglês",
+        "front":  "Long-expected (vocabulário literário — The Fellowship of the Ring)",
+        "back":  "Há muito esperado, longamente aguardado. (Presente no título do primeiro capítulo: \u0027A Long-expected Party\u0027.)"
+    },
+    {
+        "id":  "fc-78",
+        "deck":  "Inglês",
+        "front":  "\"God never withholds from His child that which His love and wisdom call good.\" (Elisabeth Elliot)",
+        "back":  "Deus nunca retém de Seu filho aquilo que o Seu amor e a Sua sabedoria chamam de bom. (Reflexão de Elisabeth Elliot sobre a bondade e soberania de Deus nas recusas.)"
+    },
+    {
+        "id":  "fc-79",
+        "deck":  "Inglês",
+        "front":  "\"Suffering is never for nothing.\" (Elisabeth Elliot, Suffering Is Never for Nothing)",
+        "back":  "O sofrimento nunca é em vão / para nada. (Título e tese central de uma das obras mais conhecidas de Elisabeth Elliot.)"
+    },
+    {
+        "id":  "fc-80",
+        "deck":  "Inglês",
+        "front":  "\"Fear arises when we imagine that everything depends on us.\" (Elisabeth Elliot)",
+        "back":  "O medo surge quando imaginamos que tudo depende de nós. (Reflexão sobre ansiedade, controle e confiança.)"
+    },
+    {
+        "id":  "fc-81",
+        "deck":  "Inglês",
+        "front":  "\"Do the next thing.\" (lema popularizado por Elisabeth Elliot)",
+        "back":  "Faça a próxima coisa (cumpra o dever imediato que está diante de você). (Refrão de um antigo poema inglês que Elliot citava contra a paralisia diante das provações.)"
+    },
+    {
+        "id":  "fc-82",
+        "deck":  "Inglês",
+        "front":  "Severe mercy (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Misericórdia severa / dura misericórdia. (Expressão usada por Elliot — e por Sheldon Vanauken — para descrever provações dolorosas usadas por Deus para o bem.)"
+    },
+    {
+        "id":  "fc-83",
+        "deck":  "Inglês",
+        "front":  "Unshakable assurance (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Certeza inabalável / convicção firme. (Combinação comum em textos reflexivos para confiança que resiste às circunstâncias.)"
+    },
+    {
+        "id":  "fc-84",
+        "deck":  "Inglês",
+        "front":  "Withhold (vocabulário reflexivo — Elisabeth Elliot)",
+        "back":  "Reter, negar, deixar de conceder. (\u0027God never withholds...\u0027 — verbo formal frequente em textos bíblicos e devocionais.)"
+    },
+    {
+        "id":  "fc-85",
+        "deck":  "Inglês",
+        "front":  "Loneliness and solitude (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Solidão (carência/isolamento) e solitude (recolhimento fecundo). (Distinção recorrente nos escritos de Elliot sobre viuvez e vida interior.)"
+    },
+    {
+        "id":  "fc-86",
+        "deck":  "Inglês",
+        "front":  "To lay down one\u0027s life (vocabulário devocional — Through Gates of Splendor)",
+        "back":  "Dar / entregar a própria vida. (Expressão bíblica central na narrativa de Elliot sobre o chamado missionário.)"
+    },
+    {
+        "id":  "fc-87",
+        "deck":  "Inglês",
+        "front":  "Trust and obey (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Confiar e obedecer. (Binômio essencial na espiritualidade prática ensinada por Elisabeth Elliot.)"
+    },
+    {
+        "id":  "fc-88",
+        "deck":  "Inglês",
+        "front":  "To dwell / dwelleth (Psalm 91:1)",
+        "back":  "Habitar, morar, permanecer. (\u0027He that dwelleth in the secret place...\u0027 — forma arcaica de \u0027dwells\u0027, muito comum na KJV.)"
+    },
+    {
+        "id":  "fc-89",
+        "deck":  "Inglês",
+        "front":  "To abide (Psalm 91:1)",
+        "back":  "Permanecer, habitar, repousar. (\u0027...shall abide under the shadow of the Almighty.\u0027 — permanecer seguro ou fixo.)"
+    },
+    {
+        "id":  "fc-90",
+        "deck":  "Inglês",
+        "front":  "Fortress (Psalm 91:2)",
+        "back":  "Fortaleza, baluarte. (\u0027He is my refuge and my fortress\u0027 — metáfora bíblica de proteção inabalável.)"
+    },
+    {
+        "id":  "fc-91",
+        "deck":  "Inglês",
+        "front":  "Snare of the fowler (Psalm 91:3)",
+        "back":  "Laço / armadilha do passarinheiro (caçador de aves). (\u0027...deliver thee from the snare of the fowler\u0027 — imagem de perigo oculto.)"
+    },
+    {
+        "id":  "fc-92",
+        "deck":  "Inglês",
+        "front":  "Shield and buckler (Psalm 91:4)",
+        "back":  "Escudo e broquel (escudo pequeno/defesa). (\u0027his truth shall be thy shield and buckler\u0027 — dupla imagem de proteção em batalha.)"
+    },
+    {
+        "id":  "fc-93",
+        "deck":  "Inglês",
+        "front":  "Incline thine ear (Proverbs 2:2)",
+        "back":  "Inclinar o ouvido, dar atenção cuidadosa. (\u0027So that thou incline thine ear unto wisdom\u0027 — expressão clássica para escutar com disposição.)"
+    },
+    {
+        "id":  "fc-94",
+        "deck":  "Inglês",
+        "front":  "Understanding (Proverbs 2:2–3)",
+        "back":  "Entendimento, discernimento, compreensão. (\u0027apply thine heart to understanding\u0027 — capacidade prática de discernir.)"
+    },
+    {
+        "id":  "fc-95",
+        "deck":  "Inglês",
+        "front":  "To seek as silver (Proverbs 2:4)",
+        "back":  "Buscar como quem procura prata. (\u0027If thou seekest her as silver\u0027 — comparação de busca diligente e valiosa.)"
+    },
+    {
+        "id":  "fc-96",
+        "deck":  "Inglês",
+        "front":  "Hid treasures (Proverbs 2:4)",
+        "back":  "Tesouros escondidos / ocultos. (\u0027and searchest for her as for hid treasures\u0027 — forma arcaica de \u0027hidden\u0027.)"
+    },
+    {
+        "id":  "fc-97",
+        "deck":  "Inglês",
+        "front":  "The fear of the LORD (Proverbs 2:5)",
+        "back":  "O temor do Senhor (reverência e respeito profundo). (\u0027Then shalt thou understand the fear of the LORD\u0027 — princípio bíblico da sabedoria.)"
+    },
+    {
+        "id":  "fc-98",
+        "deck":  "Inglês",
+        "front":  "To call upon someone (Blue Carbuncle)",
+        "back":  "Visitar alguém, passar na casa de alguém. (\u0027I had called upon my friend Sherlock Holmes\u0027 — phrasal verb formal de visita.)"
+    },
+    {
+        "id":  "fc-99",
+        "deck":  "Inglês",
+        "front":  "To lounge upon the sofa (Blue Carbuncle)",
+        "back":  "Recostar-se / relaxar preguiçosamente no sofá. (\u0027He was lounging upon the sofa in a purple dressing-gown.\u0027)"
+    },
+    {
+        "id":  "fc-100",
+        "deck":  "Inglês",
+        "front":  "Crumpled morning papers (Blue Carbuncle)",
+        "back":  "Jornais matinais amassados. (\u0027a pile of crumpled morning papers, evidently newly studied\u0027)"
+    },
+    {
+        "id":  "fc-101",
+        "deck":  "Inglês",
+        "front":  "Seedy and disreputable (Blue Carbuncle)",
+        "back":  "Gasto, surrado e de má aparência / suspeito. (\u0027a very seedy and disreputable hard-felt hat\u0027)"
+    },
+    {
+        "id":  "fc-102",
+        "deck":  "Inglês",
+        "front":  "Much the worse for wear (Blue Carbuncle)",
+        "back":  "Bastante desgastado pelo uso, em mau estado. (Expressão idiomática para objetos ou roupas muito usados: \u0027...hard-felt hat, much the worse for wear.\u0027)"
+    },
+    {
+        "id":  "fc-103",
+        "deck":  "Inglês",
+        "front":  "For its own sake (Copper Beeches)",
+        "back":  "Por si só, pelo próprio valor / amor à coisa em si. (\u0027To the man who loves art for its own sake...\u0027)"
+    },
+    {
+        "id":  "fc-104",
+        "deck":  "Inglês",
+        "front":  "To toss aside (Copper Beeches)",
+        "back":  "Jogar de lado, deixar de lado com descaso. (\u0027tossing aside the advertisement sheet of The Daily Telegraph\u0027)"
+    },
+    {
+        "id":  "fc-105",
+        "deck":  "Inglês",
+        "front":  "Keenest pleasure (Copper Beeches)",
+        "back":  "O prazer mais agudo / mais intenso. (\u0027...that the keenest pleasure is to be derived\u0027)"
+    },
+    {
+        "id":  "fc-106",
+        "deck":  "Inglês",
+        "front":  "To draw up (records) (Copper Beeches)",
+        "back":  "Redigir, elaborar, compilar (registros/relatos). (\u0027in these little records of our cases which you have been good enough to draw up\u0027)"
+    },
+    {
+        "id":  "fc-107",
+        "deck":  "Inglês",
+        "front":  "To embellish (Copper Beeches)",
+        "back":  "Embelezar, ornamentar, florear um relato. (\u0027and, I am bound to say, occasionally to embellish\u0027)"
+    },
+    {
+        "id":  "fc-108",
+        "deck":  "Inglês",
+        "front":  "\"It\u0027s a dangerous business, Frodo, going out of your door.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "É um negócio perigoso, Frodo, sair pela sua porta. (Conselho famoso de Bilbo sobre os riscos e surpresas de se colocar na Estrada.)"
+    },
+    {
+        "id":  "fc-109",
+        "deck":  "Inglês",
+        "front":  "\"There is no knowing where you might be swept off to.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "Não há como saber para onde você pode acabar sendo levado. (Continuação da fala de Bilbo sobre o imprevisto da aventura; \u0027sweep off\u0027 = arrebatar / levar embora.)"
+    },
+    {
+        "id":  "fc-110",
+        "deck":  "Inglês",
+        "front":  "\"Many that live deserve death. And some that die deserve life. Can you give it to them?\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "Muitos que vivem merecem a morte. E alguns que morrem merecem a vida. Você pode dá-la a eles? (Fala de Gandalf sobre os limites do juízo humano e o valor da misericórdia.)"
+    },
+    {
+        "id":  "fc-111",
+        "deck":  "Inglês",
+        "front":  "\"For even the very wise cannot see all ends.\" (J. R. R. Tolkien, The Fellowship of the Ring)",
+        "back":  "Pois mesmo os muito sábios não conseguem enxergar todos os desfechos. (Gandalf explicando por que não se deve apressar a condenar — a providência opera além da visão humana.)"
+    },
+    {
+        "id":  "fc-112",
+        "deck":  "Inglês",
+        "front":  "\"The Road goes ever on and on, down from the door where it began.\" (J. R. R. Tolkien, The Hobbit / LOTR)",
+        "back":  "A Estrada segue sempre adiante, descendo desde a porta onde começou. (Verso inicial do poema de caminhada composto por Bilbo Bolseiro.)"
+    },
+    {
+        "id":  "fc-113",
+        "deck":  "Inglês",
+        "front":  "Pursuing it with eager feet (vocabulário poético — J. R. R. Tolkien)",
+        "back":  "Seguindo-a com pés ávidos / passos ansiosos. (Verso de \u0027The Road Goes Ever On\u0027, expressando entusiasmo diante da jornada.)"
+    },
+    {
+        "id":  "fc-114",
+        "deck":  "Inglês",
+        "front":  "And whither then? (vocabulário arcaico — J. R. R. Tolkien)",
+        "back":  "E para onde então? (\u0027Whither\u0027 = para onde; advérbio arcaico comum no estilo elevado de Tolkien.)"
+    },
+    {
+        "id":  "fc-115",
+        "deck":  "Inglês",
+        "front":  "To deal out (judgement) (vocabulário literário — J. R. R. Tolkien)",
+        "back":  "Distribuir, aplicar, proferir (julgamento/sentença). (\u0027do not be too eager to deal out death in judgement.\u0027)"
+    },
+    {
+        "id":  "fc-116",
+        "deck":  "Inglês",
+        "front":  "Steadfastness (vocabulário temático — J. R. R. Tolkien)",
+        "back":  "Firmeza, constância, lealdade inabalável. (Virtude central de personagens como Samwise Gamgee diante da adversidade.)"
+    },
+    {
+        "id":  "fc-117",
+        "deck":  "Inglês",
+        "front":  "Fellowship (vocabulário temático — J. R. R. Tolkien)",
+        "back":  "Comunhão, irmandade, companhia solidária. (Mais que \u0027amizade\u0027, indica aliança de propósito compartilhado na jornada.)"
+    },
+    {
+        "id":  "fc-118",
+        "deck":  "Inglês",
+        "front":  "\"The will of God is never exactly what you expect it to be.\" (Elisabeth Elliot)",
+        "back":  "A vontade de Deus nunca é exatamente aquilo que você espera que seja. (Reflexão de Elliot sobre como os planos divinos superam nossas expectativas limitadas.)"
+    },
+    {
+        "id":  "fc-119",
+        "deck":  "Inglês",
+        "front":  "\"God is God. Because He is God, He is worthy of my trust.\" (Elisabeth Elliot)",
+        "back":  "Deus é Deus. Porque Ele é Deus, Ele é digno da minha confiança. (Princípio central de Elliot: a confiança repousa no caráter de Deus, não nas explicações que recebemos.)"
+    },
+    {
+        "id":  "fc-120",
+        "deck":  "Inglês",
+        "front":  "\"He is no fool who gives what he cannot keep to gain what he cannot lose.\" (Jim Elliot, citado por Elisabeth Elliot)",
+        "back":  "Não é tolo quem dá o que não pode reter para ganhar o que não pode perder. (Célebre anotação do diário de Jim Elliot em 1949, preservada e difundida por Elisabeth Elliot.)"
+    },
+    {
+        "id":  "fc-121",
+        "deck":  "Inglês",
+        "front":  "\"Let not our longing slay the appetite of our living.\" (Jim Elliot, citado por Elisabeth Elliot em Passion and Purity)",
+        "back":  "Não deixemos que o nosso anseio mate o apetite do nosso viver. (Conselho contra deixar a espera ou a saudade paralisarem a vida presente.)"
+    },
+    {
+        "id":  "fc-122",
+        "deck":  "Inglês",
+        "front":  "Quietness of heart (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Quietude / serenidade do coração. (Tema de \u0027Keep a Quiet Heart\u0027: paz interior sustentada pela confiança em Deus.)"
+    },
+    {
+        "id":  "fc-123",
+        "deck":  "Inglês",
+        "front":  "Surrender of the will (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Rendição da vontade. (Expressão recorrente nos escritos de Elliot sobre entregar o controle pessoal a Deus.)"
+    },
+    {
+        "id":  "fc-124",
+        "deck":  "Inglês",
+        "front":  "Wounded hands (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Mãos feridas / transpassadas. (Alusão às mãos de Cristo em \u0027Leave it all in the Hands that were wounded for you\u0027.)"
+    },
+    {
+        "id":  "fc-125",
+        "deck":  "Inglês",
+        "front":  "To be faithful in the little things (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Ser fiel nas pequenas coisas. (Ênfase prática na fidelidade cotidiana antes de grandes chamados.)"
+    },
+    {
+        "id":  "fc-126",
+        "deck":  "Inglês",
+        "front":  "Grief and comfort (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Luto / pesar e consolo. (Par conceitual frequente nas obras de Elliot sobre atravessar perdas profundas.)"
+    },
+    {
+        "id":  "fc-127",
+        "deck":  "Inglês",
+        "front":  "Gladness of obedience (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Alegria da obediência. (Ideia central em Elliot de que a obediência livre gera paz e alegria, não apenas dever rígido.)"
+    },
+    {
+        "id":  "fc-128",
+        "deck":  "Inglês",
+        "front":  "Turneth away wrath (Bíblia KJV — Provérbios 15:1)",
+        "back":  "Desvia / aplaca o furor. (De \u0027A soft answer turneth away wrath\u0027: uma resposta branda desvia o furor.)"
+    },
+    {
+        "id":  "fc-129",
+        "deck":  "Inglês",
+        "front":  "Wholesome tongue (Bíblia KJV — Provérbios 15:4)",
+        "back":  "Língua saudável / serena / pacificadora. (Em \u0027A wholesome tongue is a tree of life\u0027 — árvore de vida.)"
+    },
+    {
+        "id":  "fc-130",
+        "deck":  "Inglês",
+        "front":  "To enquire in his temple (Bíblia KJV — Salmo 27:4)",
+        "back":  "Meditar / buscar orientação no seu templo. (Uso arcaico de \u0027enquire\u0027 no sentido de contemplar e inquirir diante de Deus.)"
+    },
+    {
+        "id":  "fc-131",
+        "deck":  "Inglês",
+        "front":  "Though an host should encamp against me (Bíblia KJV — Salmo 27:3)",
+        "back":  "Ainda que um exército se acampe contra mim. (\u0027Host\u0027 na KJV significa exército ou multidão.)"
+    },
+    {
+        "id":  "fc-132",
+        "deck":  "Inglês",
+        "front":  "To behold the beauty (Bíblia KJV — Salmo 27:4)",
+        "back":  "Contemplar a formosura / beleza. (\u0027Behold\u0027 é verbo clássico da KJV para olhar com admiração e atenção.)"
+    },
+    {
+        "id":  "fc-133",
+        "deck":  "Inglês",
+        "front":  "Through the length and breadth of (Sherlock Holmes — Silver Blaze)",
+        "back":  "Por toda a extensão de / em todo o território de. (Ex.: \u0027...through the length and breadth of England\u0027.)"
+    },
+    {
+        "id":  "fc-134",
+        "deck":  "Inglês",
+        "front":  "Mixed up in a case (Sherlock Holmes — Silver Blaze)",
+        "back":  "Envolvido em um caso. (Expressão idiomática usada por Watson ao comentar casos que atraem Holmes.)"
+    },
+    {
+        "id":  "fc-135",
+        "deck":  "Inglês",
+        "front":  "Dismayed (Sherlock Holmes — The Empty House)",
+        "back":  "Consternado / abalado / alarmado. (Ex.: \u0027...and the fashionable world dismayed, by the murder...\u0027.)"
+    },
+    {
+        "id":  "fc-136",
+        "deck":  "Inglês",
+        "front":  "Overwhelmingly strong (Sherlock Holmes — The Empty House)",
+        "back":  "Esmagadoramente forte / contundente. (Usado em contexto jurídico para descrever prova ou tese da acusação: \u0027case for the prosecution\u0027.)"
+    },
+    {
+        "id":  "fc-137",
+        "deck":  "Inglês",
+        "front":  "To bring forward the facts (Sherlock Holmes — The Empty House)",
+        "back":  "Apresentar / trazer à tona os fatos. (Phrasal verb comum em narrativas investigativas e jurídicas.)"
+    },
+    {
+        "id":  "fc-138",
+        "deck":  "Inglês",
+        "front":  "All we have to decide is what to do with the time that is given us. (Tolkien — The Fellowship of the Ring)",
+        "back":  "Tudo o que temos de decidir é o que fazer com o tempo que nos é dado. (Fala de Gandalf a Frodo sobre responsabilidade no tempo presente.)"
+    },
+    {
+        "id":  "fc-139",
+        "deck":  "Inglês",
+        "front":  "Not all those who wander are lost. (Tolkien — The Fellowship of the Ring)",
+        "back":  "Nem todos os que vagueiam estão perdidos. (Verso do poema de Bilbo sobre Aragorn/Passolargo.)"
+    },
+    {
+        "id":  "fc-140",
+        "deck":  "Inglês",
+        "front":  "All that is gold does not glitter. (Tolkien — The Fellowship of the Ring)",
+        "back":  "Nem tudo o que é ouro reluz. (Primeiro verso do mesmo poema sobre aparência e valor real.)"
+    },
+    {
+        "id":  "fc-141",
+        "deck":  "Inglês",
+        "front":  "Deep roots are not reached by the frost. (Tolkien — The Fellowship of the Ring)",
+        "back":  "Raízes profundas não são atingidas pela geada. (Metáfora de firmeza e perseverança diante de tempos difíceis.)"
+    },
+    {
+        "id":  "fc-142",
+        "deck":  "Inglês",
+        "front":  "A light from the shadows shall spring. (Tolkien — The Fellowship of the Ring)",
+        "back":  "Das sombras uma luz brotará. (Imagem de esperança e renovação no poema sobre o retorno do rei.)"
+    },
+    {
+        "id":  "fc-143",
+        "deck":  "Inglês",
+        "front":  "Do the next thing. (Elisabeth Elliot — Gateway to Joy / poema adotado)",
+        "back":  "Faça a próxima coisa (o próximo passo). (Lema prático citado por Elisabeth Elliot para enfrentar incertezas com obediência diária.)"
+    },
+    {
+        "id":  "fc-144",
+        "deck":  "Inglês",
+        "front":  "He is no fool who gives what he cannot keep to gain that which he cannot lose. (Diário de Jim Elliot, divulgado por Elisabeth Elliot)",
+        "back":  "Não é tolo quem dá o que não pode reter para ganhar aquilo que não pode perder. (Citação famosa preservada e difundida nos livros de Elisabeth Elliot.)"
+    },
+    {
+        "id":  "fc-145",
+        "deck":  "Inglês",
+        "front":  "With prayer and reliantly (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Com oração e de forma confiante / dependente de Deus. (Do poema \u0027Do the Next Thing\u0027: \u0027do it with prayer; do it reliantly\u0027.)"
+    },
+    {
+        "id":  "fc-146",
+        "deck":  "Inglês",
+        "front":  "Casting all care (vocabulário devocional — Elisabeth Elliot / 1 Pe 5:7)",
+        "back":  "Lançando toda a ansiedade / preocupação. (Expressão bíblica recorrente nos textos de Elliot sobre descanso em Deus.)"
+    },
+    {
+        "id":  "fc-147",
+        "deck":  "Inglês",
+        "front":  "Leave all results (vocabulário devocional — Elisabeth Elliot)",
+        "back":  "Entregar / deixar todos os resultados (nas mãos de Deus). (Ênfase de Elliot na obediência fiel sem controlar o desfecho.)"
+    }
 ]
