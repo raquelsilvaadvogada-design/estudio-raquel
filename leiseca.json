@@ -814,5 +814,125 @@
         "diploma":  "CLT",
         "artigo":  "Art. 482 — Justa Causa pelo Empregador",
         "texto":  "Constituem justa causa para rescisão do contrato de trabalho pelo empregador: a) ato de improbidade; b) incontinência de conduta ou mau procedimento; c) negociação habitual por conta própria ou alheia sem permissão do empregador, e quando constituir ato de concorrência à empresa para a qual trabalha o empregado, ou for prejudicial ao serviço; d) condenação criminal do empregado, passada em julgado, caso não tenha havido suspensão da execução da pena; e) desídia no desempenho das respectivas funções; f) embriaguez habitual ou em serviço; g) violação de segredo da empresa; h) ato de indisciplina ou de insubordinação; i) abandono de emprego; j) ato lesivo da honra ou da boa fama praticado no serviço contra qualquer pessoa, ou ofensas físicas, nas mesmas condições, salvo em caso de legítima defesa, própria ou de outrem; k) ato lesivo da honra ou da boa fama ou ofensas físicas praticadas contra o empregador e superiores hierárquicos, salvo em caso de legítima defesa, própria ou de outrem; l) prática constante de jogos de azar; m) perda da habilitação ou dos requisitos estabelecidos em lei para o exercício da profissão, em decorrência de conduta dolosa do empregado. Parágrafo único - Constitui igualmente justa causa para dispensa de empregado a prática, devidamente comprovada em inquérito administrativo, de atos atentatórios à segurança nacional."
+    },
+    {
+        "id":  "lei-cf-7-i-iv",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 7º, caput, I a IV — Direitos dos Trabalhadores",
+        "texto":  "São direitos dos trabalhadores urbanos e rurais, além de outros que visem à melhoria de sua condição social: I - relação de emprego protegida contra despedida arbitrária ou sem justa causa, nos termos de lei complementar, que preverá indenização compensatória, dentre outros direitos; II - seguro-desemprego, em caso de desemprego involuntário; III - fundo de garantia do tempo de serviço; IV - salário mínimo, fixado em lei, nacionalmente unificado, capaz de atender a suas necessidades vitais básicas e às de sua família com moradia, alimentação, educação, saúde, lazer, vestuário, higiene, transporte e previdência social, com reajustes periódicos que lhe preservem o poder aquisitivo, sendo vedada sua vinculação para qualquer fim."
+    },
+    {
+        "id":  "lei-cf-10",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 10 — Participação em Colegiados Públicos",
+        "texto":  "É assegurada a participação dos trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam objeto de discussão e deliberação."
+    },
+    {
+        "id":  "lei-cf-19",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 19 — Vedações aos Entes Federativos",
+        "texto":  "É vedado à União, aos Estados, ao Distrito Federal e aos Municípios: I - estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; II - recusar fé aos documentos públicos; III - criar distinções entre brasileiros ou preferências entre si."
+    },
+    {
+        "id":  "lei-cf-23-pu",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 23, parágrafo único — Cooperação Interfederativa",
+        "texto":  "Leis complementares fixarão normas para a cooperação entre a União e os Estados, o Distrito Federal e os Municípios, tendo em vista o equilíbrio do desenvolvimento e do bem-estar em âmbito nacional."
+    },
+    {
+        "id":  "lei-cf-26",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 26 — Bens dos Estados",
+        "texto":  "Incluem-se entre os bens dos Estados: I - as águas superficiais ou subterrâneas, fluentes, emergentes e em depósito, ressalvadas, neste caso, na forma da lei, as decorrentes de obras da União; II - as áreas, nas ilhas oceânicas e costeiras, que estiverem no seu domínio, excluídas aquelas sob domínio da União, Municípios ou terceiros; III - as ilhas fluviais e lacustres não pertencentes à União; IV - as terras devolutas não compreendidas entre as da União."
+    },
+    {
+        "id":  "lei-cf-34",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 34 — Intervenção Federal",
+        "texto":  "A União não intervirá nos Estados nem no Distrito Federal, exceto para: I - manter a integridade nacional; II - repelir invasão estrangeira ou de uma unidade da Federação em outra; III - pôr termo a grave comprometimento da ordem pública; IV - garantir o livre exercício de qualquer dos Poderes nas unidades da Federação; V - reorganizar as finanças da unidade da Federação que: a) suspender o pagamento da dívida fundada por mais de dois anos consecutivos, salvo motivo de força maior; b) deixar de entregar aos Municípios receitas tributárias fixadas nesta Constituição, dentro dos prazos estabelecidos em lei; VI - prover a execução de lei federal, ordem ou decisão judicial; VII - assegurar a observância dos seguintes princípios constitucionais: a) forma republicana, sistema representativo e regime democrático; b) direitos da pessoa humana; c) autonomia municipal; d) prestação de contas da administração pública, direta e indireta; e) aplicação do mínimo exigido da receita resultante de impostos estaduais, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde."
+    },
+    {
+        "id":  "lei-cf-37-x-xi",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 37, X e XI — Revisão Geral e Teto Remuneratório",
+        "texto":  "X - a remuneração dos servidores públicos e o subsídio de que trata o § 4º do art. 39 somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices; XI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, aplicando-se como limite, nos Municípios, o subsídio do Prefeito, e nos Estados e no Distrito Federal, o subsídio mensal do Governador no âmbito do Poder Executivo, o subsídio dos Deputados Estaduais e Distritais no âmbito do Poder Legislativo e o subsídio dos Desembargadores do Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, no âmbito do Poder Judiciário, aplicável este limite aos membros do Ministério Público, aos Procuradores e aos Defensores Públicos."
+    },
+    {
+        "id":  "lei-cf-41-p2-p4",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 41, §§ 2º a 4º — Reintegração, Disponibilidade e Avaliação",
+        "texto":  "§ 2º Invalidada por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. § 3º Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. § 4º Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade."
+    },
+    {
+        "id":  "lei-14133-14",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 14, caput — Impedimentos de Licitar e Contratar",
+        "texto":  "Não poderão disputar licitação ou participar da execução de contrato, direta ou indiretamente: I - autor do anteprojeto, do projeto básico ou do projeto executivo, pessoa física ou jurídica, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ele relacionados; II - empresa, isoladamente ou em consórcio, responsável pela elaboração do projeto básico ou do projeto executivo, ou empresa da qual o autor do projeto seja dirigente, gerente, controlador, acionista ou detentor de mais de 5% (cinco por cento) do capital com direito a voto, responsável técnico ou subcontratado, quando a licitação versar sobre obra, serviços ou fornecimento de bens a ela necessários; III - pessoa física ou jurídica que se encontre, ao tempo da licitação, impossibilitada de participar da licitação em decorrência de sanção que lhe foi imposta; IV - aquele que mantenha vínculo de natureza técnica, comercial, econômica, financeira, trabalhista ou civil com dirigente do órgão ou entidade contratante ou com agente público que desempenhe função na licitação ou atue na fiscalização ou na gestão do contrato, ou que deles seja cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, devendo essa proibição constar expressamente do edital de licitação; V - empresas controladoras, controladas ou coligadas, nos termos da Lei nº 6.404, de 15 de dezembro de 1976, concorrendo entre si; VI - pessoa física ou jurídica que, nos 5 (cinco) anos anteriores à divulgação do edital, tenha sido condenada judicialmente, com trânsito em julgado, por exploração de trabalho infantil, por submissão de trabalhadores a condições análogas às de escravo ou por contratação de adolescentes nos casos vedados pela legislação trabalhista."
+    },
+    {
+        "id":  "lei-14133-32",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 32, caput — Diálogo Competitivo",
+        "texto":  "A modalidade diálogo competitivo é restrita a contratações em que a Administração: I - vise a contratar objeto que envolva as seguintes condições: a) inovação tecnológica ou técnica; b) impossibilidade de o órgão ou entidade ter sua necessidade satisfeita sem a adaptação de soluções disponíveis no mercado; e c) impossibilidade de as especificações técnicas serem definidas com precisão suficiente pela Administração; II - verifique a necessidade de definir e identificar os meios e as alternativas que possam satisfazer suas necessidades, com destaque para os seguintes aspectos: a) a solução técnica mais adequada; b) os requisitos técnicos aptos a concretizar a solução já definida; c) a estrutura jurídica ou financeira do contrato."
+    },
+    {
+        "id":  "lei-14133-148",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 148 — Nulidade Contratual e Modulação de Efeitos",
+        "texto":  "A declaração de nulidade do contrato administrativo requererá análise prévia do interesse público envolvido, na forma do art. 147 desta Lei, e operará retroativamente, impedindo os efeitos jurídicos que o contrato deveria produzir ordinariamente e desconstituindo os já produzidos. § 1º Caso não seja possível o retorno à situação fática anterior, a nulidade será resolvida pela indenização por perdas e danos, sem prejuízo da apuração de responsabilidade e aplicação das penalidades cabíveis. § 2º Ao declarar a nulidade do contrato, a autoridade, com vistas à continuidade da atividade administrativa, poderá decidir que ela só tenha eficácia em momento futuro, suficiente para efetuar nova contratação, por prazo de até 6 (seis) meses, prorrogável uma única vez."
+    },
+    {
+        "id":  "lei-cpc-9",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 9º — Princípio do Contraditório",
+        "texto":  "Não se proferirá decisão contra uma das partes sem que ela seja previamente ouvida. Parágrafo único. O disposto no caput não se aplica: I - à tutela provisória de urgência; II - às hipóteses de tutela da evidência previstas no art. 311, incisos II e III; III - à decisão prevista no art. 701."
+    },
+    {
+        "id":  "lei-cpc-10",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 10 — Vedação à Decisão Surpresa",
+        "texto":  "O juiz não pode decidir, em grau algum de jurisdição, com base em fundamento a respeito do qual não se tenha dado às partes oportunidade de se manifestar, ainda que se trate de matéria sobre a qual deva decidir de ofício."
+    },
+    {
+        "id":  "lei-cpc-373",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 373, caput e § 1º — Ônus da Prova e Distribuição Dinâmica",
+        "texto":  "O ônus da prova incumbe: I - ao autor, quanto ao fato constitutivo de seu direito; II - ao réu, quanto à existência de fato impeditivo, modificativo ou extintivo do direito do autor. § 1º Nos casos previstos em lei ou diante de peculiaridades da causa relacionadas à impossibilidade ou à excessiva dificuldade de cumprir o encargo nos termos do caput ou à maior facilidade de obtenção da prova do fato contrário, poderá o juiz atribuir o ônus da prova de modo diverso, desde que o faça por decisão fundamentada, caso em que deverá dar à parte a oportunidade de se desincumbir do ônus que lhe foi atribuído."
+    },
+    {
+        "id":  "lei-ctn-111",
+        "diploma":  "CTN",
+        "artigo":  "Art. 111 — Interpretação Literal da Legislação Tributária",
+        "texto":  "Interpreta-se literalmente a legislação tributária que disponha sôbre: I - suspensão ou exclusão do crédito tributário; II - outorga de isenção; III - dispensa do cumprimento de obrigações tributárias acessórias."
+    },
+    {
+        "id":  "lei-ctn-121",
+        "diploma":  "CTN",
+        "artigo":  "Art. 121 — Sujeito Passivo da Obrigação Principal",
+        "texto":  "Sujeito passivo da obrigação principal é a pessoa obrigada ao pagamento de tributo ou penalidade pecuniária. Parágrafo único. O sujeito passivo da obrigação principal diz-se: I - contribuinte, quando tenha relação pessoal e direta com a situação que constitua o respectivo fato gerador; II - responsável, quando, sem revestir a condição de contribuinte, sua obrigação decorra de disposição expressa de lei."
+    },
+    {
+        "id":  "lei-ctn-135",
+        "diploma":  "CTN",
+        "artigo":  "Art. 135 — Responsabilidade Pessoal de Terceiros",
+        "texto":  "São pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de podêres ou infração de lei, contrato social ou estatutos: I - as pessoas referidas no artigo anterior; II - os mandatários, prepostos e empregados; III - os diretores, gerentes ou representantes de pessoas jurídicas de direito privado."
+    },
+    {
+        "id":  "lei-clt-8",
+        "diploma":  "CLT",
+        "artigo":  "Art. 8º — Fontes do Direito do Trabalho e Súmulas",
+        "texto":  "As autoridades administrativas e a Justiça do Trabalho, na falta de disposições legais ou contratuais, decidirão, conforme o caso, pela jurisprudência, por analogia, por eqüidade e outros princípios e normas gerais de direito, principalmente do direito do trabalho, e, ainda, de acordo com os usos e costumes, o direito comparado, mas sempre de maneira que nenhum interesse de classe ou particular prevaleça sobre o interesse público. § 1º O direito comum será fonte subsidiária do direito do trabalho. § 2º Súmulas e outros enunciados de jurisprudência editados pelo Tribunal Superior do Trabalho e pelos Tribunais Regionais do Trabalho não poderão restringir direitos legalmente previstos nem criar obrigações que não estejam previstas em lei."
+    },
+    {
+        "id":  "lei-clt-442-b",
+        "diploma":  "CLT",
+        "artigo":  "Art. 442-B — Trabalhador Autônomo",
+        "texto":  "A contratação do autônomo, cumpridas por este todas as formalidades legais, com ou sem exclusividade, de forma contínua ou não, afasta a qualidade de empregado prevista no art. 3º desta Consolidação."
+    },
+    {
+        "id":  "lei-clt-483",
+        "diploma":  "CLT",
+        "artigo":  "Art. 483, caput — Rescisão Indireta pelo Empregado",
+        "texto":  "O empregado poderá considerar rescindido o contrato e pleitear a devida indenização quando: a) forem exigidos serviços superiores às suas forças, defesos por lei, contrários aos bons costumes, ou alheios ao contrato; b) for tratado pelo empregador ou por seus superiores hierárquicos com rigor excessivo; c) correr perigo manifesto de mal considerável; d) não cumprir o empregador as obrigações do contrato; e) praticar o empregador ou seus prepostos, contra ele ou pessoas de sua família, ato lesivo da honra e boa fama; f) o empregador ou seus prepostos ofenderem-no fisicamente, salvo em caso de legítima defesa, própria ou de outrem; g) o empregador reduzir o seu trabalho, sendo este por peça ou tarefa, de forma a afetar sensivelmente a importância dos salários."
     }
 ]
