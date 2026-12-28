@@ -9483,6 +9483,126 @@
                                            ],
                           "correta":  3,
                           "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q01",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q01)",
+                          "enunciado":  "Texto:\nCom o avanço das novas tecnologias da informação e comunicação, observa-se na atualidade um processo de migração dos ambientes reais e analógicos para os virtuais e digitais. Inúmeros são os benefícios do oferecimento de produtos e da prestação de serviços no ambiente digital. No entanto, a exposição em rede costuma atrair riscos que, embora invisíveis, apresentam um potencial destrutivo alto: os ciberataques e o seu impacto para as organizações, as empresas e as pessoas envolvidas.\nOs ataques cibernéticos podem ter como alvos pessoas, organizações políticas e sociais, empresas públicas e privadas, postos fiscais, tribunais, bases militares, autarquias e ministérios do Estado, variando conforme a motivação que os ensejou: interrupção de sistemas e serviços essenciais, resgate de valores em troca de arquivos criptografados, extração de dados, repercussão política ou até mesmo a lesão física de pessoas.\n(Gabriel Cemin Petry; Haide Maria Hupffer. O princípio da segurança na era dos ciberataques: uma análise a partir do escopo protetivo da LGPD. In: Revista CNJ, v. 7, n.º 1, jan.-jun./2023, p. 85-86, com adaptações).\n\nCom referência às ideias e às estruturas linguísticas do texto apresentado, julgue o item seguinte:\nEstaria preservada a correção gramatical do segundo parágrafo caso se inserisse uma vírgula após a palavra \"alvos\".",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q02",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q02)",
+                          "enunciado":  "Texto:\nCom o avanço das novas tecnologias da informação e comunicação, observa-se na atualidade um processo de migração dos ambientes reais e analógicos para os virtuais e digitais. Inúmeros são os benefícios do oferecimento de produtos e da prestação de serviços no ambiente digital. No entanto, a exposição em rede costuma atrair riscos que, embora invisíveis, apresentam um potencial destrutivo alto: os ciberataques e o seu impacto para as organizações, as empresas e as pessoas envolvidas.\nOs ataques cibernéticos podem ter como alvos pessoas, organizações políticas e sociais, empresas públicas e privadas, postos fiscais, tribunais, bases militares, autarquias e ministérios do Estado, variando conforme a motivação que os ensejou: interrupção de sistemas e serviços essenciais, resgate de valores em troca de arquivos criptografados, extração de dados, repercussão política ou até mesmo a lesão física de pessoas.\n(Gabriel Cemin Petry; Haide Maria Hupffer. O princípio da segurança na era dos ciberataques: uma análise a partir do escopo protetivo da LGPD. In: Revista CNJ, v. 7, n.º 1, jan.-jun./2023, p. 85-86, com adaptações).\n\nCom referência às ideias e às estruturas linguísticas do texto apresentado, julgue o item seguinte:\nNo segundo período do primeiro parágrafo, a flexão dos termos \"são\" e \"benefícios\" no plural deve-se à concordância que estabelecem com \"Inúmeros\", que funciona como sujeito da oração.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q04",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q04)",
+                          "enunciado":  "Texto:\nCom o avanço das novas tecnologias da informação e comunicação, observa-se na atualidade um processo de migração dos ambientes reais e analógicos para os virtuais e digitais. Inúmeros são os benefícios do oferecimento de produtos e da prestação de serviços no ambiente digital. No entanto, a exposição em rede costuma atrair riscos que, embora invisíveis, apresentam um potencial destrutivo alto: os ciberataques e o seu impacto para as organizações, as empresas e as pessoas envolvidas.\nOs ataques cibernéticos podem ter como alvos pessoas, organizações políticas e sociais, empresas públicas e privadas, postos fiscais, tribunais, bases militares, autarquias e ministérios do Estado, variando conforme a motivação que os ensejou: interrupção de sistemas e serviços essenciais, resgate de valores em troca de arquivos criptografados, extração de dados, repercussão política ou até mesmo a lesão física de pessoas.\n(Gabriel Cemin Petry; Haide Maria Hupffer. O princípio da segurança na era dos ciberataques: uma análise a partir do escopo protetivo da LGPD. In: Revista CNJ, v. 7, n.º 1, jan.-jun./2023, p. 85-86, com adaptações).\n\nCom referência às ideias e às estruturas linguísticas do texto apresentado, julgue o item seguinte:\nDe acordo com o texto, a seleção do alvo de um ataque cibernético varia de acordo com as consequências que se pretende desencadear, com esse ataque, na sociedade.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: Certo."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q05",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q05)",
+                          "enunciado":  "Texto:\nCom o avanço das novas tecnologias da informação e comunicação, observa-se na atualidade um processo de migração dos ambientes reais e analógicos para os virtuais e digitais. Inúmeros são os benefícios do oferecimento de produtos e da prestação de serviços no ambiente digital. No entanto, a exposição em rede costuma atrair riscos que, embora invisíveis, apresentam um potencial destrutivo alto: os ciberataques e o seu impacto para as organizações, as empresas e as pessoas envolvidas.\nOs ataques cibernéticos podem ter como alvos pessoas, organizações políticas e sociais, empresas públicas e privadas, postos fiscais, tribunais, bases militares, autarquias e ministérios do Estado, variando conforme a motivação que os ensejou: interrupção de sistemas e serviços essenciais, resgate de valores em troca de arquivos criptografados, extração de dados, repercussão política ou até mesmo a lesão física de pessoas.\n(Gabriel Cemin Petry; Haide Maria Hupffer. O princípio da segurança na era dos ciberataques: uma análise a partir do escopo protetivo da LGPD. In: Revista CNJ, v. 7, n.º 1, jan.-jun./2023, p. 85-86, com adaptações).\n\nCom referência às ideias e às estruturas linguísticas do texto apresentado, julgue o item seguinte:\nEstariam mantidos os sentidos e a correção gramatical do texto caso o primeiro período do primeiro parágrafo fosse reescrito da seguinte forma: Por conta do crescimento de novas tecnologias da comunicação e da informação, a atualidade vivencia um processo onde observam-se a migração de ambientes de natureza real e analógica para ambientes de natureza virtual e digital.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q06",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q06)",
+                          "enunciado":  "Texto:\nCom o avanço das novas tecnologias da informação e comunicação, observa-se na atualidade um processo de migração dos ambientes reais e analógicos para os virtuais e digitais. Inúmeros são os benefícios do oferecimento de produtos e da prestação de serviços no ambiente digital. No entanto, a exposição em rede costuma atrair riscos que, embora invisíveis, apresentam um potencial destrutivo alto: os ciberataques e o seu impacto para as organizações, as empresas e as pessoas envolvidas.\nOs ataques cibernéticos podem ter como alvos pessoas, organizações políticas e sociais, empresas públicas e privadas, postos fiscais, tribunais, bases militares, autarquias e ministérios do Estado, variando conforme a motivação que os ensejou: interrupção de sistemas e serviços essenciais, resgate de valores em troca de arquivos criptografados, extração de dados, repercussão política ou até mesmo a lesão física de pessoas.\n(Gabriel Cemin Petry; Haide Maria Hupffer. O princípio da segurança na era dos ciberataques: uma análise a partir do escopo protetivo da LGPD. In: Revista CNJ, v. 7, n.º 1, jan.-jun./2023, p. 85-86, com adaptações).\n\nCom referência às ideias e às estruturas linguísticas do texto apresentado, julgue o item seguinte:\nAs expressões \"os ciberataques\" (último período do primeiro parágrafo) e \"Os ataques cibernéticos\" (início do segundo parágrafo), bem como o emprego das formas pronominais \"seu\" (último período do primeiro parágrafo) e \"os\", em \"os ensejou\" (segundo parágrafo), constituem mecanismos de coesão referencial no texto.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: Certo."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q08",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q08)",
+                          "enunciado":  "Texto:\nO senso comum é acumulado ao longo da vida de cada um de nós e acaba sendo transmitido de geração em geração. É um tipo de conhecimento não científico, formado pelas nossas impressões subjetivas sobre o mundo, fruto das nossas experiências pessoais.\nEmbora esse seja um tipo de conhecimento popular e prático que nos orienta no dia a dia, por não ser testado, verificado ou analisado por uma metodologia científica, permanece um alto grau de incerteza sobre a sua validade, ou seja, é um conhecimento tradicionalmente bem aceito, que pode ou não estar correto ou em consonância com a realidade. Trata-se, contudo, apenas de um mito, assim como muitos outros ensinados e perpetuados pela força da tradição e da crença, tal qual afirma Tolstói em sua obra Uma confissão: \"Sei que a maior parte dos homens raramente são capazes de aceitar as verdades mais simples e óbvias se essas os obrigarem a admitir a falsidade das conclusões que eles, orgulhosamente, ensinaram aos outros, e que teceram, fio por fio, trançando-as no tecido da própria vida.\".\nÉ claro que a maioria das pessoas reconhece também que a ciência é importante e necessária, mas, ainda assim, temos dificuldade em abrir mão das nossas crenças e do nosso senso comum, mesmo quando necessário. Tendemos a nos manter fiéis àquilo que \"testemunhamos com nossos próprios olhos\".\nConfiar nos \"nossos olhos\" — na nossa percepção pessoal — é um processo natural e compreensível, uma vez que essa é a ferramenta com que somos equipados \"de fábrica\" e que nos ajudou a sobreviver até aqui ao longo da nossa evolução.\n(André Demambre Bacchi. Afinal, o que é ciência: ... E o que não é? São Paulo: Editora Contexto, 2024, p. 10-11, com adaptações).\n\nJulgue o item subsequente, referente às características textuais e aos aspectos linguísticos do texto precedente, bem como às ideias nele veiculadas:\nNo texto, a citação do trecho da obra de Tolstói tem o papel textual de confirmar, reforçar, como argumento de autoridade, a afirmação anterior acerca do senso comum, sendo uma forma de intertextualidade explícita.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: Certo."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q10",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q10)",
+                          "enunciado":  "Texto:\nO senso comum é acumulado ao longo da vida de cada um de nós e acaba sendo transmitido de geração em geração. É um tipo de conhecimento não científico, formado pelas nossas impressões subjetivas sobre o mundo, fruto das nossas experiências pessoais.\nEmbora esse seja um tipo de conhecimento popular e prático que nos orienta no dia a dia, por não ser testado, verificado ou analisado por uma metodologia científica, permanece um alto grau de incerteza sobre a sua validade, ou seja, é um conhecimento tradicionalmente bem aceito, que pode ou não estar correto ou em consonância com a realidade. Trata-se, contudo, apenas de um mito, assim como muitos outros ensinados e perpetuados pela força da tradição e da crença, tal qual afirma Tolstói em sua obra Uma confissão: \"Sei que a maior parte dos homens raramente são capazes de aceitar as verdades mais simples e óbvias se essas os obrigarem a admitir a falsidade das conclusões que eles, orgulhosamente, ensinaram aos outros, e que teceram, fio por fio, trançando-as no tecido da própria vida.\".\nÉ claro que a maioria das pessoas reconhece também que a ciência é importante e necessária, mas, ainda assim, temos dificuldade em abrir mão das nossas crenças e do nosso senso comum, mesmo quando necessário. Tendemos a nos manter fiéis àquilo que \"testemunhamos com nossos próprios olhos\".\nConfiar nos \"nossos olhos\" — na nossa percepção pessoal — é um processo natural e compreensível, uma vez que essa é a ferramenta com que somos equipados \"de fábrica\" e que nos ajudou a sobreviver até aqui ao longo da nossa evolução.\n(André Demambre Bacchi. Afinal, o que é ciência: ... E o que não é? São Paulo: Editora Contexto, 2024, p. 10-11, com adaptações).\n\nJulgue o item subsequente, referente às características textuais e aos aspectos linguísticos do texto precedente, bem como às ideias nele veiculadas:\nNo terceiro parágrafo, o trecho \"mas, ainda assim, temos dificuldade em abrir mão das nossas crenças e do nosso senso comum\" contribui para a construção do sentido do texto na medida em que apresenta significado contextual de oposição ao que o autor afirma no segmento \"a ciência é importante e necessária\".",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: Certo."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q12",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q12)",
+                          "enunciado":  "Texto:\nO senso comum é acumulado ao longo da vida de cada um de nós e acaba sendo transmitido de geração em geração. É um tipo de conhecimento não científico, formado pelas nossas impressões subjetivas sobre o mundo, fruto das nossas experiências pessoais.\nEmbora esse seja um tipo de conhecimento popular e prático que nos orienta no dia a dia, por não ser testado, verificado ou analisado por uma metodologia científica, permanece um alto grau de incerteza sobre a sua validade, ou seja, é um conhecimento tradicionalmente bem aceito, que pode ou não estar correto ou em consonância com a realidade. Trata-se, contudo, apenas de um mito, assim como muitos outros ensinados e perpetuados pela força da tradição e da crença, tal qual afirma Tolstói em sua obra Uma confissão: \"Sei que a maior parte dos homens raramente são capazes de aceitar as verdades mais simples e óbvias se essas os obrigarem a admitir a falsidade das conclusões que eles, orgulhosamente, ensinaram aos outros, e que teceram, fio por fio, trançando-as no tecido da própria vida.\".\nÉ claro que a maioria das pessoas reconhece também que a ciência é importante e necessária, mas, ainda assim, temos dificuldade em abrir mão das nossas crenças e do nosso senso comum, mesmo quando necessário. Tendemos a nos manter fiéis àquilo que \"testemunhamos com nossos próprios olhos\".\nConfiar nos \"nossos olhos\" — na nossa percepção pessoal — é um processo natural e compreensível, uma vez que essa é a ferramenta com que somos equipados \"de fábrica\" e que nos ajudou a sobreviver até aqui ao longo da nossa evolução.\n(André Demambre Bacchi. Afinal, o que é ciência: ... E o que não é? São Paulo: Editora Contexto, 2024, p. 10-11, com adaptações).\n\nJulgue o item subsequente, referente às características textuais e aos aspectos linguísticos do texto precedente, bem como às ideias nele veiculadas:\nEstariam mantidos o sentido original, a correção gramatical e a coerência do texto caso o primeiro período do terceiro parágrafo fosse assim reestruturado: É claro também que a ciência é importante e necessária e a maioria das pessoas reconhece, mas, mesmo quando necessário, ainda assim, temos dificuldade em abrir mão das nossas crenças e do nosso senso comum.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q13",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q13)",
+                          "enunciado":  "Texto:\nO senso comum é acumulado ao longo da vida de cada um de nós e acaba sendo transmitido de geração em geração. É um tipo de conhecimento não científico, formado pelas nossas impressões subjetivas sobre o mundo, fruto das nossas experiências pessoais.\nEmbora esse seja um tipo de conhecimento popular e prático que nos orienta no dia a dia, por não ser testado, verificado ou analisado por uma metodologia científica, permanece um alto grau de incerteza sobre a sua validade, ou seja, é um conhecimento tradicionalmente bem aceito, que pode ou não estar correto ou em consonância com a realidade. Trata-se, contudo, apenas de um mito, assim como muitos outros ensinados e perpetuados pela força da tradição e da crença, tal qual afirma Tolstói em sua obra Uma confissão: \"Sei que a maior parte dos homens raramente são capazes de aceitar as verdades mais simples e óbvias se essas os obrigarem a admitir a falsidade das conclusões que eles, orgulhosamente, ensinaram aos outros, e que teceram, fio por fio, trançando-as no tecido da própria vida.\".\nÉ claro que a maioria das pessoas reconhece também que a ciência é importante e necessária, mas, ainda assim, temos dificuldade em abrir mão das nossas crenças e do nosso senso comum, mesmo quando necessário. Tendemos a nos manter fiéis àquilo que \"testemunhamos com nossos próprios olhos\".\nConfiar nos \"nossos olhos\" — na nossa percepção pessoal — é um processo natural e compreensível, uma vez que essa é a ferramenta com que somos equipados \"de fábrica\" e que nos ajudou a sobreviver até aqui ao longo da nossa evolução.\n(André Demambre Bacchi. Afinal, o que é ciência: ... E o que não é? São Paulo: Editora Contexto, 2024, p. 10-11, com adaptações).\n\nJulgue o item subsequente, referente às características textuais e aos aspectos linguísticos do texto precedente, bem como às ideias nele veiculadas:\nO emprego do sinal indicativo de crase em \"àquilo\" (segundo período do terceiro parágrafo) é facultativo.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "cebraspe-cnj-2024-aj-q14",
+                          "disciplina":  "Português",
+                          "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q14)",
+                          "enunciado":  "Texto:\nO senso comum é acumulado ao longo da vida de cada um de nós e acaba sendo transmitido de geração em geração. É um tipo de conhecimento não científico, formado pelas nossas impressões subjetivas sobre o mundo, fruto das nossas experiências pessoais.\nEmbora esse seja um tipo de conhecimento popular e prático que nos orienta no dia a dia, por não ser testado, verificado ou analisado por uma metodologia científica, permanece um alto grau de incerteza sobre a sua validade, ou seja, é um conhecimento tradicionalmente bem aceito, que pode ou não estar correto ou em consonância com a realidade. Trata-se, contudo, apenas de um mito, assim como muitos outros ensinados e perpetuados pela força da tradição e da crença, tal qual afirma Tolstói em sua obra Uma confissão: \"Sei que a maior parte dos homens raramente são capazes de aceitar as verdades mais simples e óbvias se essas os obrigarem a admitir a falsidade das conclusões que eles, orgulhosamente, ensinaram aos outros, e que teceram, fio por fio, trançando-as no tecido da própria vida.\".\nÉ claro que a maioria das pessoas reconhece também que a ciência é importante e necessária, mas, ainda assim, temos dificuldade em abrir mão das nossas crenças e do nosso senso comum, mesmo quando necessário. Tendemos a nos manter fiéis àquilo que \"testemunhamos com nossos próprios olhos\".\nConfiar nos \"nossos olhos\" — na nossa percepção pessoal — é um processo natural e compreensível, uma vez que essa é a ferramenta com que somos equipados \"de fábrica\" e que nos ajudou a sobreviver até aqui ao longo da nossa evolução.\n(André Demambre Bacchi. Afinal, o que é ciência: ... E o que não é? São Paulo: Editora Contexto, 2024, p. 10-11, com adaptações).\n\nJulgue o item subsequente, referente às características textuais e aos aspectos linguísticos do texto precedente, bem como às ideias nele veiculadas:\nNo último parágrafo, a substituição do segmento \"uma vez que\" por de modo que preservaria as relações de sentido estabelecidas no período.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
                       }
                   ],
     "rlm":  [
@@ -10263,6 +10383,126 @@
                                      ],
                     "correta":  3,
                     "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "cebraspe-cnj-2024-aj-q15",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q15)",
+                    "enunciado":  "Em determinado órgão público, 10 servidores, trabalhando 8 horas por dia, atendem em média 300 pessoas por semana. A idade média desses servidores é 40 anos. Para se somar a esse efetivo de atendimento ao público, foram contratados 6 novos servidores.\n\nA partir da situação hipotética apresentada, julgue o item a seguir:\nSe, após a contratação, a idade média dos servidores tiver passado a ser 34 anos, então a média de idade dos 6 novos servidores é inferior a 25 anos.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-cnj-2024-aj-q16",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q16)",
+                    "enunciado":  "Em determinado órgão público, 10 servidores, trabalhando 8 horas por dia, atendem em média 300 pessoas por semana. A idade média desses servidores é 40 anos. Para se somar a esse efetivo de atendimento ao público, foram contratados 6 novos servidores.\n\nA partir da situação hipotética apresentada, julgue o item a seguir:\nSe, após a contração dos 6 novos servidores, cada servidor trabalhar 5 horas por dia, a quantidade de pessoas atendidas por semana permanecerá igual a 300.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-cnj-2024-aj-q17",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q17)",
+                    "enunciado":  "Em determinado órgão público, 10 servidores, trabalhando 8 horas por dia, atendem em média 300 pessoas por semana. A idade média desses servidores é 40 anos. Para se somar a esse efetivo de atendimento ao público, foram contratados 6 novos servidores.\n\nA partir da situação hipotética apresentada, julgue o item a seguir:\nSe, após a contratação dos 6 novos servidores, 2 servidores forem aleatoriamente selecionados, a probabilidade de pelo menos um deles ser servidor antigo é igual a 3/8.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-cnj-2024-aj-q18",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q18)",
+                    "enunciado":  "Em determinado órgão público, 10 servidores, trabalhando 8 horas por dia, atendem em média 300 pessoas por semana. A idade média desses servidores é 40 anos. Para se somar a esse efetivo de atendimento ao público, foram contratados 6 novos servidores.\n\nA partir da situação hipotética apresentada, julgue o item a seguir:\nSe, na apresentação dos servidores, cada um dos novos servidores tiver apertado a mão de cada um de seus colegas, tanto os novos quanto os antigos, então, nessa situação, a quantidade de apertos de mão foi inferior a 100.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-cnj-2024-aj-q19",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q19)",
+                    "enunciado":  "Suponha que seja válida a seguinte proposição P.\nP: \"Se em 2024 a Lei 1 for revogada ou a Lei 2 for aprovada, então Felipe se aposentará em 2025.\"\nConsiderando que a aprovação da Lei 2 não revogue a Lei 1 e que a revogação da Lei 1 não resulte na aprovação da Lei 2, julgue o próximo item, relativo à proposição P:\nSe em 2025 Felipe se aposentar, então é correto afirmar que em 2024 a Lei 1 foi revogada ou a Lei 2, aprovada.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-cnj-2024-aj-q20",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "CNJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q20)",
+                    "enunciado":  "Suponha que seja válida a seguinte proposição P.\nP: \"Se em 2024 a Lei 1 for revogada ou a Lei 2 for aprovada, então Felipe se aposentará em 2025.\"\nConsiderando que a aprovação da Lei 2 não revogue a Lei 1 e que a revogação da Lei 1 não resulte na aprovação da Lei 2, julgue o próximo item, relativo à proposição P:\nSe em 2024 a Lei 1 for revogada, mas a Lei 2 não for aprovada, então Felipe não se aposentará em 2025.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-inss-2022-tss-q46",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "INSS 2022 (Técnico do Seguro Social) — CEBRASPE (Q46)",
+                    "enunciado":  "Ao realizar um levantamento de informações solicitado por seu chefe, um técnico do seguro social verificou que, entre os segurados que apresentaram suas demandas ao longo da semana anterior, 75% receberam algum atendimento remoto (por telefone, aplicativo ou Internet) e 35% receberam atendimento presencial. Houve casos em que os atendimentos foram iniciados no modo remoto, mas, devido às suas complexidades, precisaram ser concluídos presencialmente.\n\nCom base nessa situação hipotética, julgue o item seguinte:\nSe 20% dos segurados que buscaram atendimento presencial o fizeram para solicitar a reativação do benefício de prestação continuada (BPC), então 10% do total de beneficiários que buscaram atendimento pleiteavam a reativação do BPC.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-inss-2022-tss-q47",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "INSS 2022 (Técnico do Seguro Social) — CEBRASPE (Q47)",
+                    "enunciado":  "Ao realizar um levantamento de informações solicitado por seu chefe, um técnico do seguro social verificou que, entre os segurados que apresentaram suas demandas ao longo da semana anterior, 75% receberam algum atendimento remoto (por telefone, aplicativo ou Internet) e 35% receberam atendimento presencial. Houve casos em que os atendimentos foram iniciados no modo remoto, mas, devido às suas complexidades, precisaram ser concluídos presencialmente.\n\nCom base nessa situação hipotética, julgue o item seguinte:\nSe havia somente as duas modalidades de atendimento descritas, é correto concluir que 10% dos segurados passaram pelas duas modalidades de atendimento em suas demandas.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-inss-2022-tss-q48",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "INSS 2022 (Técnico do Seguro Social) — CEBRASPE (Q48)",
+                    "enunciado":  "P: Nos processos de justificações administrativas, quando o segurado apresentar testemunhas com valor de prova, a agência fornecerá um servidor exclusivo para o atendimento.\n\nA partir da proposição precedente, julgue o item a seguir:\nA tabela-verdade associada à proposição P possui oito linhas.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-inss-2022-tss-q50",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "INSS 2022 (Técnico do Seguro Social) — CEBRASPE (Q50)",
+                    "enunciado":  "P: Nos processos de justificações administrativas, quando o segurado apresentar testemunhas com valor de prova, a agência fornecerá um servidor exclusivo para o atendimento.\n\nA partir da proposição precedente, julgue o item a seguir:\nHá apenas uma possibilidade de combinação de valores lógicos para as proposições simples que compõem P que a tornam falsa.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
                 }
             ],
     "informatica":  [
@@ -11043,6 +11283,126 @@
                                              ],
                             "correta":  3,
                             "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "cebraspe-stj-2024-aj-q45",
+                            "disciplina":  "Informática",
+                            "origem":  "STJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q45)",
+                            "enunciado":  "Julgue o item a seguir, em relação aos aplicativos MS Teams, OneDrive e MS SharePoint.\n\nO OneDrive é vantajoso para se armazenar arquivos na nuvem em área disponível para o usuário do Microsoft 365; no entanto, somente é possível fazer alterações em um documento enquanto o usuário estiver online.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-stj-2024-aj-q46",
+                            "disciplina":  "Informática",
+                            "origem":  "STJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q46)",
+                            "enunciado":  "Julgue o item a seguir, em relação aos aplicativos MS Teams, OneDrive e MS SharePoint.\n\nQuando gravadas, as reuniões realizadas pelo MS Teams são disponibilizadas via chat da reunião e ficam armazenadas no OneDrive do organizador da reunião.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "cebraspe-stj-2024-aj-q47",
+                            "disciplina":  "Informática",
+                            "origem":  "STJ 2024 (Analista Judiciário - Área Judiciária) — CEBRASPE (Q47)",
+                            "enunciado":  "Julgue o item a seguir, em relação aos aplicativos MS Teams, OneDrive e MS SharePoint.\n\nO MS SharePoint permite fazer alterações em um documento que está sendo editado de forma colaborativa, mantendo-se as versões anteriores do mesmo documento, as quais podem ser encontradas por meio de opção disponibilizada na guia Arquivos.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "cebraspe-tjpa-2025-aj-q46",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-PA 2025 (Analista Judiciário - Direito) — CEBRASPE (Q46)",
+                            "enunciado":  "Julgue o próximo item, relativo a conceitos de informática.\n\nO Windows 10 possui suporte nativo para arquivos no formato ZIP, sendo possível compactar e descompactar arquivos sem a necessidade de programas adicionais.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "cebraspe-tjpa-2025-aj-q47",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-PA 2025 (Analista Judiciário - Direito) — CEBRASPE (Q47)",
+                            "enunciado":  "Julgue o próximo item, relativo a conceitos de informática.\n\nNo LibreOffice Calc, ao ser aplicada a formatação condicional a uma célula, a regra de formatação será automaticamente replicada para todas as outras células da mesma coluna, mesmo que nenhuma seleção múltipla tenha sido feita na planilha.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-tjpa-2025-aj-q48",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-PA 2025 (Analista Judiciário - Direito) — CEBRASPE (Q48)",
+                            "enunciado":  "Julgue o próximo item, relativo a conceitos de informática.\n\nEm uma rede local comutada, o uso de hubs garante maior desempenho em comparação a switches, pois permite que todos os dispositivos compartilhem os dados simultaneamente em broadcast.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-tjpa-2025-aj-q49",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-PA 2025 (Analista Judiciário - Direito) — CEBRASPE (Q49)",
+                            "enunciado":  "Julgue o próximo item, relativo a conceitos de informática.\n\nUma boa prática de segurança no uso de mídias removíveis em computadores corporativos ou pessoais é desativar a execução automática (AutoRun/AutoPlay), o que reduz o risco de infecção por malware que se propaga ao conectar o dispositivo.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "cebraspe-tjpa-2025-aj-q50",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-PA 2025 (Analista Judiciário - Direito) — CEBRASPE (Q50)",
+                            "enunciado":  "Julgue o próximo item, relativo a conceitos de informática.\n\nÉ seguro conectar qualquer pendrive ao computador, desde que ele seja aberto inicialmente no modo somente leitura, pois vírus não conseguem se propagar sem permissão explícita do usuário.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-inss-2022-tss-q44",
+                            "disciplina":  "Informática",
+                            "origem":  "INSS 2022 (Técnico do Seguro Social) — CEBRASPE (Q44)",
+                            "enunciado":  "Julgue o próximo item, acerca de Windows 10 e segurança da informação.\n\nPhishing é um tipo de invasão mediante o uso de software malicioso que torna inacessíveis os dados armazenados no equipamento invadido, geralmente usando criptografia, no qual o agente invasor exige o pagamento de resgate para restabelecer o acesso do usuário aos dados afetados.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-inss-2022-tss-q45",
+                            "disciplina":  "Informática",
+                            "origem":  "INSS 2022 (Técnico do Seguro Social) — CEBRASPE (Q45)",
+                            "enunciado":  "Julgue o próximo item, acerca de Windows 10 e segurança da informação.\n\nO recurso BitLocker, ferramenta de criptografia presente no Windows 10, possibilita que o usuário proteja a privacidade de seus dados.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
                         }
                     ]
 }
