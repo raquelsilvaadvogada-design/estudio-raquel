@@ -694,5 +694,125 @@
         "diploma":  "Lei 6.830/1980",
         "artigo":  "Art. 16, caput e § 1º — Embargos à Execução Fiscal",
         "texto":  "O executado oferecerá embargos, no prazo de 30 (trinta) dias, contados: I - do depósito; II - da juntada da prova da fiança bancária ou do seguro garantia; III - da intimação da penhora. § 1º - Não são admissíveis embargos do executado antes de garantida a execução."
+    },
+    {
+        "id":  "lei-cf-6",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 6º — Direitos Sociais",
+        "texto":  "São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Constituição. Parágrafo único. Todo brasileiro em situação de vulnerabilidade social terá direito a uma renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda, cujas normas e requisitos de acesso serão determinados em lei, observada a legislação fiscal e orçamentária."
+    },
+    {
+        "id":  "lei-cf-8",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 8º — Associação Profissional ou Sindical",
+        "texto":  "É livre a associação profissional ou sindical, observado o seguinte: I - a lei não poderá exigir autorização do Estado para a fundação de sindicato, ressalvado o registro no órgão competente, vedadas ao Poder Público a interferência e a intervenção na organização sindical; II - é vedada a criação de mais de uma organização sindical, em qualquer grau, representativa de categoria profissional ou econômica, na mesma base territorial, que será definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um Município; III - ao sindicato cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas; IV - a assembléia geral fixará a contribuição que, em se tratando de categoria profissional, será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em lei; V - ninguém será obrigado a filiar-se ou a manter-se filiado a sindicato; VI - é obrigatória a participação dos sindicatos nas negociações coletivas de trabalho; VII - o aposentado filiado tem direito a votar e ser votado nas organizações sindicais; VIII - é vedada a dispensa do empregado sindicalizado a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei."
+    },
+    {
+        "id":  "lei-cf-9",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 9º — Direito de Greve",
+        "texto":  "É assegurado o direito de greve, competindo aos trabalhadores decidir sobre a oportunidade de exercê-lo e sobre os interesses que devam por meio dele defender. § 1º A lei definirá os serviços ou atividades essenciais e disporá sobre o atendimento das necessidades inadiáveis da comunidade. § 2º Os abusos cometidos sujeitam os responsáveis às penas da lei."
+    },
+    {
+        "id":  "lei-cf-25",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 25 — Competência Residual dos Estados e Regiões Metropolitanas",
+        "texto":  "Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios desta Constituição. § 1º São reservadas aos Estados as competências que não lhes sejam vedadas por esta Constituição. § 2º Cabe aos Estados explorar diretamente, ou mediante concessão, os serviços locais de gás canalizado, na forma da lei, vedada a edição de medida provisória para a sua regulamentação. § 3º Os Estados poderão, mediante lei complementar, instituir regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por agrupamentos de municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum."
+    },
+    {
+        "id":  "lei-cf-35",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 35 — Intervenção Estadual nos Municípios",
+        "texto":  "O Estado não intervirá em seus Municípios, nem a União nos Municípios localizados em Território Federal, exceto quando: I - deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a dívida fundada; II - não forem prestadas contas devidas, na forma da lei; III - não tiver sido aplicado o mínimo exigido da receita municipal na manutenção e desenvolvimento do ensino e nas ações e serviços públicos de saúde; IV - o Tribunal de Justiça der provimento a representação para assegurar a observância de princípios indicados na Constituição Estadual, ou para prover a execução de lei, de ordem ou de decisão judicial."
+    },
+    {
+        "id":  "lei-cf-37-xvi-xvii",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 37, XVI e XVII — Acumulação Remunerada de Cargos Públicos",
+        "texto":  "XVI - é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XI: a) a de dois cargos de professor; b) a de um cargo de professor com outro de qualquer natureza; c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas; XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público;"
+    },
+    {
+        "id":  "lei-cf-39-caput-p4",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 39, caput, §§ 1º e 4º — Regime Remuneratório e Subsídio",
+        "texto":  "A União, os Estados, o Distrito Federal e os Municípios instituirão conselho de política de administração e remuneração de pessoal, integrado por servidores designados pelos respectivos Poderes. § 1º A fixação dos padrões de vencimento e dos demais componentes do sistema remuneratório observará: I - a natureza, o grau de responsabilidade e a complexidade dos cargos componentes de cada carreira; II - os requisitos para a investidura; III - as peculiaridades dos cargos. § 4º O membro de Poder, o detentor de mandato eletivo, os Ministros de Estado e os Secretários Estaduais e Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no art. 37, X e XI."
+    },
+    {
+        "id":  "lei-cf-40-caput-p1",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 40, caput e § 1º — Regime Próprio de Previdência Social",
+        "texto":  "O regime próprio de previdência social dos servidores titulares de cargos efetivos terá caráter contributivo e solidário, mediante contribuição do respectivo ente federativo, de servidores ativos, de aposentados e de pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial. § 1º O servidor abrangido por regime próprio de previdência social será aposentado: I - por incapacidade permanente para o trabalho, no cargo em que estiver investido, quando insuscetível de readaptação, hipótese em que será obrigatória a realização de avaliações periódicas para verificação da continuidade das condições que ensejaram a concessão da aposentadoria, na forma de lei do respectivo ente federativo; II - compulsoriamente, com proventos proporcionais ao tempo de contribuição, aos 70 (setenta) anos de idade, ou aos 75 (setenta e cinco) anos de idade, na forma de lei complementar; III - no âmbito da União, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (sessenta e cinco) anos de idade, se homem, e, no âmbito dos Estados, do Distrito Federal e dos Municípios, na idade mínima estabelecida mediante emenda às respectivas Constituições e Leis Orgânicas, observados o tempo de contribuição e os demais requisitos estabelecidos em lei complementar do respectivo ente federativo."
+    },
+    {
+        "id":  "lei-ctn-173",
+        "diploma":  "CTN",
+        "artigo":  "Art. 173 — Decadência Tributária",
+        "texto":  "O direito de a Fazenda Pública constituir o crédito tributário extingue-se após 5 (cinco) anos, contados: I - do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado; II - da data em que se tornar definitiva a decisão que houver anulado, por vício formal, o lançamento anteriormente efetuado. Parágrafo único. O direito a que se refere êste artigo extingue-se definitivamente com o decurso do prazo nêle previsto, contado da data em que tenha sido iniciada a constituição do crédito tributário pela notificação, ao sujeito passivo, de qualquer medida preparatória indispensável ao lançamento."
+    },
+    {
+        "id":  "lei-ctn-174",
+        "diploma":  "CTN",
+        "artigo":  "Art. 174 — Prescrição Tributária e Causas Interruptivas",
+        "texto":  "A ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva. § 1º A prescrição se interrompe: I – pelo despacho do juiz que ordenar a citação em execução fiscal; II – pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial; III - por qualquer ato judicial que constitua em mora o devedor; IV - por qualquer ato inequívoco ainda que extrajudicial, que importe em reconhecimento do débito pelo devedor. V – pela instauração do procedimento de mediação, nos termos da legislação específica; VI – pela instituição da arbitragem especial tributária e aduaneira, retroagindo à data do requerimento de submissão da controvérsia à arbitragem; VII – pela sentença de extinção da execução fiscal nos casos de não localização do executado ou de bens passíveis de constrição, desde que a prescrição intercorrente ainda não se tenha iniciado; VIII – pela informação do crédito na falência ou liquidação extrajudicial do sujeito passivo, e ficará o prazo suspenso até o encerramento do processo, nos termos da legislação específica; IX – pelo ato inicial da execução fiscal extrajudicial, nos termos da legislação específica."
+    },
+    {
+        "id":  "lei-ctn-175",
+        "diploma":  "CTN",
+        "artigo":  "Art. 175 — Exclusão do Crédito Tributário",
+        "texto":  "Excluem o crédito tributário: I - a isenção; II - a anistia. Parágrafo único. a exclusão do crédito tributário não dispensa o cumprimento das obrigações acessórias dependentes da obrigação principal cujo crédito seja excluído, ou dela conseqüentes."
+    },
+    {
+        "id":  "lei-ctn-185",
+        "diploma":  "CTN",
+        "artigo":  "Art. 185 — Presunção de Fraude à Execução Fiscal",
+        "texto":  "Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu comêço, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa. Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem sido reservados, pelo devedor, bens ou rendas suficientes ao total pagamento da dívida inscrita."
+    },
+    {
+        "id":  "lei-14133-78",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 78 — Procedimentos Auxiliares das Licitações",
+        "texto":  "São procedimentos auxiliares das licitações e das contratações regidas por esta Lei: I - credenciamento; II - pré-qualificação; III - procedimento de manifestação de interesse; IV - sistema de registro de preços; V - registro cadastral. § 1º Os procedimentos auxiliares de que trata o caput deste artigo obedecerão a critérios claros e objetivos definidos em regulamento. § 2º O julgamento que decorrer dos procedimentos auxiliares das licitações previstos nos incisos II e III do caput deste artigo seguirá o mesmo procedimento das licitações."
+    },
+    {
+        "id":  "lei-14133-139",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 139 — Consequências da Extinção Unilateral do Contrato",
+        "texto":  "A extinção determinada por ato unilateral da Administração poderá acarretar, sem prejuízo das sanções previstas nesta Lei, as seguintes consequências: I - assunção imediata do objeto do contrato, no estado e local em que se encontrar, por ato próprio da Administração; II - ocupação e utilização do local, das instalações, dos equipamentos, do material e do pessoal empregados na execução do contrato e necessários à sua continuidade; III - execução da garantia contratual para: a) ressarcimento da Administração Pública por prejuízos decorrentes da não execução; b) pagamento de verbas trabalhistas, fundiárias e previdenciárias, quando cabível; c) pagamento das multas devidas à Administração Pública; d) exigência da assunção da execução e da conclusão do objeto do contrato pela seguradora, quando cabível; IV - retenção dos créditos decorrentes do contrato até o limite dos prejuízos causados à Administração Pública e das multas aplicadas."
+    },
+    {
+        "id":  "lei-14133-174",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 174, caput — Portal Nacional de Contratações Públicas (PNCP)",
+        "texto":  "É criado o Portal Nacional de Contratações Públicas (PNCP), sítio eletrônico oficial destinado à: I - divulgação centralizada e obrigatória dos atos exigidos por esta Lei; II - realização facultativa das contratações pelos órgãos e entidades dos Poderes Executivo, Legislativo e Judiciário de todos os entes federativos."
+    },
+    {
+        "id":  "lei-cpc-487",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 487 — Resolução de Mérito",
+        "texto":  "Haverá resolução de mérito quando o juiz: I - acolher ou rejeitar o pedido formulado na ação ou na reconvenção; II - decidir, de ofício ou a requerimento, sobre a ocorrência de decadência ou prescrição; III - homologar: a) o reconhecimento da procedência do pedido formulado na ação ou na reconvenção; b) a transação; c) a renúncia à pretensão formulada na ação ou na reconvenção. Parágrafo único. Ressalvada a hipótese do § 1º do art. 332, a prescrição e a decadência não serão reconhecidas sem que antes seja dada às partes oportunidade de manifestar-se."
+    },
+    {
+        "id":  "lei-cpc-502",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 502 — Coisa Julgada Material",
+        "texto":  "Denomina-se coisa julgada material a autoridade que torna imutável e indiscutível a decisão de mérito não mais sujeita a recurso."
+    },
+    {
+        "id":  "lei-cpc-927",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 927, caput — Precedentes Vinculantes",
+        "texto":  "Os juízes e os tribunais observarão: I - as decisões do Supremo Tribunal Federal em controle concentrado de constitucionalidade; II - os enunciados de súmula vinculante; III - os acórdãos em incidente de assunção de competência ou de resolução de demandas repetitivas e em julgamento de recursos extraordinário e especial repetitivos; III-A – os acórdãos proferidos em julgamento de recurso especial submetido ao regime da relevância da questão de direito federal infraconstitucional; IV - os enunciados das súmulas do Supremo Tribunal Federal em matéria constitucional e do Superior Tribunal de Justiça em matéria infraconstitucional; V - a orientação do plenário ou do órgão especial aos quais estiverem vinculados."
+    },
+    {
+        "id":  "lei-clt-468",
+        "diploma":  "CLT",
+        "artigo":  "Art. 468 — Alteração do Contrato de Trabalho",
+        "texto":  "Nos contratos individuais de trabalho só é lícita a alteração das respectivas condições por mútuo consentimento, e ainda assim desde que não resultem, direta ou indiretamente, prejuízos ao empregado, sob pena de nulidade da cláusula infringente desta garantia. § 1º Não se considera alteração unilateral a determinação do empregador para que o respectivo empregado reverta ao cargo efetivo, anteriormente ocupado, deixando o exercício de função de confiança. § 2º A alteração de que trata o § 1º deste artigo, com ou sem justo motivo, não assegura ao empregado o direito à manutenção do pagamento da gratificação correspondente, que não será incorporada, independentemente do tempo de exercício da respectiva função."
+    },
+    {
+        "id":  "lei-clt-482",
+        "diploma":  "CLT",
+        "artigo":  "Art. 482 — Justa Causa pelo Empregador",
+        "texto":  "Constituem justa causa para rescisão do contrato de trabalho pelo empregador: a) ato de improbidade; b) incontinência de conduta ou mau procedimento; c) negociação habitual por conta própria ou alheia sem permissão do empregador, e quando constituir ato de concorrência à empresa para a qual trabalha o empregado, ou for prejudicial ao serviço; d) condenação criminal do empregado, passada em julgado, caso não tenha havido suspensão da execução da pena; e) desídia no desempenho das respectivas funções; f) embriaguez habitual ou em serviço; g) violação de segredo da empresa; h) ato de indisciplina ou de insubordinação; i) abandono de emprego; j) ato lesivo da honra ou da boa fama praticado no serviço contra qualquer pessoa, ou ofensas físicas, nas mesmas condições, salvo em caso de legítima defesa, própria ou de outrem; k) ato lesivo da honra ou da boa fama ou ofensas físicas praticadas contra o empregador e superiores hierárquicos, salvo em caso de legítima defesa, própria ou de outrem; l) prática constante de jogos de azar; m) perda da habilitação ou dos requisitos estabelecidos em lei para o exercício da profissão, em decorrência de conduta dolosa do empregado. Parágrafo único - Constitui igualmente justa causa para dispensa de empregado a prática, devidamente comprovada em inquérito administrativo, de atos atentatórios à segurança nacional."
     }
 ]
