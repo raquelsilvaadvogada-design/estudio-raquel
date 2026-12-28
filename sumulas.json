@@ -556,5 +556,95 @@
         "tribunal":  "TST",
         "ref":  "Súmula 448, II",
         "texto":  "A higienização de instalações sanitárias de uso público ou coletivo de grande circulação, e a respectiva coleta de lixo, por não se equiparar à limpeza em residências e escritórios, enseja o pagamento de adicional de insalubridade em grau máximo, incidindo o disposto no Anexo 14 da NR-15 da Portaria do MTE nº 3.214/78 quanto à coleta e industrialização de lixo urbano."
+    },
+    {
+        "id":  "sum-stf-sv31",
+        "tribunal":  "STF",
+        "ref":  "Súmula Vinculante 31",
+        "texto":  "É inconstitucional a incidência do Imposto sobre Serviços de Qualquer Natureza - ISS sobre operações de locação de bens móveis."
+    },
+    {
+        "id":  "sum-stf-sv32",
+        "tribunal":  "STF",
+        "ref":  "Súmula Vinculante 32",
+        "texto":  "O ICMS não incide sobre alienação de salvados de sinistro pelas seguradoras."
+    },
+    {
+        "id":  "sum-stf-sv47",
+        "tribunal":  "STF",
+        "ref":  "Súmula Vinculante 47",
+        "texto":  "Os honorários advocatícios incluídos na condenação ou destacados do montante principal devido ao credor consubstanciam verba de natureza alimentar cuja satisfação ocorrerá com a expedição de precatório ou requisição de pequeno valor, observada ordem especial restrita aos créditos dessa natureza."
+    },
+    {
+        "id":  "sum-stf-sv57",
+        "tribunal":  "STF",
+        "ref":  "Súmula Vinculante 57",
+        "texto":  "A imunidade tributária constante do art. 150, VI, d, da CF/88 aplica-se à importação e comercialização, no mercado interno, do livro eletrônico (e-book) e dos suportes exclusivamente utilizados para fixá-los, como leitores de livros eletrônicos (e-readers), ainda que possuam funcionalidades acessórias."
+    },
+    {
+        "id":  "sum-stf-683",
+        "tribunal":  "STF",
+        "ref":  "Súmula 683",
+        "texto":  "O limite de idade para a inscrição em concurso público só se legitima em face do art. 7º, XXX, da Constituição, quando possa ser justificado pela natureza das atribuições do cargo a ser preenchido."
+    },
+    {
+        "id":  "sum-stj-213",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 213",
+        "texto":  "O mandado de segurança constitui ação adequada para a declaração do direito à compensação tributária."
+    },
+    {
+        "id":  "sum-stj-314",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 314",
+        "texto":  "Em execução fiscal, não localizados bens penhoráveis, suspende-se o processo por um ano, findo o qual se inicia o prazo da prescrição quinquenal intercorrente."
+    },
+    {
+        "id":  "sum-stj-409",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 409",
+        "texto":  "Em execução fiscal, a prescrição ocorrida antes da propositura da ação pode ser decretada de ofício (art. 219, § 5º, do CPC)."
+    },
+    {
+        "id":  "sum-stj-452",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 452",
+        "texto":  "A extinção das ações de pequeno valor é faculdade da Administração Federal, vedada a atuação judicial de ofício."
+    },
+    {
+        "id":  "sum-stj-460",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 460",
+        "texto":  "É incabível o mandado de segurança para convalidar a compensação tributária realizada pelo contribuinte."
+    },
+    {
+        "id":  "sum-stj-461",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 461",
+        "texto":  "O contribuinte pode optar por receber, por meio de precatório ou por compensação, o indébito tributário certificado por sentença declaratória transitada em julgado."
+    },
+    {
+        "id":  "sum-stj-555",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 555",
+        "texto":  "Quando não houver declaração do débito, o prazo decadencial quinquenal para o Fisco constituir o crédito tributário conta-se exclusivamente na forma do art. 173, I, do CTN, nos casos em que a legislação atribui ao sujeito passivo o dever de antecipar o pagamento sem prévio exame da autoridade administrativa."
+    },
+    {
+        "id":  "sum-tst-244-iii",
+        "tribunal":  "TST",
+        "ref":  "Súmula 244, III",
+        "texto":  "A empregada gestante tem direito à estabilidade provisória prevista no art. 10, inciso II, alínea \"b\", do Ato das Disposições Constitucionais Transitórias, mesmo na hipótese de admissão mediante contrato por tempo determinado."
+    },
+    {
+        "id":  "sum-tst-382",
+        "tribunal":  "TST",
+        "ref":  "Súmula 382",
+        "texto":  "A transferência do regime jurídico de celetista para estatutário implica extinção do contrato de trabalho, fluindo o prazo da prescrição bienal a partir da mudança de regime."
+    },
+    {
+        "id":  "sum-tst-386",
+        "tribunal":  "TST",
+        "ref":  "Súmula 386",
+        "texto":  "Preenchidos os requisitos do art. 3º da CLT, é legítimo o reconhecimento de relação de emprego entre policial militar e empresa privada, independentemente do eventual cabimento de penalidade disciplinar prevista no Estatuto do Policial Militar."
     }
 ]
