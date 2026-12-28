@@ -11043,6 +11043,141 @@
                                            ],
                           "correta":  1,
                           "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "fgv-tj-rs-2025-aj-q03",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q03)",
+                          "enunciado":  "Leia o texto a seguir e observe o uso do conectivo “como”.\n\nO que é trabalho voluntário?\nO trabalho voluntário é uma atividade realizada por indivíduos de forma não remunerada, em benefício de outras pessoas, comunidades ou causas, sem a expectativa de receber compensação financeira.\nTrabalhar como voluntário pode incluir atividades de prestação de serviços diretos, como assistência em abrigos de animais ou distribuição de alimentos em comunidades carentes, até a participação em projetos de conscientização e advocacia, como campanhas de proteção ambiental ou programas educacionais.\n\nÉ correto afirmar que, nas duas ocasiões, a conjunção destacada atua como elemento de",
+                          "alternativas":  [
+                                               "A) exemplificação.",
+                                               "B) comparação.",
+                                               "C) conformidade.",
+                                               "D) causalidade.",
+                                               "E) temporalidade."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "fgv-tj-rs-2025-aj-q04",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q04)",
+                          "enunciado":  "Acampamento Farroupilha termina neste domingo com público total superior a 2 milhões de pessoas\n\nO tempo nublado e chuvoso que marcou o último final de semana do Acampamento Farroupilha trouxe transtornos, mas a meta de público almejada pelos organizadores do evento realizado no Parque Maurício Sirotsky Sobrinho, em Porto Alegre, foi alcançada conforme estimativa da concessionária do espaço, a empresa GAM3 Parks.\nPelas contas preliminares dos organizadores, a barreira de 2 milhões de frequentadores foi mais uma vez ultrapassada e ficou em um mesmo patamar do que o evento do ano passado.\n(Jornal Zero Hora, set. 2025)\n\nOs conectivos são um recurso de coesão textual e podem apontar para direções argumentativas que conduzem o leitor à compreensão de informações implícitas.\nAssinale a opção em que o primeiro período do primeiro parágrafo da notícia foi reescrito, mas sem alterar o sentido original.",
+                          "alternativas":  [
+                                               "A) Como o tempo nublado e chuvoso que marcou o último final de semana do Acampamento Farroupilha trouxe transtornos, a meta de público almejada pelos organizadores do evento foi alcançada.",
+                                               "B) Pelo fato de o tempo nublado e chuvoso que marcou o último final de semana do Acampamento Farroupilha ter trazido transtornos, a meta de público almejada pelos organizadores do evento foi alcançada.",
+                                               "C) Embora o tempo nublado e chuvoso que marcou o último final de semana do Acampamento Farroupilha tenha trazido transtornos, a meta de público almejada pelos organizadores do evento foi alcançada.",
+                                               "D) Contanto que o tempo nublado e chuvoso que marcou o último final de semana do Acampamento Farroupilha traga transtornos, a meta de público almejada pelos organizadores do evento será alcançada.",
+                                               "E) Na medida em que o tempo nublado e chuvoso que marcou o último final de semana do Acampamento Farroupilha tenha trazido transtornos, a meta de público almejada pelos organizadores do evento foi alcançada."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "fgv-tj-rs-2025-aj-q18",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q18)",
+                          "enunciado":  "O uso correto da crase é exigido pela norma culta da língua portuguesa e indica a fusão da preposição “a” com o artigo definido feminino “a(s)”.\nEntre as frases a seguir, adaptadas do romance O Guarani, de José de Alencar, assinale a que apresenta o uso incorreto do acento indicativo de crase.",
+                          "alternativas":  [
+                                               "A) Envio-lhe a primeira parte do meu manuscrito, que eu e Carlota temos decifrado nos longos serões das nossas noites de inverno, em que escurece aqui às cinco horas.",
+                                               "B) Entretanto, para satisfazê-la, quero aproveitar as minhas horas de trabalho em copiar e remoçar um velho manuscrito que encontrei à vista de todos.",
+                                               "C) Cingiu-se, pois, às pequenas emendas que toleravam o plano da obra e o desalinho de um estilo não castigado.",
+                                               "D) Reunindo-se uns aos outros para defesa comum, em ocasião de perigo vinham sempre abrigar-se na casa de D. Antônio de Mariz, a qual fazia às vezes de um castelo feudal na Idade Média.",
+                                               "E) Um dos bandeiristas, ao ouvir estas palavras, chegou as esporas à cavalgadura, e avançando algumas braças, colocou-se ao lado do moço."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-tj-rs-2025-aj-q19",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q19)",
+                          "enunciado":  "No romance O Mulato, Aluísio Azevedo emprega diversas construções linguísticas que refletem a norma culta da língua portuguesa.\nEntre as suas frases assinale aquela em que ocorre uso indevido ou confusão entre as expressões “ao encontro de” e “de encontro a”.",
+                          "alternativas":  [
+                                               "A) Afinal veio-lhe uma ideia, que lhe deu um sorriso de contentamento, acendeu logo uma das grossas velas de cera, tomou pelas pernas a imagem de São Raimundo e tisnou-lhe a cara e a careca de encontro à chama do pavio.",
+                                               "B) Ana Rosa nunca se lhe afigurou tão bela, tão adorável, tão completa e tão imprescindível, como naquele momento! Chegou a ter ciúmes dela e a censurá-la do íntimo da sua dor, porque a orgulhosa não correra de encontro a ele.",
+                                               "C) Em cima, perto do altar-mor, em lugares privilegiados, sobressaíam chapéus enfeitados de fitas e plumas, leques irrequietos, que se agitavam desordenadamente, com um ruído casquilho de varetas batendo de encontro aos broches e alfinetes de peito.",
+                                               "D) Continuou a olhar atentamente, com o rosto achatado de encontro aos vidros.",
+                                               "E) O cônego, ouvindo-lhe os passos, veio sair ao encontro dele."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
+                      },
+                      {
+                          "id":  "fgv-tj-rs-2025-aj-q21",
+                          "disciplina":  "Português",
+                          "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q21)",
+                          "enunciado":  "As frases a seguir estão separadas por ponto final.\nConsiderando a possibilidade de unir as duas orações por meio de um pronome relativo, assinale a opção em que a construção resultante estaria correta, segundo a norma culta da língua portuguesa.",
+                          "alternativas":  [
+                                               "A) Gostei da obra de Niemeyer. Oscar Niemeyer é um de nossos melhores arquitetos. / Gostei da obra de Niemeyer, de que é um de nossos melhores arquitetos.",
+                                               "B) Estudei alguns anos na França. Na França eu era muito feliz. / Estudei alguns anos na França, em que era muito feliz.",
+                                               "C) Comprei um carro novo nessa empresa. O preço do carro foi baixo. / Comprei um carro novo, cujo preço foi baixo, nessa empresa.",
+                                               "D) Eu conheci esse rapaz durante a viagem. O nome desse rapaz era estranho. / Eu conheci esse rapaz, de cujo nome era estranho, durante a viagem.",
+                                               "E) Gosto muito de bacalhoada. O gosto da bacalhoada é inesquecível. / Gosto muito de bacalhoada que o gosto é inesquecível."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "cebraspe-trf6-2025-aj-q01",
+                          "disciplina":  "Português",
+                          "origem":  "TRF 6ª Região 2024/2025 (Analista Judiciário) — CEBRASPE (Q01)",
+                          "enunciado":  "Texto:\nO Poder Judiciário brasileiro tem em torno de 80 milhões de processos judiciais. Esse número é estarrecedor quando comparado com a população do país, cuja estimativa é de 203 milhões de brasileiros. Sendo assim, para pouco mais de dois brasileiros, há um processo judicial, o que representa uma situação praticamente insustentável sob o aspecto econômico, gerencial e jurídico.\nJá houve redução no tempo e no custo do processo judicial com a implantação do processo eletrônico, mas há muito o que fazer quando se depara com o tempo de resolutividade e os gastos para a manutenção do serviço de prestação jurisdicional: estima-se que, no ano de 2022, tenham sido gastos, só na justiça federal, R$ 12.369.100.765. Em relação ao custo processual, no ano de 2015, por exemplo, cada brasileiro desembolsou R$ 387,00 para manter o Poder Judiciário, o que equivalia a 1,3% do PIB. Se avaliarmos de 2009 a 2015, o crescimento foi de 31%. Em 2020, os gastos foram de R$ 479,16 por habitante.\n(Grégore Moreira de Moura. Um sonho de desjudicialização. In: Revista do TRF da 6ª Região, v. 1, n.º 1, 2023, p. 10-11, com adaptações).\n\nEm relação às ideias e propriedades linguísticas do texto precedente, julgue o item a seguir:\nHaveria prejuízo da correção gramatical do texto caso se inserisse vírgula após “R$ 387,00” (segundo período do segundo parágrafo).",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "cebraspe-trf6-2025-aj-q04",
+                          "disciplina":  "Português",
+                          "origem":  "TRF 6ª Região 2024/2025 (Analista Judiciário) — CEBRASPE (Q04)",
+                          "enunciado":  "Texto:\nO Poder Judiciário brasileiro tem em torno de 80 milhões de processos judiciais. Esse número é estarrecedor quando comparado com a população do país, cuja estimativa é de 203 milhões de brasileiros. Sendo assim, para pouco mais de dois brasileiros, há um processo judicial, o que representa uma situação praticamente insustentável sob o aspecto econômico, gerencial e jurídico.\nJá houve redução no tempo e no custo do processo judicial com a implantação do processo eletrônico, mas há muito o que fazer quando se depara com o tempo de resolutividade e os gastos para a manutenção do serviço de prestação jurisdicional: estima-se que, no ano de 2022, tenham sido gastos, só na justiça federal, R$ 12.369.100.765. Em relação ao custo processual, no ano de 2015, por exemplo, cada brasileiro desembolsou R$ 387,00 para manter o Poder Judiciário, o que equivalia a 1,3% do PIB. Se avaliarmos de 2009 a 2015, o crescimento foi de 31%. Em 2020, os gastos foram de R$ 479,16 por habitante.\n(Grégore Moreira de Moura. Um sonho de desjudicialização. In: Revista do TRF da 6ª Região, v. 1, n.º 1, 2023, p. 10-11, com adaptações).\n\nEm relação às ideias e propriedades linguísticas do texto precedente, julgue o item a seguir:\nCom o emprego do adjetivo “estarrecedor” (segundo período do primeiro parágrafo), o autor do texto expressa uma avaliação negativa em relação à quantidade de processos judiciais em tramitação no Poder Judiciário brasileiro.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: Certo."
+                      },
+                      {
+                          "id":  "cebraspe-trf6-2025-aj-q08",
+                          "disciplina":  "Português",
+                          "origem":  "TRF 6ª Região 2024/2025 (Analista Judiciário) — CEBRASPE (Q08)",
+                          "enunciado":  "Texto:\nUma curiosa característica da historiografia geral, política e social foi a relativamente pequena atenção dada à história da justiça ou, se quisermos ser mais limitados, à história do Poder Judiciário.\nPode-se levantar uma hipótese: a justiça foi percebida como um poder alheio àquilo que se chamou comumente política a partir do século XIX, ou seja, a luta e a disputa para ocupar posições de governo, de mando em geral e de decisão em lugar dos outros.\nUma segunda hipótese: os historiadores não se sentem à vontade com um campo muito específico, como são o direito e o dos juristas. O direito se constitui em esfera especial e profissional à qual se tem acesso apenas por meio de um curso universitário, enquanto a política permite acesso aos lugares de poder por meio de eleições e não exige, pois, nenhum preparo intelectual determinado. Qualquer um do povo pode ser político, mas nem todos podem ser juristas ou juízes profissionais.\n(José Reinaldo de Lima Lopes. História da justiça e do processo no Brasil do século XIX. Curitiba: Juruá, 2017, p. 9-10, com adaptações).\n\nJulgue o item que se segue, relativo ao conteúdo do texto precedente e a aspectos linguísticos a ele pertinentes:\nNo segundo período do terceiro parágrafo, o vocábulo “pois” está empregado com sentido conclusivo.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: Certo."
+                      },
+                      {
+                          "id":  "cebraspe-trf6-2025-aj-q12",
+                          "disciplina":  "Português",
+                          "origem":  "TRF 6ª Região 2024/2025 (Analista Judiciário) — CEBRASPE (Q12)",
+                          "enunciado":  "Texto:\nUma curiosa característica da historiografia geral, política e social foi a relativamente pequena atenção dada à história da justiça ou, se quisermos ser mais limitados, à história do Poder Judiciário.\nPode-se levantar uma hipótese: a justiça foi percebida como um poder alheio àquilo que se chamou comumente política a partir do século XIX, ou seja, a luta e a disputa para ocupar posições de governo, de mando em geral e de decisão em lugar dos outros.\nUma segunda hipótese: os historiadores não se sentem à vontade com um campo muito específico, como são o direito e o dos juristas. O direito se constitui em esfera especial e profissional à qual se tem acesso apenas por meio de um curso universitário, enquanto a política permite acesso aos lugares de poder por meio de eleições e não exige, pois, nenhum preparo intelectual determinado. Qualquer um do povo pode ser político, mas nem todos podem ser juristas ou juízes profissionais.\n(José Reinaldo de Lima Lopes. História da justiça e do processo no Brasil do século XIX. Curitiba: Juruá, 2017, p. 9-10, com adaptações).\n\nJulgue o item que se segue, relativo ao conteúdo do texto precedente e a aspectos linguísticos a ele pertinentes:\nA supressão do acento indicativo de crase empregado no vocábulo “à”, em “à qual” (segundo período do terceiro parágrafo), manteria a correção gramatical do texto.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: Errado."
+                      },
+                      {
+                          "id":  "cebraspe-trf6-2025-aj-q13",
+                          "disciplina":  "Português",
+                          "origem":  "TRF 6ª Região 2024/2025 (Analista Judiciário) — CEBRASPE (Q13)",
+                          "enunciado":  "Texto:\nUma curiosa característica da historiografia geral, política e social foi a relativamente pequena atenção dada à história da justiça ou, se quisermos ser mais limitados, à história do Poder Judiciário.\nPode-se levantar uma hipótese: a justiça foi percebida como um poder alheio àquilo que se chamou comumente política a partir do século XIX, ou seja, a luta e a disputa para ocupar posições de governo, de mando em geral e de decisão em lugar dos outros.\nUma segunda hipótese: os historiadores não se sentem à vontade com um campo muito específico, como são o direito e o dos juristas. O direito se constitui em esfera especial e profissional à qual se tem acesso apenas por meio de um curso universitário, enquanto a política permite acesso aos lugares de poder por meio de eleições e não exige, pois, nenhum preparo intelectual determinado. Qualquer um do povo pode ser político, mas nem todos podem ser juristas ou juízes profissionais.\n(José Reinaldo de Lima Lopes. História da justiça e do processo no Brasil do século XIX. Curitiba: Juruá, 2017, p. 9-10, com adaptações).\n\nJulgue o item que se segue, relativo ao conteúdo do texto precedente e a aspectos linguísticos a ele pertinentes:\nO termo “àquilo” (segundo parágrafo) e o segmento “aos lugares de poder” (segundo período do terceiro parágrafo) complementam, respectivamente, o sentido de um adjetivo e de um substantivo, por isso desempenham, nas orações em que se inserem, a função sintática de complemento nominal.",
+                          "alternativas":  [
+                                               "Certo",
+                                               "Errado"
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: Certo."
                       }
                   ],
     "rlm":  [
@@ -11943,6 +12078,126 @@
                                      ],
                     "correta":  0,
                     "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg1-q46",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q46)",
+                    "enunciado":  "Considerando a proposição P: “Não prometo que você voltará, e, se voltar, não será o mesmo.”, julgue o item seguinte, em relação a aspectos da lógica sentencial dessa proposição:\nSe os valores lógicos das proposições “você voltará” e “você será o mesmo” forem verdade para ambas, então, nesse caso, a proposição P será falsa independentemente do valor lógico de qualquer outra proposição simples constituinte de P.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg1-q47",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q47)",
+                    "enunciado":  "Considerando a proposição P: “Não prometo que você voltará, e, se voltar, não será o mesmo.”, julgue o item seguinte, em relação a aspectos da lógica sentencial dessa proposição:\nA tabela-verdade referente à proposição P possui mais de 15 linhas.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg1-q48",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q48)",
+                    "enunciado":  "Considerando a proposição P: “Não prometo que você voltará, e, se voltar, não será o mesmo.”, julgue o item seguinte, em relação a aspectos da lógica sentencial dessa proposição:\nA proposição P é equivalente a “Não prometo que você voltará, e, se você for o mesmo, não voltará.”.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg1-q49",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q49)",
+                    "enunciado":  "Em pesquisa realizada com 300 jovens de idade entre 15 e 29 anos, verificou-se que o número dos que estudam e trabalham é igual ao dos que não estudam e não trabalham; também, que o número dos que estudam é igual ao dos que trabalham.\n\nConsiderando essas informações, julgue o item subsecutivo:\nAs informações apresentadas permitem inferir que o número dos jovens com idades entre 15 e 29 anos que estudam ou trabalham é maior que o dos que não estudam nem trabalham.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg1-q50",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q50)",
+                    "enunciado":  "Em pesquisa realizada com 300 jovens de idade entre 15 e 29 anos, verificou-se que o número dos que estudam e trabalham é igual ao dos que não estudam e não trabalham; também, que o número dos que estudam é igual ao dos que trabalham.\n\nConsiderando essas informações, julgue o item subsecutivo:\nSelecionando-se ao acaso um dos jovens que participaram da pesquisa, a probabilidade de ele estudar é de 50%.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg2-q47",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 5) — CEBRASPE (Q47)",
+                    "enunciado":  "Considerando a proposição P: “Não prometo que você voltará, e, se voltar, não será o mesmo.”, julgue o item seguinte, em relação a aspectos da lógica sentencial dessa proposição:\nA negação da proposição “Não prometo que você voltará” pode ser expressa por “Prometo que você não voltará”.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg8-q47",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 22) — CEBRASPE (Q47)",
+                    "enunciado":  "Considerando a proposição P: “Se o bem é bom, bonito e barato, eu gosto.”, julgue o item que se segue, relativo a aspectos da lógica sentencial dessa proposição:\nA proposição P é equivalente à proposição “Se eu gosto, o bem é bom, bonito e barato.”.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-anm-2025-cg8-q48",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 22) — CEBRASPE (Q48)",
+                    "enunciado":  "Considerando a proposição P: “Se o bem é bom, bonito e barato, eu gosto.”, julgue o item que se segue, relativo a aspectos da lógica sentencial dessa proposição:\nA tabela-verdade da proposição P possui mais de 15 linhas.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "cebraspe-trf6-2025-aj-q24",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRF 6ª Região 2024/2025 (Analista Judiciário) — CEBRASPE (Q24)",
+                    "enunciado":  "Considerando as características do raciocínio analítico e a estrutura da argumentação, julgue o item que se segue:\nSe a proposição “Maria é uma tenista brasileira.” for verdadeira, então a proposição “Maria é uma tenista.” necessariamente será verdadeira.",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: Certo."
+                },
+                {
+                    "id":  "cebraspe-trf6-2025-aj-q25",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRF 6ª Região 2024/2025 (Analista Judiciário) — CEBRASPE (Q25)",
+                    "enunciado":  "Considerando as características do raciocínio analítico e a estrutura da argumentação, julgue o item que se segue:\nO argumento a seguir é válido, apesar de fraco.\n“Todos os funcionários do nosso setor vão vir de branco na última semana do mês de junho. João não é funcionário do nosso setor. Logo, João não vai vir de branco na última semana do mês de junho.”",
+                    "alternativas":  [
+                                         "Certo",
+                                         "Errado"
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: Errado."
                 }
             ],
     "informatica":  [
@@ -12837,6 +13092,132 @@
                             "disciplina":  "Informática",
                             "origem":  "INSS 2022 (Técnico do Seguro Social) — CEBRASPE (Q45)",
                             "enunciado":  "Julgue o próximo item, acerca de Windows 10 e segurança da informação.\n\nO recurso BitLocker, ferramenta de criptografia presente no Windows 10, possibilita que o usuário proteja a privacidade de seus dados.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "fgv-tj-rs-2025-aj-q35",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q35)",
+                            "enunciado":  "O Excel 365 oferece um amplo conjunto de novas funções, entre elas, a XLOOKUP.\nCom base nessa informação, analise as afirmativas a seguir e assinale (V) para a verdadeira e (F) para a falsa, de acordo com o funcionamento dessa função.\n( ) A função XLOOKUP pesquisa um intervalo ou uma matriz e retorna o item relativo à primeira correspondência encontrada. Se não houver correspondência, pode retornar à correspondência mais próxima.\n( ) A sintaxe de utilização requer cinco argumentos, sendo representada com =XLOOKUP (valor_de_pesquisa, matriz_de_pesquisa, se_não_encontrado, modo_de_correspondência, modo_de_pesquisa).\n( ) Apenas os argumentos “valor_de_pesquisa”, “matriz_de_pesquisa” e “modo_de_pesquisa” são obrigatórios; os demais são opcionais.\n\nAs afirmativas são, respectivamente,",
+                            "alternativas":  [
+                                                 "A) F – V – V.",
+                                                 "B) F – F – V.",
+                                                 "C) V – F – F.",
+                                                 "D) V – F – V.",
+                                                 "E) V – V – F."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-tj-rs-2025-aj-q38",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-RS 2025 (Analista do Poder Judiciário - Área Judiciária) — FGV (Q38)",
+                            "enunciado":  "Os analistas do TJ-RS precisam modernizar o sistema de peticionamento eletrônico. Após uma avaliação criteriosa das ferramentas de automação de tarefas e produtividade disponíveis no mercado, optaram pelo uso do Microsoft Planner, que permite planejar, gerenciar e acompanhar a execução de tarefas.\nCom base nessa ferramenta, as tarefas são organizadas em painéis do tipo",
+                            "alternativas":  [
+                                                 "A) PDCA.",
+                                                 "B) Scrum.",
+                                                 "C) Kanban.",
+                                                 "D) Six Sigma.",
+                                                 "E) Scrumban."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg1-q26",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q26)",
+                            "enunciado":  "Julgue o item a seguir, referente ao Microsoft Office 365, a redes de computadores, à segurança da informação e à inteligência artificial:\nAprendizado de máquina (machine learning) é o processo de treinar um modelo para identificar padrões e fazer previsões ou gerar novos conteúdos com base nas informações processadas.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg1-q27",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q27)",
+                            "enunciado":  "Julgue o item a seguir, referente ao Microsoft Office 365, a redes de computadores, à segurança da informação e à inteligência artificial:\nNo ambiente Microsoft Office 365, por padrão, ao tentar inserir conteúdo da Internet no PowerPoint, é necessário acessar Arquivo \u003e Conta \u003e Privacidade da Conta e marcar a opção Inserir imagens premium.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg1-q29",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q29)",
+                            "enunciado":  "Julgue o item a seguir, referente ao Microsoft Office 365, a redes de computadores, à segurança da informação e à inteligência artificial:\nSpyware é um golpe em que criminosos se passam por organizações confiáveis para obter informações sensíveis, como senhas e dados bancários, por meio de e-mails ou sites falsos.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg1-q30",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 1 a 4, 6 a 10 e 12) — CEBRASPE (Q30)",
+                            "enunciado":  "Julgue o item a seguir, referente ao Microsoft Office 365, a redes de computadores, à segurança da informação e à inteligência artificial:\nAo utilizar o OneDrive, os arquivos são armazenados em nuvem, o que permite acesso remoto e sincronização entre dispositivos, como computadores, tablets e celulares.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg2-q21",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 5) — CEBRASPE (Q21)",
+                            "enunciado":  "Julgue o item a seguir, referente ao Microsoft Office 365, a redes de computadores, à segurança da informação e à inteligência artificial:\nNo Word do ambiente Microsoft Office 365, texto separado por tabulações pode ser convertido em tabela, para isso, basta selecionar o texto e clicar na opção Tabela, encontrada na guia Inserir.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg8-q22",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 22) — CEBRASPE (Q22)",
+                            "enunciado":  "Julgue o item a seguir, referente a sistema operacional, edição de planilhas, organização e segurança da informação, redes de computadores e inteligência artificial:\nA Pesquisa Google permite filtrar resultados restritos a adultos ativando o SafeSearch; essa configuração substitui o controle da família no sistema operacional e no software antivírus.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: Errado."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg8-q23",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 22) — CEBRASPE (Q23)",
+                            "enunciado":  "Julgue o item a seguir, referente a sistema operacional, edição de planilhas, organização e segurança da informação, redes de computadores e inteligência artificial:\nO sistema operacional Windows 10 oferece interface gráfica intuitiva, suporte multitarefa aprimorado e integração com serviços na nuvem, como o OneDrive, a fim de aumentar a produtividade e a conectividade.",
+                            "alternativas":  [
+                                                 "Certo",
+                                                 "Errado"
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "cebraspe-anm-2025-cg8-q24",
+                            "disciplina":  "Informática",
+                            "origem":  "ANM 2024/2025 (Conhecimentos Gerais - Cargo 22) — CEBRASPE (Q24)",
+                            "enunciado":  "Julgue o item a seguir, referente a sistema operacional, edição de planilhas, organização e segurança da informação, redes de computadores e inteligência artificial:\nAo usar um aplicativo de e-mail configurado no Windows 10, é possível compartilhar documentos selecionando o arquivo correspondente e clicando Compartilhar \u003e E-mail, o que abre uma nova mensagem com o arquivo já anexado.",
                             "alternativas":  [
                                                  "Certo",
                                                  "Errado"
