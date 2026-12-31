@@ -275,6 +275,38 @@
     .strike-btn { margin-left: auto; background: transparent; border: none; color: var(--text-muted); font-size: 0.78rem; cursor: pointer; padding: 2px 6px; }
     .explanation-box { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--teal-soft); font-size: 0.88rem; line-height: 1.5; display: none; }
     .explanation-box.show { display: block; }
+    .explanation-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1px solid rgba(44, 117, 108, 0.18);
+    }
+    .explanation-timer-hint {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+    .q-next-btn {
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      border-radius: 999px;
+    }
+    .question-box {
+      transition: opacity 0.28s ease, transform 0.28s ease, max-height 0.3s ease, margin 0.3s ease, padding 0.3s ease;
+    }
+    .question-box.question-box-exit {
+      opacity: 0;
+      transform: translateY(-8px) scale(0.985);
+      pointer-events: none;
+    }
+    .option-item.disabled {
+      pointer-events: none;
+      cursor: default;
+    }
 
     .questions-empty-state {
       background: var(--surface-solid);
@@ -328,6 +360,22 @@
 
     .item-card { background: var(--surface-solid); border: 1px solid var(--surface-border); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
     .item-card.read-done { border-left: 5px solid var(--success); background: rgba(45, 138, 104, 0.06); }
+    .sumula-round-bar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 14px; margin-bottom: 14px; border-radius: 12px;
+      background: var(--surface-solid); border: 1px solid var(--surface-border);
+    }
+    .sumula-counter-pill {
+      font-size: 0.84rem; font-weight: 800; color: var(--coffee);
+    }
+    .item-card.sumula-read {
+      border-left: 5px solid var(--success);
+      background: rgba(45, 138, 104, 0.06);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+    .item-card.sumula-read p {
+      opacity: 0.78;
+    }
 
     /* Roteiro 6 Meses Interativo */
     .roadmap-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px; }
@@ -599,16 +647,11 @@
     <section id="procuradorias" class="tab-panel">
       <div class="card">
         <h2>Procuradorias Municipais e Estaduais (PGM / PGE)</h2>
-        <div class="notice-box">
-          <strong>Compromisso Antidelírio:</strong> Nenhuma questão é inventada fingindo ser de banca real. Todos os itens pré-carregados abaixo são baseados em <strong>texto literal de lei seca consolidada e súmulas reais</strong> (STF/STJ/TST), e você pode importar provas reais em JSON a qualquer momento.
-        </div>
 
         <div class="subtabs">
           <button class="subtab-btn active" onclick="openSubTab('procuradorias', 'proc-questoes', this)">Questões Objetivas</button>
           <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-leiseca', this)">Lei Seca (Check Renovável)</button>
           <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-sumulas', this)">Súmulas &amp; Decisões</button>
-          <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-doutrina', this)">Doutrina &amp; Temas Quentes</button>
-          <button class="subtab-btn" onclick="openSubTab('procuradorias', 'proc-banco', this)">Importar Questões</button>
         </div>
 
         <div id="proc-questoes" class="subpanel active">
@@ -660,30 +703,12 @@
         </div>
 
         <div id="proc-sumulas" class="subpanel">
-          <p class="subtitle">Súmulas literais STF, STJ e TST para revisão contínua. Adicione novos informativos abaixo quando desejar.</p>
-          <div class="grid-2" style="margin-bottom: 14px;">
-            <input type="text" id="sumTribunal" placeholder="Tribunal (ex.: STF, STJ, TST)" />
-            <input type="text" id="sumRef" placeholder="Número / Referência (ex.: Súmula Vinculante 13)" />
+          <p class="subtitle">Súmulas literais STF, STJ e TST para revisão contínua. Marque cada súmula como lida nesta rodada para acompanhar seu progresso.</p>
+          <div class="sumula-round-bar" id="sumulasRoundBar">
+            <span class="sumula-counter-pill" id="sumulasRoundCounter">0 / 0 lidas</span>
+            <button class="icon-btn coffee" type="button" onclick="resetSumulasRound()">🔄 Nova rodada</button>
           </div>
-          <textarea id="sumTexto" placeholder="Texto literal da súmula ou entendimento consolidado..."></textarea>
-          <button class="btn btn-primary" onclick="addSumula()">+ Salvar Súmula / Entendimento</button>
-          <div id="sumulasList" style="margin-top: 16px;"></div>
-        </div>
-
-        <div id="proc-doutrina" class="subpanel">
-          <div class="grid-2">
-            <div class="item-card"><span class="tag">Constitucional</span><h3>Tópicos mais recorrentes</h3><p>Controle de constitucionalidade (ADI, ADC, ADPF), repartição de competências municipais e estaduais, Fazenda Pública em juízo e ordem tributária/orçamentária.</p></div>
-            <div class="item-card"><span class="tag blue">Administrativo</span><h3>Tópicos mais recorrentes</h3><p>Licitações e Contratos (Lei nº 14.133/2021), improbidade administrativa (Lei nº 14.230/2021), responsabilidade civil do Estado e intervenção na propriedade.</p></div>
-            <div class="item-card"><span class="tag coffee">Processo Civil</span><h3>Tópicos mais recorrentes</h3><p>Prerrogativas da Fazenda Pública (prazos em dobro, remessa necessária), tutelas provisórias, execução fiscal e sistema de precedentes (IRDR/IAC).</p></div>
-            <div class="item-card"><span class="tag">Trabalho &amp; Proc. Trabalho</span><h3>Tópicos mais recorrentes</h3><p>Responsabilidade subsidiária da Administração Pública (terceirização), prescrição trabalhista, recursos trabalhistas e execução contra a Fazenda Pública.</p></div>
-            <div class="item-card"><span class="tag blue">Civil &amp; Ambiental</span><h3>Tópicos mais recorrentes</h3><p>Bens públicos, prescrição e decadência contra a Fazenda, responsabilidade civil ambiental objetiva (risco integral) e competência em matéria ambiental.</p></div>
-          </div>
-        </div>
-
-        <div id="proc-banco" class="subpanel">
-          <p class="subtitle">Cole aqui um array JSON de questões reais (ex.: extraídas de provas ou PDFs) para adicionar ao seu banco sem risco de invenção.</p>
-          <textarea id="importJsonArea" placeholder='[{"disciplina":"Constitucional","enunciado":"...","alternativas":["A) ...","B) ...","C) ...","D) ..."],"correta":0,"explicacao":"..."}]'></textarea>
-          <button class="btn btn-primary" onclick="importCustomQuestions()">+ Adicionar ao Banco</button>
+          <div id="sumulasList"></div>
         </div>
       </div>
     </section>
@@ -795,14 +820,6 @@
         <h3 style="margin-top: 22px;">📖 Reading — Textos Curtos do Seu Interesse</h3>
 
         <div id="readingCardsContainer"></div>
-
-        <div class="item-card" style="margin-top: 14px;">
-          <span class="tag coffee">Seus Trechos Pessoais (Tolkien, Elisabeth Elliot, etc.)</span>
-          <h3>Adicionar trecho para Reading + Listening</h3>
-          <input type="text" id="customReadTitle" placeholder="Título / Livro (ex.: Tolkien — The Fellowship of the Ring, Cap. 1)" />
-          <textarea id="customReadText" placeholder="Cole aqui 1 a 3 parágrafos em inglês do livro que você está lendo..."></textarea>
-          <button class="btn btn-primary" onclick="addCustomReading()">+ Salvar na Minha Estante de Reading</button>
-        </div>
       </div>
     </section>
 
@@ -968,7 +985,19 @@
                   roadmapCompletedMonths: cleanRemote.roadmapCompletedMonths || {}
                 };
                 localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-                renderUI();
+                if (pendingRemovalTimers.size === 0) {
+                  renderUI();
+                } else {
+                  updateKPIs();
+                  updateProcChart();
+                  renderMascot();
+                  renderRoadmap();
+                  renderLeiSeca();
+                  renderSumulas();
+                  renderReadings();
+                  renderEngHistory();
+                  renderPlaylist();
+                }
                 isApplyingRemoteState = false;
               }
             } else {
@@ -1223,19 +1252,29 @@
     function speakEnglishText(text, rate) {
       if (!text || !("speechSynthesis" in window)) return alert("Navegador sem suporte a voz.");
       const targetRate = Math.max(0.1, Math.min(2.0, Number(rate) || 1.0));
-      window.speechSynthesis.cancel();
+      const synth = window.speechSynthesis;
+      try {
+        synth.cancel();
+        if (synth.paused) synth.resume();
+      } catch (e) {}
       setTimeout(() => {
         const u = new SpeechSynthesisUtterance(text);
         u.lang = "en-US";
-        const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+        u.pitch = 1.0;
+        const voices = synth.getVoices ? synth.getVoices() : [];
         const preferredVoice =
           voices.find((v) => v.lang === "en-US" && v.localService) ||
           voices.find((v) => v.lang === "en-US") ||
           voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("en"));
         if (preferredVoice) u.voice = preferredVoice;
+        // Reaplica rate e lang após selecionar a voz (alguns navegadores resetam o rate ao trocar voice)
+        u.lang = "en-US";
         u.rate = targetRate;
-        window.speechSynthesis.speak(u);
-      }, 40);
+        try {
+          if (synth.paused) synth.resume();
+        } catch (e) {}
+        synth.speak(u);
+      }, 60);
     }
     function getAllReadings() { return mergeUniqueById(defaultReadings, state.customReadings); }
     function formatReadingCategory(cat) {
@@ -1312,20 +1351,32 @@
         setTimeout(() => el.classList.remove("reading-focus-flash"), 1400);
       }
     }
-    function addCustomReading() {
-      const titulo = document.getElementById("customReadTitle").value.trim();
-      const texto = document.getElementById("customReadText").value.trim();
-      if (!titulo || !texto) return alert("Preencha o título e o trecho.");
-      state.customReadings.unshift({ id: "read-custom-" + Date.now(), categoria: "Meu Trecho", titulo, texto });
-      document.getElementById("customReadTitle").value = ""; document.getElementById("customReadText").value = "";
-      saveState(); renderReadings();
-    }
-
     // ==================== QUESTÕES ====================
     const QUESTIONS_HISTORY_KEY = "questoes_historico_respostas";
     const QUESTION_COOLDOWN_MS = 30 * 24 * 60 * 60 * 1000;
+    const QUESTION_AUTO_DISMISS_MS = 2000;
     const manualReviewUnlocked = new Set();
     const recentlyAnsweredThisView = new Set();
+    const dismissedInReviewByScope = new Map();
+    const pendingRemovalTimers = new Map();
+    const questionScopeMeta = new Map();
+
+    function getDismissedSet(scopeKey) {
+      if (!dismissedInReviewByScope.has(scopeKey)) {
+        dismissedInReviewByScope.set(scopeKey, new Set());
+      }
+      return dismissedInReviewByScope.get(scopeKey);
+    }
+
+    function clearPendingTimersForContainer(containerId) {
+      pendingRemovalTimers.forEach((info, qId) => {
+        if (!containerId || info.containerId === containerId) {
+          clearTimeout(info.timerId);
+          pendingRemovalTimers.delete(qId);
+          recentlyAnsweredThisView.delete(qId);
+        }
+      });
+    }
 
     function loadQuestionsHistory() {
       try {
@@ -1353,14 +1404,18 @@
       return 0;
     }
 
-    function recordQuestionTimestamp(qId) {
+    function recordQuestionTimestamp(qId, ts) {
+      const stamp = typeof ts === "number" && Number.isFinite(ts) ? ts : Date.now();
       const history = loadQuestionsHistory();
-      history[qId] = Date.now();
+      history[qId] = stamp;
       saveQuestionsHistory(history);
+      return stamp;
     }
 
     function isQuestionInCooldown(qId, historyMap, now) {
-      const ts = getQuestionAnsweredAt(historyMap[qId]);
+      const localTs = getQuestionAnsweredAt(historyMap[qId]);
+      const stateTs = getQuestionAnsweredAt(state.answered && state.answered[qId]);
+      const ts = Math.max(localTs, stateTs);
       if (!ts) return false;
       return (now - ts) < QUESTION_COOLDOWN_MS;
     }
@@ -1405,13 +1460,17 @@
 
     function unlockReviewMode(scopeKey) {
       manualReviewUnlocked.add(scopeKey);
-      recentlyAnsweredThisView.clear();
+      dismissedInReviewByScope.delete(scopeKey);
+      const meta = questionScopeMeta.get(scopeKey);
+      if (meta) clearPendingTimersForContainer(meta.containerId);
       renderQuestionsByScope(scopeKey);
     }
 
     function lockReviewMode(scopeKey) {
       manualReviewUnlocked.delete(scopeKey);
-      recentlyAnsweredThisView.clear();
+      dismissedInReviewByScope.delete(scopeKey);
+      const meta = questionScopeMeta.get(scopeKey);
+      if (meta) clearPendingTimersForContainer(meta.containerId);
       renderQuestionsByScope(scopeKey);
     }
 
@@ -1424,11 +1483,38 @@
     }
 
     function onProcFilterChange() {
-      recentlyAnsweredThisView.clear();
+      clearPendingTimersForContainer("procQuestionsList");
       renderProcQuestions();
     }
 
     function getAllProcQuestions() { return mergeUniqueById(baseQuestions, state.customQuestions); }
+
+    function buildEmptyQuestionsHtml(scopeKey) {
+      const safeScope = String(scopeKey).replace(/'/g, "\\'");
+      return `<div class="questions-empty-state"><p>Você já respondeu todas as questões disponíveis aqui nos últimos 30 dias!</p><button type="button" class="questions-review-link" onclick="unlockReviewMode('${safeScope}')">Liberar para revisão</button></div>`;
+    }
+
+    function updateQuestionsStatusBar(containerId, scopeKey) {
+      const c = document.getElementById(containerId);
+      if (!c) return;
+      const meta = questionScopeMeta.get(scopeKey);
+      const remainingBoxes = c.querySelectorAll(".question-box").length;
+      if (remainingBoxes === 0) {
+        c.innerHTML = buildEmptyQuestionsHtml(scopeKey);
+        return;
+      }
+      const statusBar = c.querySelector(".questions-status-bar");
+      if (!statusBar) return;
+      const isReviewBypass = manualReviewUnlocked.has(scopeKey);
+      const safeScope = String(scopeKey).replace(/'/g, "\\'");
+      if (isReviewBypass) {
+        statusBar.innerHTML = `<span>Modo revisão manual (${remainingBoxes} ${remainingBoxes === 1 ? "questão restante" : "questões restantes"})</span><button type="button" class="questions-review-link" onclick="lockReviewMode('${safeScope}')">Voltar à pausa de 30 dias</button>`;
+      } else {
+        const total = meta ? meta.totalCount : remainingBoxes;
+        const pausedCount = Math.max(0, total - remainingBoxes);
+        statusBar.innerHTML = `<span>${remainingBoxes} ${remainingBoxes === 1 ? "questão disponível" : "questões disponíveis"}${pausedCount > 0 ? ` • ${pausedCount} em pausa (30 dias)` : ""}</span>`;
+      }
+    }
 
     function renderQuestionList(containerId, list, options) {
       const c = document.getElementById(containerId);
@@ -1438,6 +1524,9 @@
       const useInterleave = Boolean(opts.interleave);
       const baseList = Array.isArray(list) ? list : [];
 
+      questionScopeMeta.set(scopeKey, { containerId, totalCount: baseList.length });
+      clearPendingTimersForContainer(containerId);
+
       if (!baseList.length) {
         c.innerHTML = `<div class="questions-empty-state"><p style="margin-bottom:0;">Nenhuma questão disponível neste filtro ainda.</p></div>`;
         return;
@@ -1446,34 +1535,36 @@
       const history = loadQuestionsHistory();
       const now = Date.now();
       const isReviewBypass = manualReviewUnlocked.has(scopeKey);
+      const dismissedSet = isReviewBypass ? getDismissedSet(scopeKey) : null;
 
       let pausedCount = 0;
       const eligible = [];
       baseList.forEach((q) => {
         const inCooldown = isQuestionInCooldown(q.id, history, now);
         if (inCooldown) pausedCount++;
-        if (isReviewBypass || !inCooldown || recentlyAnsweredThisView.has(q.id)) {
+        if (isReviewBypass) {
+          if (!dismissedSet.has(q.id)) eligible.push(q);
+        } else if (!inCooldown) {
           eligible.push(q);
         }
       });
 
-      const safeScope = String(scopeKey).replace(/'/g, "\\'");
-
       if (!eligible.length) {
-        c.innerHTML = `<div class="questions-empty-state"><p>Você já respondeu todas as questões disponíveis aqui nos últimos 30 dias!</p><button type="button" class="questions-review-link" onclick="unlockReviewMode('${safeScope}')">Liberar para revisão</button></div>`;
+        c.innerHTML = buildEmptyQuestionsHtml(scopeKey);
         return;
       }
 
       const ordered = useInterleave ? interleaveByDisciplina(eligible) : shuffleFisherYates(eligible);
+      const safeScope = String(scopeKey).replace(/'/g, "\\'");
+      const safeContainer = String(containerId).replace(/'/g, "\\'");
 
       const statusBarHtml = isReviewBypass
-        ? `<div class="questions-status-bar"><span>Modo revisão manual (${ordered.length} questões)</span><button type="button" class="questions-review-link" onclick="lockReviewMode('${safeScope}')">Voltar à pausa de 30 dias</button></div>`
+        ? `<div class="questions-status-bar"><span>Modo revisão manual (${ordered.length} ${ordered.length === 1 ? "questão" : "questões"})</span><button type="button" class="questions-review-link" onclick="lockReviewMode('${safeScope}')">Voltar à pausa de 30 dias</button></div>`
         : `<div class="questions-status-bar"><span>${ordered.length} ${ordered.length === 1 ? "questão disponível" : "questões disponíveis"}${pausedCount > 0 ? ` • ${pausedCount} em pausa (30 dias)` : ""}</span></div>`;
 
       const cardsHtml = ordered.map((q) => {
-        const showAnswered = recentlyAnsweredThisView.has(q.id) ? state.answered[q.id] : null;
         const safeId = String(q.id).replace(/'/g, "\\'");
-        return `<div class="question-box" id="box-${q.id}"><div class="q-meta"><span class="tag">${q.disciplina}</span><span class="tag blue">${q.origem || "Importada"}</span></div><p style="font-weight:700; margin-bottom:10px; line-height:1.45;">${q.enunciado}</p><div>${q.alternativas.map((alt, i) => { let cls = "option-item"; if (showAnswered) { if (i === q.correta) cls += " correct"; else if (i === showAnswered.selected && !showAnswered.correct) cls += " wrong"; } return `<div class="${cls}" onclick="answerQuestion('${safeId}', ${i}, ${q.correta})"><span>${alt}</span><button class="strike-btn" onclick="event.stopPropagation(); this.parentElement.classList.toggle('struck')">✂</button></div>`; }).join("")}</div><div class="explanation-box ${showAnswered ? "show" : ""}"><strong>${showAnswered ? (showAnswered.correct ? "✅ Resposta Correta!" : "❌ Resposta Incorreta.") : ""}</strong><p style="margin-top:4px;">${q.explicacao}</p></div></div>`;
+        return `<div class="question-box" id="box-${q.id}" data-qid="${q.id}"><div class="q-meta"><span class="tag">${q.disciplina}</span><span class="tag blue">${q.origem || "Importada"}</span></div><p style="font-weight:700; margin-bottom:10px; line-height:1.45;">${q.enunciado}</p><div>${q.alternativas.map((alt, i) => `<div class="option-item" onclick="answerQuestion('${safeId}', ${i}, ${q.correta}, '${safeScope}', '${safeContainer}')"><span>${alt}</span><button class="strike-btn" onclick="event.stopPropagation(); this.parentElement.classList.toggle('struck')">✂</button></div>`).join("")}</div><div class="explanation-box"><strong></strong><p style="margin-top:4px;">${q.explicacao}</p><div class="explanation-actions"><span class="explanation-timer-hint">Removendo automaticamente em 2s...</span><button type="button" class="btn btn-primary q-next-btn" onclick="dismissAnsweredQuestion('${safeId}', '${safeScope}', '${safeContainer}')">Próxima / Concluir</button></div></div></div>`;
       }).join("");
 
       c.innerHTML = statusBarHtml + cardsHtml;
@@ -1483,8 +1574,10 @@
       const box = document.getElementById(`box-${qId}`);
       if (!box) return;
       const isRight = selected === correct;
+      box.dataset.answered = "1";
       box.querySelectorAll(".option-item").forEach((optEl, i) => {
         optEl.classList.remove("correct", "wrong");
+        optEl.classList.add("disabled");
         if (i === correct) optEl.classList.add("correct");
         else if (i === selected && !isRight) optEl.classList.add("wrong");
       });
@@ -1498,13 +1591,60 @@
       }
     }
 
-    function answerQuestion(qId, selected, correct) {
-      recordQuestionTimestamp(qId);
-      state.answered[qId] = { selected, correct: selected === correct };
+    function dismissAnsweredQuestion(qId, scopeKey, containerId) {
+      const pending = pendingRemovalTimers.get(qId);
+      if (pending) {
+        clearTimeout(pending.timerId);
+        pendingRemovalTimers.delete(qId);
+      }
+      recentlyAnsweredThisView.delete(qId);
+
+      const resolvedContainerId = containerId || (questionScopeMeta.get(scopeKey)?.containerId) || "";
+      if (manualReviewUnlocked.has(scopeKey)) {
+        getDismissedSet(scopeKey).add(qId);
+      }
+
+      const box = document.getElementById(`box-${qId}`);
+      if (box && !box.dataset.removing) {
+        box.dataset.removing = "1";
+        box.classList.add("question-box-exit");
+        setTimeout(() => {
+          const parentContainer = box.parentElement;
+          if (!parentContainer) return;
+          box.remove();
+          if (parentContainer.id) updateQuestionsStatusBar(parentContainer.id, scopeKey);
+        }, 280);
+      } else if (resolvedContainerId && !box) {
+        updateQuestionsStatusBar(resolvedContainerId, scopeKey);
+      }
+    }
+
+    function answerQuestion(qId, selected, correct, scopeKey, containerId) {
+      const box = document.getElementById(`box-${qId}`);
+      if (box && box.dataset.answered === "1") return;
+
+      const resolvedContainerId = containerId || (box && box.parentElement ? box.parentElement.id : "");
+      const resolvedScopeKey = scopeKey || (
+        resolvedContainerId === "ptQuestionsList" ? "pt" :
+        resolvedContainerId === "infoQuestionsList" ? "info" :
+        resolvedContainerId === "rlmQuestionsList" ? "rlm" :
+        `proc:${document.getElementById("procFilter")?.value || "Todas"}`
+      );
+
+      const ts = recordQuestionTimestamp(qId);
+      state.answered[qId] = { selected, correct: selected === correct, timestamp: ts };
       recentlyAnsweredThisView.add(qId);
       saveState();
       updateQuestionBoxUI(qId, selected, correct);
       updateProcChart();
+
+      if (pendingRemovalTimers.has(qId)) {
+        clearTimeout(pendingRemovalTimers.get(qId).timerId);
+      }
+      const timerId = setTimeout(() => {
+        dismissAnsweredQuestion(qId, resolvedScopeKey, resolvedContainerId);
+      }, QUESTION_AUTO_DISMISS_MS);
+      pendingRemovalTimers.set(qId, { timerId, containerId: resolvedContainerId, scopeKey: resolvedScopeKey });
     }
 
     function renderProcQuestions() {
@@ -1522,14 +1662,6 @@
       renderQuestionList("ptQuestionsList", ptQuestions, { scopeKey: "pt" });
       renderQuestionList("infoQuestionsList", infoQuestions, { scopeKey: "info" });
       renderQuestionList("rlmQuestionsList", rlmQuestions, { scopeKey: "rlm" });
-    }
-    function importCustomQuestions() {
-      try {
-        const parsed = JSON.parse(document.getElementById("importJsonArea").value);
-        if (!Array.isArray(parsed)) throw new Error("O JSON precisa ser uma lista [...].");
-        parsed.forEach((q, idx) => state.customQuestions.push({ id: "custom-" + Date.now() + "-" + idx, disciplina: q.disciplina || "Constitucional", origem: q.origem || "Questão Importada", enunciado: q.enunciado, alternativas: q.alternativas, correta: Number(q.correta), explicacao: q.explicacao || "Sem comentário." }));
-        document.getElementById("importJsonArea").value = ""; saveState(); renderProcQuestions(); alert("Questões importadas!");
-      } catch (err) { alert("Erro: " + err.message); }
     }
 
     // ==================== GRÁFICO & KPIs ====================
@@ -1552,19 +1684,70 @@
       document.getElementById("kpiXP").textContent = (hits * 15 + (total - hits) * 5 + leiReads * 10 + mastered * 5) + " XP";
     }
 
-    // ==================== SÚMULAS ====================
+    // ==================== SÚMULAS (LIDAS POR RODADA) ====================
+    const SUMULAS_LIDAS_KEY = "sumulas_lidas_rodada";
+    function loadSumulasLidasRodada() {
+      try {
+        const raw = localStorage.getItem(SUMULAS_LIDAS_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+      } catch (e) {
+        return {};
+      }
+    }
+    function saveSumulasLidasRodada(map) {
+      try { localStorage.setItem(SUMULAS_LIDAS_KEY, JSON.stringify(map || {})); } catch (e) {}
+    }
+    function getSumulaKey(s) {
+      return (s && s.id) ? String(s.id) : sumulaFallbackKey(s);
+    }
+    function updateSumulasCounter(list, lidos) {
+      const counter = document.getElementById("sumulasRoundCounter");
+      if (!counter) return;
+      const all = Array.isArray(list) ? list : (state.sumulas || []);
+      const map = lidos || loadSumulasLidasRodada();
+      const readCount = all.filter((s) => Boolean(map[getSumulaKey(s)])).length;
+      counter.textContent = `${readCount} / ${all.length} lidas`;
+    }
     function renderSumulas() {
-      const c = document.getElementById("sumulasList"); if (!c) return;
-      c.innerHTML = state.sumulas.map((s, i) => `<div class="item-card"><div style="display:flex; justify-content:space-between; align-items:center;"><span class="tag">${s.tribunal} — ${s.ref}</span><button class="strike-btn" onclick="deleteSumula(${i})">🗑</button></div><p style="margin-top:8px; line-height:1.45;">${s.texto}</p></div>`).join("");
+      const c = document.getElementById("sumulasList");
+      if (!c) return;
+      const list = Array.isArray(state.sumulas) ? state.sumulas : [];
+      const lidos = loadSumulasLidasRodada();
+      updateSumulasCounter(list, lidos);
+      c.innerHTML = list.map((s) => {
+        const key = getSumulaKey(s);
+        const isRead = Boolean(lidos[key]);
+        const safeKey = key.replace(/'/g, "\\'");
+        return `<div class="item-card${isRead ? " sumula-read" : ""}" id="sumula-${key}"><div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px;"><span class="tag">${s.tribunal} — ${s.ref}</span><label class="reading-check-label${isRead ? " checked" : ""}"><input type="checkbox" ${isRead ? "checked" : ""} onchange="toggleSumulaRead('${safeKey}')" /><span>${isRead ? "✓ Lida nesta rodada" : "Marcar como lida"}</span></label></div><p style="margin-top:8px; line-height:1.45;">${s.texto}</p></div>`;
+      }).join("");
     }
-    function addSumula() {
-      const tribunal = document.getElementById("sumTribunal").value.trim(), ref = document.getElementById("sumRef").value.trim(), texto = document.getElementById("sumTexto").value.trim();
-      if (!tribunal || !ref || !texto) return alert("Preencha todos os campos.");
-      state.sumulas.unshift({ id: "sum-custom-" + Date.now(), tribunal, ref, texto });
-      document.getElementById("sumTribunal").value = ""; document.getElementById("sumRef").value = ""; document.getElementById("sumTexto").value = "";
-      saveState(); renderSumulas();
+    function toggleSumulaRead(key) {
+      const lidos = loadSumulasLidasRodada();
+      const nowRead = !lidos[key];
+      if (nowRead) lidos[key] = true;
+      else delete lidos[key];
+      saveSumulasLidasRodada(lidos);
+      const card = document.getElementById(`sumula-${key}`);
+      if (card) {
+        card.classList.toggle("sumula-read", nowRead);
+        const label = card.querySelector(".reading-check-label");
+        if (label) {
+          label.classList.toggle("checked", nowRead);
+          const span = label.querySelector("span");
+          if (span) span.textContent = nowRead ? "✓ Lida nesta rodada" : "Marcar como lida";
+          const cb = label.querySelector("input[type='checkbox']");
+          if (cb) cb.checked = nowRead;
+        }
+        updateSumulasCounter(state.sumulas, lidos);
+      } else {
+        renderSumulas();
+      }
     }
-    function deleteSumula(i) { state.sumulas.splice(i, 1); saveState(); renderSumulas(); }
+    function resetSumulasRound() {
+      saveSumulasLidasRodada({});
+      renderSumulas();
+    }
 
     // ==================== INGLÊS (SPEAKING & WRITING) ====================
     const engPhrases = [
