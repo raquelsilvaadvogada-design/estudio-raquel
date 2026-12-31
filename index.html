@@ -276,6 +276,50 @@
     .explanation-box { margin-top: 12px; padding: 12px 14px; border-radius: 12px; background: var(--teal-soft); font-size: 0.88rem; line-height: 1.5; display: none; }
     .explanation-box.show { display: block; }
 
+    .questions-empty-state {
+      background: var(--surface-solid);
+      border: 1px dashed var(--surface-border);
+      border-radius: 16px;
+      padding: 28px 20px;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+    .questions-empty-state p {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--coffee);
+      margin-bottom: 12px;
+      line-height: 1.5;
+    }
+    .questions-review-link {
+      background: transparent;
+      border: 1px solid var(--surface-border);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .questions-review-link:hover {
+      border-color: var(--teal);
+      color: var(--teal-dark);
+      background: var(--teal-soft);
+    }
+    .questions-status-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
     input[type="text"], input[type="url"], select, textarea {
       width: 100%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--surface-border);
       background: var(--surface-solid); color: var(--text); font-family: inherit; font-size: 0.9rem; margin-bottom: 10px;
@@ -571,7 +615,7 @@
           <div class="grid-2" style="margin-bottom: 16px; align-items: center;">
             <div>
               <label><strong>Filtrar por Disciplina:</strong></label>
-              <select id="procFilter" onchange="renderProcQuestions()">
+              <select id="procFilter" onchange="onProcFilterChange()">
                 <option value="Todas">Todas as disciplinas</option>
                 <option value="Constitucional">Direito Constitucional</option>
                 <option value="Administrativo">Direito Administrativo</option>
@@ -902,6 +946,7 @@
         docRef.onSnapshot(
           (snap) => {
             if (snap.exists) {
+              if (snap.metadata && snap.metadata.hasPendingWrites) return;
               const remoteData = snap.data();
               if (remoteData) {
                 const { updatedAt, ...cleanRemote } = remoteData;
@@ -1277,25 +1322,206 @@
     }
 
     // ==================== QUESTÕES ====================
-    function getAllProcQuestions() { return mergeUniqueById(baseQuestions, state.customQuestions); }
-    function renderQuestionList(containerId, list) {
-      const c = document.getElementById(containerId); if (!c) return;
-      c.innerHTML = list.map(q => {
-        const saved = state.answered[q.id];
-        return `<div class="question-box" id="box-${q.id}"><div class="q-meta"><span class="tag">${q.disciplina}</span><span class="tag blue">${q.origem || "Importada"}</span></div><p style="font-weight:700; margin-bottom:10px; line-height:1.45;">${q.enunciado}</p><div>${q.alternativas.map((alt, i) => { let cls = "option-item"; if (saved) { if (i === q.correta) cls += " correct"; else if (i === saved.selected && !saved.correct) cls += " wrong"; } return `<div class="${cls}" onclick="answerQuestion('${q.id}', ${i}, ${q.correta})"><span>${alt}</span><button class="strike-btn" onclick="event.stopPropagation(); this.parentElement.classList.toggle('struck')">✂</button></div>`; }).join("")}</div><div class="explanation-box ${saved ? "show" : ""}"><strong>${saved ? (saved.correct ? "✅ Resposta Correta!" : "❌ Resposta Incorreta.") : ""}</strong><p style="margin-top:4px;">${q.explicacao}</p></div></div>`;
-      }).join("");
+    const QUESTIONS_HISTORY_KEY = "questoes_historico_respostas";
+    const QUESTION_COOLDOWN_MS = 30 * 24 * 60 * 60 * 1000;
+    const manualReviewUnlocked = new Set();
+    const recentlyAnsweredThisView = new Set();
+
+    function loadQuestionsHistory() {
+      try {
+        const raw = localStorage.getItem(QUESTIONS_HISTORY_KEY);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+      } catch (e) {
+        return {};
+      }
     }
-    function answerQuestion(qId, selected, correct) { state.answered[qId] = { selected, correct: selected === correct }; saveState(); renderAllQuestions(); updateProcChart(); }
+
+    function saveQuestionsHistory(map) {
+      try {
+        localStorage.setItem(QUESTIONS_HISTORY_KEY, JSON.stringify(map || {}));
+      } catch (e) {
+        console.warn("Não foi possível salvar histórico de questões:", e);
+      }
+    }
+
+    function getQuestionAnsweredAt(entry) {
+      if (typeof entry === "number" && Number.isFinite(entry)) return entry;
+      if (entry && typeof entry === "object" && typeof entry.timestamp === "number" && Number.isFinite(entry.timestamp)) {
+        return entry.timestamp;
+      }
+      return 0;
+    }
+
+    function recordQuestionTimestamp(qId) {
+      const history = loadQuestionsHistory();
+      history[qId] = Date.now();
+      saveQuestionsHistory(history);
+    }
+
+    function isQuestionInCooldown(qId, historyMap, now) {
+      const ts = getQuestionAnsweredAt(historyMap[qId]);
+      if (!ts) return false;
+      return (now - ts) < QUESTION_COOLDOWN_MS;
+    }
+
+    function shuffleFisherYates(list) {
+      const arr = [...(list || [])];
+      for (let i = arr.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function interleaveByDisciplina(questions) {
+      if (!Array.isArray(questions) || questions.length <= 1) return [...(questions || [])];
+      const groupsMap = new Map();
+      questions.forEach((q) => {
+        const key = String(q.disciplina || q.origem || "Geral").trim() || "Geral";
+        if (!groupsMap.has(key)) groupsMap.set(key, []);
+        groupsMap.get(key).push(q);
+      });
+
+      const groups = shuffleFisherYates(
+        Array.from(groupsMap.values()).map((items) => shuffleFisherYates(items))
+      );
+
+      const result = [];
+      let round = 0;
+      let added = true;
+      while (added) {
+        added = false;
+        for (let g = 0; g < groups.length; g++) {
+          if (round < groups[g].length) {
+            result.push(groups[g][round]);
+            added = true;
+          }
+        }
+        round++;
+      }
+      return result;
+    }
+
+    function unlockReviewMode(scopeKey) {
+      manualReviewUnlocked.add(scopeKey);
+      recentlyAnsweredThisView.clear();
+      renderQuestionsByScope(scopeKey);
+    }
+
+    function lockReviewMode(scopeKey) {
+      manualReviewUnlocked.delete(scopeKey);
+      recentlyAnsweredThisView.clear();
+      renderQuestionsByScope(scopeKey);
+    }
+
+    function renderQuestionsByScope(scopeKey) {
+      if (scopeKey && scopeKey.startsWith("proc:")) renderProcQuestions();
+      else if (scopeKey === "pt") renderQuestionList("ptQuestionsList", ptQuestions, { scopeKey: "pt" });
+      else if (scopeKey === "info") renderQuestionList("infoQuestionsList", infoQuestions, { scopeKey: "info" });
+      else if (scopeKey === "rlm") renderQuestionList("rlmQuestionsList", rlmQuestions, { scopeKey: "rlm" });
+      else renderAllQuestions();
+    }
+
+    function onProcFilterChange() {
+      recentlyAnsweredThisView.clear();
+      renderProcQuestions();
+    }
+
+    function getAllProcQuestions() { return mergeUniqueById(baseQuestions, state.customQuestions); }
+
+    function renderQuestionList(containerId, list, options) {
+      const c = document.getElementById(containerId);
+      if (!c) return;
+      const opts = options || {};
+      const scopeKey = opts.scopeKey || containerId;
+      const useInterleave = Boolean(opts.interleave);
+      const baseList = Array.isArray(list) ? list : [];
+
+      if (!baseList.length) {
+        c.innerHTML = `<div class="questions-empty-state"><p style="margin-bottom:0;">Nenhuma questão disponível neste filtro ainda.</p></div>`;
+        return;
+      }
+
+      const history = loadQuestionsHistory();
+      const now = Date.now();
+      const isReviewBypass = manualReviewUnlocked.has(scopeKey);
+
+      let pausedCount = 0;
+      const eligible = [];
+      baseList.forEach((q) => {
+        const inCooldown = isQuestionInCooldown(q.id, history, now);
+        if (inCooldown) pausedCount++;
+        if (isReviewBypass || !inCooldown || recentlyAnsweredThisView.has(q.id)) {
+          eligible.push(q);
+        }
+      });
+
+      const safeScope = String(scopeKey).replace(/'/g, "\\'");
+
+      if (!eligible.length) {
+        c.innerHTML = `<div class="questions-empty-state"><p>Você já respondeu todas as questões disponíveis aqui nos últimos 30 dias!</p><button type="button" class="questions-review-link" onclick="unlockReviewMode('${safeScope}')">Liberar para revisão</button></div>`;
+        return;
+      }
+
+      const ordered = useInterleave ? interleaveByDisciplina(eligible) : shuffleFisherYates(eligible);
+
+      const statusBarHtml = isReviewBypass
+        ? `<div class="questions-status-bar"><span>Modo revisão manual (${ordered.length} questões)</span><button type="button" class="questions-review-link" onclick="lockReviewMode('${safeScope}')">Voltar à pausa de 30 dias</button></div>`
+        : `<div class="questions-status-bar"><span>${ordered.length} ${ordered.length === 1 ? "questão disponível" : "questões disponíveis"}${pausedCount > 0 ? ` • ${pausedCount} em pausa (30 dias)` : ""}</span></div>`;
+
+      const cardsHtml = ordered.map((q) => {
+        const showAnswered = recentlyAnsweredThisView.has(q.id) ? state.answered[q.id] : null;
+        const safeId = String(q.id).replace(/'/g, "\\'");
+        return `<div class="question-box" id="box-${q.id}"><div class="q-meta"><span class="tag">${q.disciplina}</span><span class="tag blue">${q.origem || "Importada"}</span></div><p style="font-weight:700; margin-bottom:10px; line-height:1.45;">${q.enunciado}</p><div>${q.alternativas.map((alt, i) => { let cls = "option-item"; if (showAnswered) { if (i === q.correta) cls += " correct"; else if (i === showAnswered.selected && !showAnswered.correct) cls += " wrong"; } return `<div class="${cls}" onclick="answerQuestion('${safeId}', ${i}, ${q.correta})"><span>${alt}</span><button class="strike-btn" onclick="event.stopPropagation(); this.parentElement.classList.toggle('struck')">✂</button></div>`; }).join("")}</div><div class="explanation-box ${showAnswered ? "show" : ""}"><strong>${showAnswered ? (showAnswered.correct ? "✅ Resposta Correta!" : "❌ Resposta Incorreta.") : ""}</strong><p style="margin-top:4px;">${q.explicacao}</p></div></div>`;
+      }).join("");
+
+      c.innerHTML = statusBarHtml + cardsHtml;
+    }
+
+    function updateQuestionBoxUI(qId, selected, correct) {
+      const box = document.getElementById(`box-${qId}`);
+      if (!box) return;
+      const isRight = selected === correct;
+      box.querySelectorAll(".option-item").forEach((optEl, i) => {
+        optEl.classList.remove("correct", "wrong");
+        if (i === correct) optEl.classList.add("correct");
+        else if (i === selected && !isRight) optEl.classList.add("wrong");
+      });
+      const expBox = box.querySelector(".explanation-box");
+      if (expBox) {
+        expBox.classList.add("show");
+        const statusEl = expBox.querySelector("strong");
+        if (statusEl) {
+          statusEl.textContent = isRight ? "✅ Resposta Correta!" : "❌ Resposta Incorreta.";
+        }
+      }
+    }
+
+    function answerQuestion(qId, selected, correct) {
+      recordQuestionTimestamp(qId);
+      state.answered[qId] = { selected, correct: selected === correct };
+      recentlyAnsweredThisView.add(qId);
+      saveState();
+      updateQuestionBoxUI(qId, selected, correct);
+      updateProcChart();
+    }
+
     function renderProcQuestions() {
       const f = document.getElementById("procFilter").value;
       const all = getAllProcQuestions();
-      renderQuestionList("procQuestionsList", f === "Todas" ? all : all.filter(q => q.disciplina === f));
+      const filtered = f === "Todas" ? all : all.filter(q => q.disciplina === f);
+      renderQuestionList("procQuestionsList", filtered, {
+        scopeKey: `proc:${f}`,
+        interleave: f === "Todas"
+      });
     }
+
     function renderAllQuestions() {
       renderProcQuestions();
-      renderQuestionList("ptQuestionsList", ptQuestions);
-      renderQuestionList("infoQuestionsList", infoQuestions);
-      renderQuestionList("rlmQuestionsList", rlmQuestions);
+      renderQuestionList("ptQuestionsList", ptQuestions, { scopeKey: "pt" });
+      renderQuestionList("infoQuestionsList", infoQuestions, { scopeKey: "info" });
+      renderQuestionList("rlmQuestionsList", rlmQuestions, { scopeKey: "rlm" });
     }
     function importCustomQuestions() {
       try {
@@ -1718,7 +1944,7 @@
       }
       if (sc.procFilter !== undefined) {
         const el = document.getElementById("procFilter");
-        if (el) { el.value = sc.procFilter; renderProcQuestions(); }
+        if (el) { el.value = sc.procFilter; onProcFilterChange(); }
       }
       if (sc.leiFilter !== undefined) {
         const el = document.getElementById("leiFilter");
