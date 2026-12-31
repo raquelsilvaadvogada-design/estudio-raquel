@@ -646,5 +646,95 @@
         "tribunal":  "TST",
         "ref":  "Súmula 386",
         "texto":  "Preenchidos os requisitos do art. 3º da CLT, é legítimo o reconhecimento de relação de emprego entre policial militar e empresa privada, independentemente do eventual cabimento de penalidade disciplinar prevista no Estatuto do Policial Militar."
+    },
+    {
+        "id":  "sum-stf-sv12",
+        "tribunal":  "STF",
+        "ref":  "Súmula Vinculante 12",
+        "texto":  "A cobrança de taxa de matrícula nas universidades públicas viola o disposto no art. 206, IV, da Constituição Federal."
+    },
+    {
+        "id":  "sum-stf-sv33",
+        "tribunal":  "STF",
+        "ref":  "Súmula Vinculante 33",
+        "texto":  "Aplicam-se ao servidor público, no que couber, as regras do regime geral da previdência social sobre aposentadoria especial de que trata o artigo 40, § 4º, inciso III da Constituição Federal, até a edição de lei complementar específica."
+    },
+    {
+        "id":  "sum-stf-sv46",
+        "tribunal":  "STF",
+        "ref":  "Súmula Vinculante 46",
+        "texto":  "A definição dos crimes de responsabilidade e o estabelecimento das respectivas normas de processo e julgamento são da competência legislativa privativa da União."
+    },
+    {
+        "id":  "sum-stf-547",
+        "tribunal":  "STF",
+        "ref":  "Súmula 547",
+        "texto":  "Não é lícito à autoridade proibir que o contribuinte em débito adquira estampilhas, despache mercadorias nas alfândegas e exerça suas atividades profissionais."
+    },
+    {
+        "id":  "sum-stf-631",
+        "tribunal":  "STF",
+        "ref":  "Súmula 631",
+        "texto":  "Extingue-se o processo de mandado de segurança se o impetrante não promove, no prazo assinado, a citação do litisconsorte passivo necessário."
+    },
+    {
+        "id":  "sum-stj-105",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 105",
+        "texto":  "Na ação de mandado de segurança não se admite condenação em honorários advocatícios."
+    },
+    {
+        "id":  "sum-stj-189",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 189",
+        "texto":  "É desnecessária a intervenção do Ministério Público nas execuções fiscais."
+    },
+    {
+        "id":  "sum-stj-190",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 190",
+        "texto":  "Na execução fiscal, processada perante a Justiça Estadual, cumpre à Fazenda Pública antecipar o numerário destinado ao custeio das despesas com o transporte dos oficiais de justiça."
+    },
+    {
+        "id":  "sum-stj-394",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 394",
+        "texto":  "É admissível, em embargos à execução, compensar os valores de imposto de renda retidos indevidamente na fonte com os valores restituídos apurados na declaração anual."
+    },
+    {
+        "id":  "sum-stj-464",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 464",
+        "texto":  "A regra de imputação de pagamentos estabelecida no art. 354 do Código Civil não se aplica às hipóteses de compensação tributária."
+    },
+    {
+        "id":  "sum-stj-592",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 592",
+        "texto":  "O excesso de prazo para a conclusão do processo administrativo disciplinar só causa nulidade se houver demonstração de prejuízo à defesa."
+    },
+    {
+        "id":  "sum-stj-619",
+        "tribunal":  "STJ",
+        "ref":  "Súmula 619",
+        "texto":  "A ocupação indevida de bem público configura mera detenção, de natureza precária, insuscetível de retenção ou indenização por acessões e benfeitorias."
+    },
+    {
+        "id":  "sum-tst-436-i",
+        "tribunal":  "TST",
+        "ref":  "Súmula 436, I",
+        "texto":  "A União, Estados, Municípios e Distrito Federal, suas autarquias e fundações públicas, quando representadas em juízo, ativa e passivamente, por seus procuradores, estão dispensadas da juntada de instrumento de mandato e de comprovação do ato de nomeação."
+    },
+    {
+        "id":  "sum-tst-436-ii",
+        "tribunal":  "TST",
+        "ref":  "Súmula 436, II",
+        "texto":  "Para os efeitos do item anterior, é essencial que o signatário ao menos declare-se exercente do cargo de procurador, não bastando a indicação do número de inscrição na Ordem dos Advogados do Brasil."
+    },
+    {
+        "id":  "sum-tst-463-ii",
+        "tribunal":  "TST",
+        "ref":  "Súmula 463, II",
+        "texto":  "No caso de pessoa jurídica, não basta a mera declaração: é necessária a demonstração cabal de impossibilidade de a parte arcar com as despesas do processo."
     }
 ]
