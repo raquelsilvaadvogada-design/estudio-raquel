@@ -208,5 +208,54 @@
         "categoria":  "Sherlock Holmes (Domínio Público)",
         "titulo":  "The Adventure of the Norwood Builder — Opening",
         "texto":  "\"From the point of view of the criminal expert,\" said Mr. Sherlock Holmes, \"London has become a singularly uninteresting city since the death of the late lamented Professor Moriarty.\""
+    },
+    {
+        "id":  "read-phil-4",
+        "categoria":  "Bíblia (KJV)",
+        "titulo":  "Philippians 4:6–9",
+        "texto":  "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\nAnd the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.\nFinally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things.\nThose things, which ye have both learned, and received, and heard, and seen in me, do: and the God of peace shall be with you.",
+        "traducao":  "Não estejais inquietos por coisa alguma; antes as vossas petições sejam em tudo conhecidas diante de Deus pela oração e súplica, com ação de graças.\nE a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos sentimentos em Cristo Jesus.\nQuanto ao mais, irmãos, tudo o que é verdadeiro, tudo o que é honesto, tudo o que é justo, tudo o que é puro, tudo o que é amável, tudo o que é de boa fama, se há alguma virtude, e se há algum louvor, nisso pensai.\nO que também aprendestes, e recebestes, e ouvistes, e vistes em mim, isso fazei; e o Deus de paz será convosco.",
+        "vocabulario":  [
+            {
+                "termo":  "Be careful for nothing",
+                "significado":  "Não andeis ansiosos/inquietos por coisa alguma (na KJV, 'careful' significa cheio de preocupação ou ansiedade)."
+            },
+            {
+                "termo":  "Supplication",
+                "significado":  "Súplica, petição fervorosa."
+            },
+            {
+                "termo":  "With thanksgiving",
+                "significado":  "Com ação de graças / gratidão."
+            },
+            {
+                "termo":  "Let your requests be made known",
+                "significado":  "Sejam conhecidos os vossos pedidos/petições (voz passiva com 'let ... be made known')."
+            },
+            {
+                "termo":  "Passeth all understanding",
+                "significado":  "Excede todo o entendimento ('passeth' = forma arcaica de 'passes')."
+            },
+            {
+                "termo":  "Shall keep your hearts and minds",
+                "significado":  "Guardará os vossos corações e mentes ('keep' no sentido de proteger/vigiar)."
+            },
+            {
+                "termo":  "Brethren",
+                "significado":  "Irmãos (plural arcaico de 'brother', usado em contexto comunitário ou solene)."
+            },
+            {
+                "termo":  "Whatsoever",
+                "significado":  "Tudo o que / quaisquer que (pronome enfático literário e jurídico)."
+            },
+            {
+                "termo":  "Of good report",
+                "significado":  "De boa fama / boa reputação."
+            },
+            {
+                "termo":  "Think on these things",
+                "significado":  "Pensai / meditai nestas coisas ('think on' = refletir atentamente sobre)."
+            }
+        ]
     }
 ]

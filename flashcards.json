@@ -1000,5 +1000,65 @@
         "deck":  "Inglês",
         "front":  "Suffering is never for nothing. (Elisabeth Elliot)",
         "back":  "O sofrimento nunca é em vão / para nada. (Tema central e título de livro/palestras de Elisabeth Elliot sobre propósito redentor na dor.)"
+    },
+    {
+        "id":  "fc-168",
+        "deck":  "Inglês",
+        "front":  "Be careful for nothing (Philippians 4:6, KJV)",
+        "back":  "Não andeis ansiosos / inquietos por coisa alguma. (Falso cognato clássico no inglês da KJV: 'careful' significa cheio de preocupação/ansiedade, não apenas 'cuidadoso'.)"
+    },
+    {
+        "id":  "fc-169",
+        "deck":  "Inglês",
+        "front":  "Supplication (Philippians 4:6, KJV)",
+        "back":  "Súplica, petição fervorosa e humilde. (Usado junto a 'prayer' em textos bíblicos, literários e formais.)"
+    },
+    {
+        "id":  "fc-170",
+        "deck":  "Inglês",
+        "front":  "With thanksgiving (Philippians 4:6, KJV)",
+        "back":  "Com ação de graças / com gratidão. ('Thanksgiving' expressa agradecimento solene ou contínuo.)"
+    },
+    {
+        "id":  "fc-171",
+        "deck":  "Inglês",
+        "front":  "Let your requests be made known (Philippians 4:6, KJV)",
+        "back":  "Que os vossos pedidos sejam conhecidos / apresentados. (Estrutura passiva formal: 'let + objeto + be made known'.)"
+    },
+    {
+        "id":  "fc-172",
+        "deck":  "Inglês",
+        "front":  "Passeth all understanding (Philippians 4:7, KJV)",
+        "back":  "Excede / ultrapassa todo o entendimento. ('Passeth' é a forma arcaica da 3ª pessoa de 'pass', equivalente a 'passes'.)"
+    },
+    {
+        "id":  "fc-173",
+        "deck":  "Inglês",
+        "front":  "Shall keep your hearts and minds (Philippians 4:7, KJV)",
+        "back":  "Guardará os vossos corações e as vossas mentes. (No inglês clássico, 'keep' equivale a proteger, guardar como uma sentinela.)"
+    },
+    {
+        "id":  "fc-174",
+        "deck":  "Inglês",
+        "front":  "Brethren (Philippians 4:8, KJV)",
+        "back":  "Irmãos. (Forma plural arcaica de 'brother', usada para se dirigir a membros de uma mesma fé, comunidade ou ordem.)"
+    },
+    {
+        "id":  "fc-175",
+        "deck":  "Inglês",
+        "front":  "Whatsoever (Philippians 4:8, KJV)",
+        "back":  "Tudo o que / quaisquer que sejam. (Pronome enfático comum em inglês literário, bíblico e jurídico — equivalente a 'whatever'.)"
+    },
+    {
+        "id":  "fc-176",
+        "deck":  "Inglês",
+        "front":  "Of good report (Philippians 4:8, KJV)",
+        "back":  "De boa fama / de boa reputação. ('Report' aqui não é 'relatório', mas sim a reputação ou o conceito público sobre algo.)"
+    },
+    {
+        "id":  "fc-177",
+        "deck":  "Inglês",
+        "front":  "Think on these things (Philippians 4:8, KJV)",
+        "back":  "Pensai / meditai nestas coisas. ('Think on' indica reflexão atenta e demorada, equivalente a 'reflect upon' ou 'meditate on'.)"
     }
 ]
