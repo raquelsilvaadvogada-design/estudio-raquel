@@ -934,5 +934,125 @@
         "diploma":  "CLT",
         "artigo":  "Art. 483, caput — Rescisão Indireta pelo Empregado",
         "texto":  "O empregado poderá considerar rescindido o contrato e pleitear a devida indenização quando: a) forem exigidos serviços superiores às suas forças, defesos por lei, contrários aos bons costumes, ou alheios ao contrato; b) for tratado pelo empregador ou por seus superiores hierárquicos com rigor excessivo; c) correr perigo manifesto de mal considerável; d) não cumprir o empregador as obrigações do contrato; e) praticar o empregador ou seus prepostos, contra ele ou pessoas de sua família, ato lesivo da honra e boa fama; f) o empregador ou seus prepostos ofenderem-no fisicamente, salvo em caso de legítima defesa, própria ou de outrem; g) o empregador reduzir o seu trabalho, sendo este por peça ou tarefa, de forma a afetar sensivelmente a importância dos salários."
+    },
+    {
+        "id":  "lei-8429-1",
+        "diploma":  "Lei 8.429/1992",
+        "artigo":  "Art. 1º, caput e §§ 1º e 2º — Improbidade Administrativa e Exigência de Dolo",
+        "texto":  "O sistema de responsabilização por atos de improbidade administrativa tutelará a probidade na organização do Estado e no exercício de suas funções, como forma de assegurar a integridade do patrimônio público e social, nos termos desta Lei. § 1º Consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei, ressalvados tipos previstos em leis especiais. § 2º Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado nos arts. 9º, 10 e 11 desta Lei, não bastando a voluntariedade do agente."
+    },
+    {
+        "id":  "lei-8429-2",
+        "diploma":  "Lei 8.429/1992",
+        "artigo":  "Art. 2º, caput — Conceito de Agente Público",
+        "texto":  "Para os efeitos desta Lei, consideram-se agente público o agente político, o servidor público e todo aquele que exerce, ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação ou qualquer outra forma de investidura ou vínculo, mandato, cargo, emprego ou função nas entidades referidas no art. 1º desta Lei."
+    },
+    {
+        "id":  "lei-8429-9",
+        "diploma":  "Lei 8.429/1992",
+        "artigo":  "Art. 9º, caput — Atos que Importam Enriquecimento Ilícito",
+        "texto":  "Constitui ato de improbidade administrativa importando em enriquecimento ilícito auferir, mediante a prática de ato doloso, qualquer tipo de vantagem patrimonial indevida em razão do exercício de cargo, de mandato, de função, de emprego ou de atividade nas entidades referidas no art. 1º desta Lei, e notadamente:"
+    },
+    {
+        "id":  "lei-8429-10",
+        "diploma":  "Lei 8.429/1992",
+        "artigo":  "Art. 10, caput — Atos que Causam Prejuízo ao Erário",
+        "texto":  "Constitui ato de improbidade administrativa que causa lesão ao erário qualquer ação ou omissão dolosa, que enseje, efetiva e comprovadamente, perda patrimonial, desvio, apropriação, malbaratamento ou dilapidação dos bens ou haveres das entidades referidas no art. 1º desta Lei, e notadamente:"
+    },
+    {
+        "id":  "lei-8429-11",
+        "diploma":  "Lei 8.429/1992",
+        "artigo":  "Art. 11, caput — Atos contra os Princípios da Administração Pública",
+        "texto":  "Constitui ato de improbidade administrativa que atenta contra os princípios da administração pública a ação ou omissão dolosa que viole os deveres de honestidade, de imparcialidade e de legalidade, caracterizada por uma das seguintes condutas:"
+    },
+    {
+        "id":  "lei-8429-23",
+        "diploma":  "Lei 8.429/1992",
+        "artigo":  "Art. 23, caput — Prescrição na Ação de Improbidade",
+        "texto":  "A ação para a aplicação das sanções previstas nesta Lei prescreve em 8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência."
+    },
+    {
+        "id":  "lei-cf-3",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 3º — Objetivos Fundamentais da República",
+        "texto":  "Constituem objetivos fundamentais da República Federativa do Brasil: I - construir uma sociedade livre, justa e solidária; II - garantir o desenvolvimento nacional; III - erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais; IV - promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação."
+    },
+    {
+        "id":  "lei-cf-102-i-a",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 102, I, a — Competência Originária do STF (ADI e ADC)",
+        "texto":  "Compete ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição, cabendo-lhe: I - processar e julgar, originariamente: a) a ação direta de inconstitucionalidade de lei ou ato normativo federal ou estadual e a ação declaratória de constitucionalidade de lei ou ato normativo federal;"
+    },
+    {
+        "id":  "lei-cf-103",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 103, caput — Legitimados para ADI e ADC",
+        "texto":  "Podem propor a ação direta de inconstitucionalidade e a ação declaratória de constitucionalidade: I - o Presidente da República; II - a Mesa do Senado Federal; III - a Mesa da Câmara dos Deputados; IV - a Mesa de Assembléia Legislativa ou da Câmara Legislativa do Distrito Federal; V - o Governador de Estado ou do Distrito Federal; VI - o Procurador-Geral da República; VII - o Conselho Federal da Ordem dos Advogados do Brasil; VIII - partido político com representação no Congresso Nacional; IX - confederação sindical ou entidade de classe de âmbito nacional."
+    },
+    {
+        "id":  "lei-cf-196",
+        "diploma":  "CF/88",
+        "artigo":  "Art. 196 — Direito à Saúde",
+        "texto":  "A saúde é direito de todos e dever do Estado, garantido mediante políticas sociais e econômicas que visem à redução do risco de doença e de outros agravos e ao acesso universal e igualitário às ações e serviços para sua promoção, proteção e recuperação."
+    },
+    {
+        "id":  "lei-14133-107",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 107 — Prorrogação de Contratos Contínuos (Vigência Decenal)",
+        "texto":  "Os contratos de serviços e fornecimentos contínuos poderão ser prorrogados sucessivamente, respeitada a vigência máxima decenal, desde que haja previsão em edital e que a autoridade competente ateste que as condições e os preços permanecem vantajosos para a Administração, permitida a negociação com o contratado ou a extinção contratual sem ônus para qualquer das partes."
+    },
+    {
+        "id":  "lei-14133-141",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 141, caput — Ordem Cronológica de Pagamentos",
+        "texto":  "No dever de pagamento pela Administração, será observada a ordem cronológica para cada fonte diferenciada de recursos, subdividida nas seguintes categorias de contratos: I - fornecimento de bens; II - locações; III - prestação de serviços; IV - realização de obras."
+    },
+    {
+        "id":  "lei-14133-165",
+        "diploma":  "Lei 14.133/2021",
+        "artigo":  "Art. 165 — Recursos e Pedido de Reconsideração",
+        "texto":  "Dos atos da Administração decorrentes da aplicação desta Lei cabem: I - recurso, no prazo de 3 (três) dias úteis, contado da data de intimação ou de lavratura da ata, em face de: a) ato que defira ou indefira pedido de pré-qualificação de interessado ou de inscrição em registro cadastral, sua alteração ou cancelamento; b) julgamento das propostas; c) ato de habilitação ou inabilitação de licitante; d) anulação ou revogação da licitação; e) extinção do contrato, quando determinada por ato unilateral e escrito da Administração; II - pedido de reconsideração, no prazo de 3 (três) dias úteis, contado da data de intimação, relativamente a ato do qual não caiba recurso hierárquico. § 1º Quanto ao recurso apresentado em virtude do disposto nas alíneas \"b\" e \"c\" do inciso I do caput deste artigo, serão observadas as seguintes disposições: I - a intenção de recorrer deverá ser manifestada imediatamente, sob pena de preclusão, e o prazo para apresentação das razões recursais previsto no inciso I do caput deste artigo será iniciado na data de intimação ou de lavratura da ata de habilitação ou inabilitação ou, na hipótese de adoção da inversão de fases prevista no § 1º do art. 17 desta Lei, da ata de julgamento; II - a apreciação dar-se-á em fase única. § 2º O recurso de que trata o inciso I do caput deste artigo será dirigido à autoridade que tiver editado o ato ou proferido a decisão recorrida, que, se não reconsiderar o ato ou a decisão no prazo de 3 (três) dias úteis, encaminhará o recurso com a sua motivação à autoridade superior, a qual deverá proferir sua decisão no prazo máximo de 10 (dez) dias úteis, contado do recebimento dos autos. § 3º O acolhimento do recurso implicará invalidação apenas de ato insuscetível de aproveitamento. § 4º O prazo para apresentação de contrarrazões será o mesmo do recurso e terá início na data de intimação pessoal ou de divulgação da interposição do recurso. § 5º Será assegurado ao licitante vista dos elementos indispensáveis à defesa de seus interesses."
+    },
+    {
+        "id":  "lei-cpc-332",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 332, caput e § 1º — Improcedência Liminar do Pedido",
+        "texto":  "Nas causas que dispensem a fase instrutória, o juiz, independentemente da citação do réu, julgará liminarmente improcedente o pedido que contrariar: I - enunciado de súmula do Supremo Tribunal Federal ou do Superior Tribunal de Justiça; II - acórdão proferido pelo Supremo Tribunal Federal ou pelo Superior Tribunal de Justiça em julgamento de recursos repetitivos; III - entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência; IV - enunciado de súmula de tribunal de justiça sobre direito local. § 1º O juiz também poderá julgar liminarmente improcedente o pedido se verificar, desde logo, a ocorrência de decadência ou de prescrição."
+    },
+    {
+        "id":  "lei-cpc-355",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 355 — Julgamento Antecipado do Mérito",
+        "texto":  "O juiz julgará antecipadamente o pedido, proferindo sentença com resolução de mérito, quando: I - não houver necessidade de produção de outras provas; II - o réu for revel, ocorrer o efeito previsto no art. 344 e não houver requerimento de prova, na forma do art. 349."
+    },
+    {
+        "id":  "lei-cpc-485",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 485, caput — Extinção sem Resolução de Mérito",
+        "texto":  "O juiz não resolverá o mérito quando: I - indeferir a petição inicial; II - o processo ficar parado durante mais de 1 (um) ano por negligência das partes; III - por não promover os atos e as diligências que lhe incumbir, o autor abandonar a causa por mais de 30 (trinta) dias; IV - verificar a ausência de pressupostos de constituição e de desenvolvimento válido e regular do processo; V - reconhecer a existência de perempção, de litispendência ou de coisa julgada; VI - verificar ausência de legitimidade ou de interesse processual; VII - acolher a alegação de existência de convenção de arbitragem ou quando o juízo arbitral reconhecer sua competência; VIII - homologar a desistência da ação; IX - em caso de morte da parte, a ação for considerada intransmissível por disposição legal; e X - nos demais casos prescritos neste Código."
+    },
+    {
+        "id":  "lei-cpc-489-p1",
+        "diploma":  "CPC/2015",
+        "artigo":  "Art. 489, § 1º — Fundamentação das Decisões Judiciais",
+        "texto":  "Não se considera fundamentada qualquer decisão judicial, seja ela interlocutória, sentença ou acórdão, que: I - se limitar à indicação, à reprodução ou à paráfrase de ato normativo, sem explicar sua relação com a causa ou a questão decidida; II - empregar conceitos jurídicos indeterminados, sem explicar o motivo concreto de sua incidência no caso; III - invocar motivos que se prestariam a justificar qualquer outra decisão; IV - não enfrentar todos os argumentos deduzidos no processo capazes de, em tese, infirmar a conclusão adotada pelo julgador; V - se limitar a invocar precedente ou enunciado de súmula, sem identificar seus fundamentos determinantes nem demonstrar que o caso sob julgamento se ajusta àqueles fundamentos; VI - deixar de seguir enunciado de súmula, jurisprudência ou precedente invocado pela parte, sem demonstrar a existência de distinção no caso em julgamento ou a superação do entendimento."
+    },
+    {
+        "id":  "lei-ctn-108",
+        "diploma":  "CTN",
+        "artigo":  "Art. 108 — Integração da Legislação Tributária",
+        "texto":  "Na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará sucessivamente, na ordem indicada: I - a analogia; II - os princípios gerais de direito tributário; III - os princípios gerais de direito público; IV - a eqüidade. § 1º O emprêgo da analogia não poderá resultar na exigência de tributo não previsto em lei. § 2º O emprêgo da eqüidade não poderá resultar na dispensa do pagamento de tributo devido."
+    },
+    {
+        "id":  "lei-ctn-138",
+        "diploma":  "CTN",
+        "artigo":  "Art. 138 — Denúncia Espontânea",
+        "texto":  "A responsabilidade é excluída, inclusive em relação à multa de mora, pela denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, ou do depósito da importância arbitrada pela autoridade administrativa, quando o montante do tributo dependa de apuração. Parágrafo único. Não se considera espontânea a denúncia apresentada após o início de qualquer procedimento administrativo ou medida de fiscalização, relacionados com a infração."
+    },
+    {
+        "id":  "lei-ctn-165",
+        "diploma":  "CTN",
+        "artigo":  "Art. 165 — Restituição do Indébito Tributário",
+        "texto":  "O sujeito passivo tem direito, independentemente de prévio protesto, à restituição total ou parcial do tributo, seja qual fôr a modalidade do seu pagamento, ressalvado o disposto no § 4º do art. 162, nos seguintes casos: I - cobrança ou pagamento espontâneo de tributo indevido ou maior que o devido em face da legislação tributária aplicável, ou da natureza ou circunstâncias materiais do fato gerador efetivamente ocorrido; II - êrro na identificação do sujeito passivo, na determinação da alíquota aplicável, no cálculo do montante do débito ou na elaboração ou conferência de qualquer documento relativo ao pagamento; III - reforma, anulação, revogação ou rescisão de decisão condenatória."
     }
 ]
