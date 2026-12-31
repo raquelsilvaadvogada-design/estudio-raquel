@@ -12603,6 +12603,156 @@
                                            ],
                           "correta":  0,
                           "explicacao":  "Gabarito oficial definitivo: Certo."
+                      },
+                      {
+                          "id":  "fgv-trt24-2025-tec-q01",
+                          "disciplina":  "Português",
+                          "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q01)",
+                          "enunciado":  "Texto I — Mensagem Publicitária\n\nAtrás de cada criatura do universo existe um segredo muito simples: todas as espécies trabalham para proteger o nosso meio ambiente.\nO colibri é um pequeno exemplo da colaboração dos pássaros nessa tarefa. Ele é um importante agente polinizador. Voando a uma velocidade de quase 50Km por hora, cada espécie de beija-flor visita uma grande quantidade de flores em busca de néctar e insetos.\nEssa ave presta também um grande serviço à medicina. Sem a sua ajuda as lobeliáceas não se poderiam reproduzir. Dessa planta de belíssimas flores azuis se extrai a lobelina, usada como ressuscitador na insuficiência respiratória e no colapso periférico.\nEntre os colibris há um gênero que se alimenta dos insetos transmissores da malária e febre amarela, desenvolvendo um combate biológico muito mais eficiente do que qualquer agente químico até hoje conhecido. Nos laboratórios, os beija-flores têm prestado relevantes serviços às pesquisas das doenças cardíacas e hepáticas.\nAjudando o homem nos estudos científicos ou trabalhando em liberdade na floresta, o pequeno beija-flor nos mostra a importância desta verdade: proteger a natureza é garantir o futuro.\n(Grupo Comind. 1977.)\n\nO texto acima é estruturado em cinco parágrafos, cada um deles com uma função textual.\nAssinale a opção em que o conteúdo indicado está incorreto.",
+                          "alternativas":  [
+                                               "A) Primeiro parágrafo – apresentação da tese.",
+                                               "B) Segundo parágrafo – fato que comprova a tese.",
+                                               "C) Terceiro parágrafo – outro fato que comprova a tese.",
+                                               "D) Quarto parágrafo – outro fato que comprova a tese.",
+                                               "E) Quinto parágrafo – resumo do texto."
+                                           ],
+                          "correta":  4,
+                          "explicacao":  "Gabarito oficial definitivo: letra E."
+                      },
+                      {
+                          "id":  "fgv-trt24-2025-tec-q03",
+                          "disciplina":  "Português",
+                          "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q03)",
+                          "enunciado":  "“...todas as espécies trabalham para proteger o nosso meio ambiente.”\n\nA oração reduzida “para proteger o nosso meio ambiente” pode ser nominalizada do seguinte modo:",
+                          "alternativas":  [
+                                               "A) para a proteção do nosso meio ambiente.",
+                                               "B) para que protejam o nosso meio ambiente.",
+                                               "C) para que protegessem o nosso meio ambiente.",
+                                               "D) para o protecionismo do nosso meio ambiente.",
+                                               "E) para protegerem o nosso meio ambiente."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "fgv-trt24-2025-tec-q06",
+                          "disciplina":  "Português",
+                          "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q06)",
+                          "enunciado":  "No fragmento a seguir,\n“...presta também um grande serviço à medicina.”\no uso do acento grave indicativo da crase está correto.\n\nAssinale a frase em que a utilização do acento grave indicativo da crase também está correta.",
+                          "alternativas":  [
+                                               "A) Todos queriam ver à cena de perto.",
+                                               "B) Não à mal que sempre dure.",
+                                               "C) Assistiu à cena e se maravilhou.",
+                                               "D) Observou à paisagem de longe.",
+                                               "E) Falava palavrões à torto e a direito."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "fgv-mpu-2025-dir-q02",
+                          "disciplina":  "Português",
+                          "origem":  "MPU 2025 (Analista do MPU - Direito) — FGV (Q02)",
+                          "enunciado":  "Todas as frases abaixo contêm pleonasmos, ou seja, repetições desnecessárias de palavras, que foram modificadas na reescritura dessas frases.\n\nA frase em que o processo de reescrituração NÃO elimina o pleonasmo original é:",
+                          "alternativas":  [
+                                               "A) Tenho o desejo de rever de novo o filme O Protetor 2 / Tenho o desejo de ver de novo o filme O Protetor 2;",
+                                               "B) Segundo ele, ele crê que esse vocábulo é um neologismo / Ele crê que esse vocábulo é um neologismo;",
+                                               "C) Os alunos dessa turma mutuamente se ajudam / Os alunos dessa turma se ajudam;",
+                                               "D) Os exterminadores de insetos eliminaram completamente as pulgas dos cães / Os exterminadores eliminaram completamente as pulgas dos cães;",
+                                               "E) Analisaram a situação e depois, em seguida, propuseram soluções / Analisaram a situação; em seguida propuseram soluções."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-mpu-2025-dir-q03",
+                          "disciplina":  "Português",
+                          "origem":  "MPU 2025 (Analista do MPU - Direito) — FGV (Q03)",
+                          "enunciado":  "Observe a seguinte frase:\n“Ele ficou esgotado porque correu muito”.\n\nA maneira de reescrevê-la que modifica o seu sentido original é:",
+                          "alternativas":  [
+                                               "A) Se ele correu muito, ficou esgotado;",
+                                               "B) Ele sentiu-se esgotado por ter corrido muito;",
+                                               "C) Já que correu muito, sentiu-se esgotado;",
+                                               "D) Porque correu muito, ficou esgotado;",
+                                               "E) Seu esgotamento ocorreu por ter corrido muito."
+                                           ],
+                          "correta":  0,
+                          "explicacao":  "Gabarito oficial definitivo: letra A."
+                      },
+                      {
+                          "id":  "fgv-mpu-2025-dir-q05",
+                          "disciplina":  "Português",
+                          "origem":  "MPU 2025 (Analista do MPU - Direito) — FGV (Q05)",
+                          "enunciado":  "Em todas as frases abaixo, há termos de ligação destacados entre aspas (originalmente sublinhados na prova).\n\nA frase em que esse termo se refere à estrutura do texto e não a fatos reais é:",
+                          "alternativas":  [
+                                               "A) Cheguei atrasado ao trabalho e, \"por causa disso\", fui multado em 10% dos meus vencimentos;",
+                                               "B) \"À proporção que\" leio o livro, mais me apaixono pela figura humana de Van Gogh;",
+                                               "C) \"Logo após\" o relato de sua doença, o personagem interrompeu a narrativa por vários dias;",
+                                               "D) Os estudantes ficaram \"tão\" chateados com os resultados da prova, \"que\" decidiram fazer uma greve;",
+                                               "E) Os alunos leram os livros encomendados pelo mestre, \"mas\" alguns deles não apreciaram a tarefa."
+                                           ],
+                          "correta":  2,
+                          "explicacao":  "Gabarito oficial definitivo: letra C."
+                      },
+                      {
+                          "id":  "fgv-mpu-2025-dir-q10",
+                          "disciplina":  "Português",
+                          "origem":  "MPU 2025 (Analista do MPU - Direito) — FGV (Q10)",
+                          "enunciado":  "Observe a seguinte frase: “Dá-lhes o dinheiro necessário!”.\n\nA única frase abaixo em que houve uma forma adequada de apassivação dessa frase é:",
+                          "alternativas":  [
+                                               "A) Que lhes seja dado o dinheiro necessário;",
+                                               "B) Dá-se-lhes o dinheiro necessário;",
+                                               "C) O dinheiro necessário lhes será dado;",
+                                               "D) Tem-lhes dado o dinheiro necessário;",
+                                               "E) O dinheiro necessário lhes teria sido dado."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
+                      },
+                      {
+                          "id":  "fgv-mpu-2025-dir-q15",
+                          "disciplina":  "Português",
+                          "origem":  "MPU 2025 (Analista do MPU - Direito) — FGV (Q15)",
+                          "enunciado":  "Observe a seguinte frase:\n“Não cheguei a assistir o início do show no final de ano”.\n\nA frase abaixo em que o verbo “assistir” é empregado no mesmo sentido que mostra na frase acima é:",
+                          "alternativas":  [
+                                               "A) Não assiste a você o dever de estar presente;",
+                                               "B) O professor deve assistir a todos os alunos;",
+                                               "C) O avô sempre foi assistido por todos os netos;",
+                                               "D) Não se pode assistir parado a uma agressão dessas;",
+                                               "E) O médico lhe assistiu nos últimos momentos."
+                                           ],
+                          "correta":  3,
+                          "explicacao":  "Gabarito oficial definitivo: letra D."
+                      },
+                      {
+                          "id":  "fgv-mpu-2025-adm-q02",
+                          "disciplina":  "Português",
+                          "origem":  "MPU 2025 (Técnico do MPU - Administração) — FGV (Q02)",
+                          "enunciado":  "Texto 1 — Etnias e culturas do Brasil\n\nDiante de um mapa do Brasil as diversidades regionais, oriundas dos contrastes geográficos, são ainda enriquecidas pela variação da paisagem cultural. Torna-se possível, enfim, em face das variedades geográficas e culturais, fixar duas regiões bem definidas, uma em que ainda se mantém viva a predominância da base cultural lusitana, outra em que os traços culturais não lusitanos – os alemães, os italianos, os poloneses, os japoneses – vêm dando nova coloração à paisagem tanto física ou geográfica como social e cultural. (Manuel Diégues Jr.)\n\nA preposição DE ora é empregada por exigência de um termo anterior, ora é empregada por necessidade semântica, não sendo exigida pela regência de um termo anterior.\nO termo abaixo (texto 1), introduzido pela preposição DE, que é fruto de exigência anterior é:",
+                          "alternativas":  [
+                                               "A) Diante de um mapa do Brasil;",
+                                               "B) oriundas dos contrastes geográficos;",
+                                               "C) variação da paisagem cultural;",
+                                               "D) predominância da base cultural lusitana;",
+                                               "E) Etnias e culturas do Brasil."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
+                      },
+                      {
+                          "id":  "fgv-mpu-2025-adm-q10",
+                          "disciplina":  "Português",
+                          "origem":  "MPU 2025 (Técnico do MPU - Administração) — FGV (Q10)",
+                          "enunciado":  "O segmento textual abaixo em que falta uma vírgula é:",
+                          "alternativas":  [
+                                               "A) Tem-se discutido muito sobre as funções essenciais da linguagem humana e a hierarquia natural que há entre elas;",
+                                               "B) É fácil observar, por exemplo, que é pelo uso da linguagem falando oralmente ao próximo ou mentalmente a nós mesmos, que conseguimos organizar o nosso pensamento e torná-lo articulado, concatenado e nítido;",
+                                               "C) é assim que, nas crianças, a partir do momento em que, rigorosamente, adquirem o manejo da língua dos adultos e deixam para trás o balbucio e a expressão fragmentada e difusa, surge um novo vigor de raciocínio;",
+                                               "D) que não só decorre do desenvolvimento do cérebro, mas também da circunstância de que o indivíduo dispõe agora da língua materna, a serviço de todo o seu trabalho de atividade mental;",
+                                               "E) Se se inicia e desenvolve o estudo metódico dos caracteres desse novo e precioso instrumento, vai, concomitantemente, aperfeiçoando-se a capacidade de pensar."
+                                           ],
+                          "correta":  1,
+                          "explicacao":  "Gabarito oficial definitivo: letra B."
                       }
                   ],
     "rlm":  [
@@ -13623,6 +13773,156 @@
                                      ],
                     "correta":  1,
                     "explicacao":  "Gabarito oficial definitivo: Errado."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q11",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q11)",
+                    "enunciado":  "Um palíndromo numérico, ou capicua, é um número que lido de trás para a frente é igual ao número original. Por exemplo: 121, 35653, 8778, 108801 são palíndromos.\n\nEntre os números de seis algarismos, a quantidade de palíndromos numéricos é igual a",
+                    "alternativas":  [
+                                         "A) 600.",
+                                         "B) 900.",
+                                         "C) 8.100.",
+                                         "D) 18.000.",
+                                         "E) 180.000."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q12",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q12)",
+                    "enunciado":  "A negação de “Se luto, não perco.” é:",
+                    "alternativas":  [
+                                         "A) Não luto e perco.",
+                                         "B) Luto e perco.",
+                                         "C) Se luto, posso perder.",
+                                         "D) Se não luto, perco.",
+                                         "E) Se não luto, não perco."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q13",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q13)",
+                    "enunciado":  "Seis homens e oito mulheres estão reunidos. Uma comissão de três pessoas será formada, entre essas pessoas, para compor um grupo de trabalho.\n\nA probabilidade de que a comissão seja composta por duas mulheres e um homem é igual a",
+                    "alternativas":  [
+                                         "A) 3/8.",
+                                         "B) 5/12.",
+                                         "C) 6/13.",
+                                         "D) 8/15.",
+                                         "E) 9/16."
+                                     ],
+                    "correta":  2,
+                    "explicacao":  "Gabarito oficial definitivo: letra C."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q14",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q14)",
+                    "enunciado":  "Na distante galáxia de XPTO3 será disputado o torneio de YZW. Cada jogo do torneio reúne dois contendores. O vencedor segue para a próxima etapa, o perdedor é eliminado. O torneio segue até que o campeão vença a última contenda e, portanto, o torneio.\n\nSe 23.987 contendores participarão do torneio, o número total de jogos que será disputado é igual a",
+                    "alternativas":  [
+                                         "A) 18.560.",
+                                         "B) 23.986.",
+                                         "C) 383.792.",
+                                         "D) 767.584.",
+                                         "E) 1.535.168."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q15",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q15)",
+                    "enunciado":  "Na minha terra, quem gosta de caju, gosta de ameixa e quem gosta de banana, não gosta de caju.\n\nNesse caso, avalie se, na minha terra, as afirmativas a seguir estão corretas e assinale (V) para a verdadeira e (F) para a falsa.\n\nI. Quem gosta de ameixa, gosta de caju.\nII. Quem gosta de caju, gosta de banana.\nIII. Quem gosta de banana, gosta de ameixa.\n\nAs afirmativas são, respectivamente,",
+                    "alternativas":  [
+                                         "A) F – F – F.",
+                                         "B) F – V – F.",
+                                         "C) V – F – F.",
+                                         "D) V – V – F.",
+                                         "E) F – V – V."
+                                     ],
+                    "correta":  0,
+                    "explicacao":  "Gabarito oficial definitivo: letra A."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q16",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q16)",
+                    "enunciado":  "Um conjunto de dez idades tem média 6,0 e mediana 6,0. Se acrescentarmos duas idades, uma de 4 anos, outra de 14 anos, a esse conjunto, os valores da média e da mediana desse conjunto de 12 idades serão, respectivamente, iguais a",
+                    "alternativas":  [
+                                         "A) 6,2 e 6,2.",
+                                         "B) 6,3 e 6,6.",
+                                         "C) 6,5 e 6,3.",
+                                         "D) 6,5 e 6,0.",
+                                         "E) 6,8 e 6,0."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q18",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q18)",
+                    "enunciado":  "O professor mostrou uma caixa repleta de bolas: há, na caixa, 12 bolas amarelas, 14 bolas brancas, 26 bolas pretas, 28 bolas vermelhas e 8 bolas verdes.\n\nO professor então desafiou a turma:\n- Se, de olhos vendados, vocês tivessem de retirar bolas da caixa, uma a uma, quantas bolas no mínimo vocês teriam de retirar para ter certeza de que já retiraram ao menos uma bola de cada cor?\n\nJoão pensou um pouco e respondeu corretamente:",
+                    "alternativas":  [
+                                         "A) 9.",
+                                         "B) 15.",
+                                         "C) 29.",
+                                         "D) 80.",
+                                         "E) 81."
+                                     ],
+                    "correta":  4,
+                    "explicacao":  "Gabarito oficial definitivo: letra E."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q19",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q19)",
+                    "enunciado":  "Em um campeonato de futebol, em cada jogo a equipe vencedora faz três pontos e a perdedora, nenhum ponto. Em caso de empate, cada equipe faz um ponto.\n\nUm torneio reuniu dez equipes no formato usual de turno e returno em pontos corridos, ou seja, cada equipe jogou duas vezes com cada uma das demais.\n\nAo final do torneio, a soma de todos os pontos conquistados foi igual a 242.\n\nAssim, se V foi o número de jogos que terminou com vitória de uma equipe e se E foi o número de jogos empatados, então a diferença V – E foi igual a",
+                    "alternativas":  [
+                                         "A) 28.",
+                                         "B) 34.",
+                                         "C) 38.",
+                                         "D) 40.",
+                                         "E) 42."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
+                },
+                {
+                    "id":  "fgv-trt24-2025-tec-q20",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TRT-24 2025 (Técnico Judiciário - Área Administrativa) — FGV (Q20)",
+                    "enunciado":  "A negação de “Maria sabe cozinhar ou falar inglês,” é",
+                    "alternativas":  [
+                                         "A) Pode ser que Maria saiba cozinhar ou falar inglês.",
+                                         "B) Se Maria não sabe cozinhar, então sabe falar inglês.",
+                                         "C) Maria não sabe cozinhar mas sabe falar inglês.",
+                                         "D) Maria não sabe cozinhar nem falar inglês.",
+                                         "E) Maria sabe cozinhar mas não sabe falar inglês."
+                                     ],
+                    "correta":  3,
+                    "explicacao":  "Gabarito oficial definitivo: letra D."
+                },
+                {
+                    "id":  "fgv-tjto-2022-info-q32",
+                    "disciplina":  "Raciocínio Lógico",
+                    "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q32)",
+                    "enunciado":  "Em um grupo de 40 advogados, 30 estão inscritos para um Concurso A e 25 estão inscritos para um Concurso B.\n\nÉ correto concluir que:",
+                    "alternativas":  [
+                                         "A) no máximo 15 deles estão inscritos nos dois concursos;",
+                                         "B) no máximo 10 deles não estão inscritos nem no Concurso A nem no Concurso B;",
+                                         "C) no máximo 10 deles estão inscritos apenas no Concurso A;",
+                                         "D) no mínimo 15 deles estão inscritos apenas no Concurso B;",
+                                         "E) no mínimo 5 deles não estão inscritos nem no Concurso A nem no Concurso B."
+                                     ],
+                    "correta":  1,
+                    "explicacao":  "Gabarito oficial definitivo: letra B."
                 }
             ],
     "informatica":  [
@@ -14649,6 +14949,156 @@
                                              ],
                             "correta":  0,
                             "explicacao":  "Gabarito oficial definitivo: Certo."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q42",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q42)",
+                            "enunciado":  "Discos rígidos magnéticos são dispositivos de E/S tipicamente utilizados para armazenamento de informação.\n\nA técnica que fornece um armazenamento altamente confiável por meio da redundância de dados obtida com um arranjo composto por dois ou mais discos independentes é:",
+                            "alternativas":  [
+                                                 "A) IDE;",
+                                                 "B) DMA;",
+                                                 "C) RAID;",
+                                                 "D) SATA;",
+                                                 "E) SSD."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q46",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q46)",
+                            "enunciado":  "No sistema operacional Microsoft Windows 10, o atalho de teclado ALT + F4 serve para:",
+                            "alternativas":  [
+                                                 "A) fechar o item ativo ou sair do aplicativo ativo;",
+                                                 "B) ativar a barra de menus no aplicativo ativo;",
+                                                 "C) alternar entre aplicativos abertos;",
+                                                 "D) renomear o item selecionado;",
+                                                 "E) desfazer uma ação."
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q47",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q47)",
+                            "enunciado":  "A ferramenta utilitária do sistema operacional GNU/Linux que exibe os processos em execução no sistema que mais utilizam a CPU é:",
+                            "alternativas":  [
+                                                 "A) df;",
+                                                 "B) grep;",
+                                                 "C) sed;",
+                                                 "D) stat;",
+                                                 "E) top."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q50",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q50)",
+                            "enunciado":  "O Hyper-V é uma função disponível no Microsoft Windows Server 2016 que:",
+                            "alternativas":  [
+                                                 "A) monitora o computador para evitar que softwares perigosos modifiquem configurações do sistema operacional;",
+                                                 "B) reorganiza periodicamente os arquivos espalhados por setores não contíguos do disco rígido;",
+                                                 "C) comprime os arquivos antes de armazenar os dados no disco físico ou enviar pela rede;",
+                                                 "D) provê infraestrutura de software e ferramentas de gerenciamento para virtualização de máquinas virtuais;",
+                                                 "E) armazena em um cofre digital criptografado as senhas e os históricos de navegação dos usuários em sites da Internet."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q73",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q73)",
+                            "enunciado":  "Há diversas medidas preventivas para manter os dispositivos computacionais protegidos contra ações de códigos maliciosos, como, por exemplo:",
+                            "alternativas":  [
+                                                 "A) utilizar mídias removíveis, como, por exemplo, pen-drives, para a transferência de arquivos;",
+                                                 "B) executar simultaneamente diferentes programas antimalware;",
+                                                 "C) manter os programas instalados com as versões mais recentes e com todas as atualizações;",
+                                                 "D) habilitar a autoexecução de arquivos anexados ao e-mail;",
+                                                 "E) utilizar firewall pessoal em vez de antimalware."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q74",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q74)",
+                            "enunciado":  "Em segurança da informação, a criptografia de chave simétrica é utilizada para garantir o requisito básico de segurança:",
+                            "alternativas":  [
+                                                 "A) confidencialidade;",
+                                                 "B) disponibilidade;",
+                                                 "C) integridade;",
+                                                 "D) autenticidade;",
+                                                 "E) não repúdio."
+                                             ],
+                            "correta":  0,
+                            "explicacao":  "Gabarito oficial definitivo: letra A."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q75",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q75)",
+                            "enunciado":  "A equipe de segurança de um órgão público está em busca de um algoritmo de criptografia que possua as seguintes características:\n\n(i) duas chaves distintas: uma pública, que pode ser livremente divulgada, e uma privada, que deve ser mantida em segredo por seu dono; e\n(ii) quando uma informação é codificada com uma das chaves, somente a outra chave do par pode decodificá-la.\n\nDe acordo com as características desejadas pela equipe de segurança, o algoritmo de criptografia que deve ser usado é o:",
+                            "alternativas":  [
+                                                 "A) RC4;",
+                                                 "B) DES triplo;",
+                                                 "C) SHA-256;",
+                                                 "D) Twofish;",
+                                                 "E) RSA."
+                                             ],
+                            "correta":  4,
+                            "explicacao":  "Gabarito oficial definitivo: letra E."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q77",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q77)",
+                            "enunciado":  "A equipe de segurança de um órgão público decidiu implantar inúmeras medidas de forma a elevar o nível de segurança do órgão.\n\nA medida que a equipe de segurança deve adotar para atender ao requisito de confidencialidade é a:",
+                            "alternativas":  [
+                                                 "A) utilização de função de hash criptográfico;",
+                                                 "B) realização de backups periódicos;",
+                                                 "C) política de mesa limpa;",
+                                                 "D) gravação das ações dos usuários em log;",
+                                                 "E) implantação de redundâncias."
+                                             ],
+                            "correta":  2,
+                            "explicacao":  "Gabarito oficial definitivo: letra C."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q78",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q78)",
+                            "enunciado":  "De acordo com o Art. 5º da Portaria CNJ nº 253/2020, os serviços que implementam as funcionalidades essenciais básicas para um sistema de processo judicial de tramitação eletrônica, bem como aqueles serviços necessários à integração, à coreografia e à interoperabilidade entre os serviços e soluções que compõem a PDPJ-Br (Plataforma Digital do Poder Judiciário) são os serviços:",
+                            "alternativas":  [
+                                                 "A) negociais;",
+                                                 "B) estruturantes;",
+                                                 "C) de integração com sistemas externos;",
+                                                 "D) de aplicações da comunidade externa ao Judiciário;",
+                                                 "E) de nuvem computacional."
+                                             ],
+                            "correta":  1,
+                            "explicacao":  "Gabarito oficial definitivo: letra B."
+                        },
+                        {
+                            "id":  "fgv-tjto-2022-info-q79",
+                            "disciplina":  "Informática",
+                            "origem":  "TJ-TO 2022 (Técnico Judiciário - Informática) — FGV (Q79)",
+                            "enunciado":  "De acordo com o Art. 12 da Portaria CNJ nº 252/2020, que dispõe sobre o Modelo de Governança e Gestão da PDPJ-Br (Plataforma Digital do Poder Judiciário), a responsabilidade por corrigir erros e falhas e assegurar a qualidade dos artefatos depositados, bem como zelar pela estrutura e padrões de arquitetura estabelecidos, é do(a):",
+                            "alternativas":  [
+                                                 "A) Grupo Revisor de Código-Fonte;",
+                                                 "B) Comitê Gestor Nacional da PDPJ;",
+                                                 "C) Grupo Nacional de Requisitos de Negócio;",
+                                                 "D) Grupo Nacional de Gerenciamento, Desenvolvimento e Sustentação;",
+                                                 "E) Comissão Permanente de Tecnologia da Informação e Infraestrutura."
+                                             ],
+                            "correta":  3,
+                            "explicacao":  "Gabarito oficial definitivo: letra D."
                         }
                     ]
 }
